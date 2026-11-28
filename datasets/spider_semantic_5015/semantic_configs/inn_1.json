@@ -1,0 +1,215 @@
+{
+  "version": "1.0",
+  "dataset_id": "inn_1",
+  "dialect": "sqlite",
+  "domain_id": "hospitality_and_tourism",
+  "domain_label_zh": "住宿预订与旅游景区",
+  "topic_label_zh": "旅馆客房预订",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Rooms",
+      "label": "rooms",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Reservations",
+      "label": "reservations",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Rooms",
+      "column": "RoomId",
+      "label": "room id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Rooms",
+      "column": "roomName",
+      "label": "room name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Rooms",
+      "column": "beds",
+      "label": "beds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Rooms",
+      "column": "bedType",
+      "label": "bed type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Rooms",
+      "column": "maxOccupancy",
+      "label": "max occupancy",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Rooms",
+      "column": "basePrice",
+      "label": "base price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Rooms",
+      "column": "decor",
+      "label": "decor",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Reservations",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Reservations",
+      "column": "Room",
+      "label": "room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Reservations",
+      "column": "CheckIn",
+      "label": "check in",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Reservations",
+      "column": "CheckOut",
+      "label": "check out",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Reservations",
+      "column": "Rate",
+      "label": "rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Reservations",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Reservations",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Reservations",
+      "column": "Adults",
+      "label": "adults",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Reservations",
+      "column": "Kids",
+      "label": "kids",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Reservations.Room",
+      "to": "Rooms.RoomId"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

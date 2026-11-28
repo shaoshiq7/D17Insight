@@ -1,0 +1,296 @@
+{
+  "db_id": "gymnast",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "gymnast",
+      "label": "gymnast",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "gymnast",
+      "column": "Gymnast_ID",
+      "label": "gymnast id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "gymnast",
+      "column": "Floor_Exercise_Points",
+      "label": "floor exercise points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "gymnast",
+      "column": "Pommel_Horse_Points",
+      "label": "pommel horse points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "gymnast",
+      "column": "Rings_Points",
+      "label": "rings points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "gymnast",
+      "column": "Vault_Points",
+      "label": "vault points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "gymnast",
+      "column": "Parallel_Bars_Points",
+      "label": "parallel bars points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "gymnast",
+      "column": "Horizontal_Bar_Points",
+      "label": "horizontal bar points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "gymnast",
+      "column": "Total_Points",
+      "label": "total points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "people",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "people",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "people",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "people",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "people",
+      "column": "Hometown",
+      "label": "hometown",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "gymnast.Gymnast_ID",
+      "to": "people.People_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "gymnast id"
+      ],
+      [
+        0,
+        "floor exercise points"
+      ],
+      [
+        0,
+        "pommel horse points"
+      ],
+      [
+        0,
+        "rings points"
+      ],
+      [
+        0,
+        "vault points"
+      ],
+      [
+        0,
+        "parallel bars points"
+      ],
+      [
+        0,
+        "horizontal bar points"
+      ],
+      [
+        0,
+        "total points"
+      ],
+      [
+        1,
+        "people id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "age"
+      ],
+      [
+        1,
+        "height"
+      ],
+      [
+        1,
+        "hometown"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Gymnast_ID"
+      ],
+      [
+        0,
+        "Floor_Exercise_Points"
+      ],
+      [
+        0,
+        "Pommel_Horse_Points"
+      ],
+      [
+        0,
+        "Rings_Points"
+      ],
+      [
+        0,
+        "Vault_Points"
+      ],
+      [
+        0,
+        "Parallel_Bars_Points"
+      ],
+      [
+        0,
+        "Horizontal_Bar_Points"
+      ],
+      [
+        0,
+        "Total_Points"
+      ],
+      [
+        1,
+        "People_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Age"
+      ],
+      [
+        1,
+        "Height"
+      ],
+      [
+        1,
+        "Hometown"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "gymnast",
+    "foreign_keys": [
+      [
+        1,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9
+    ],
+    "table_names": [
+      "gymnast",
+      "people"
+    ],
+    "table_names_original": [
+      "gymnast",
+      "people"
+    ]
+  }
+}

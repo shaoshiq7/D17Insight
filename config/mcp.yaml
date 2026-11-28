@@ -1,0 +1,6 @@
+# BusinessMCPManager binds root and run-id from trusted host state.
+servers:
+  data-analysis:
+    command: python
+    args: [-m, src.mcp_servers.data_analysis]
+defaults: []

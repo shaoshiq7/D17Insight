@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "dataset_id": "perpetrator",
+  "dialect": "sqlite",
+  "domain_id": "justice_and_public_safety",
+  "domain_label_zh": "司法与公共安全",
+  "topic_label_zh": "作案人员与案件记录",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "perpetrator",
+      "label": "perpetrator",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "perpetrator",
+      "column": "Perpetrator_ID",
+      "label": "perpetrator id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "perpetrator",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "perpetrator",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "perpetrator",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "perpetrator",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "perpetrator",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "perpetrator",
+      "column": "Killed",
+      "label": "killed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "perpetrator",
+      "column": "Injured",
+      "label": "injured",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "people",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "people",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "people",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "people",
+      "column": "Weight",
+      "label": "weight",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "people",
+      "column": "Home Town",
+      "label": "home town",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "perpetrator.People_ID",
+      "to": "people.People_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

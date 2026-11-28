@@ -1,0 +1,386 @@
+{
+  "db_id": "county_public_safety",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "county_public_safety",
+      "label": "county public safety",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "city",
+      "label": "city",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "county_public_safety",
+      "column": "County_ID",
+      "label": "county id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "county_public_safety",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "county_public_safety",
+      "column": "Population",
+      "label": "population",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "county_public_safety",
+      "column": "Police_officers",
+      "label": "police officers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "county_public_safety",
+      "column": "Residents_per_officer",
+      "label": "residents per officer",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "county_public_safety",
+      "column": "Case_burden",
+      "label": "case burden",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "county_public_safety",
+      "column": "Crime_rate",
+      "label": "crime rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "county_public_safety",
+      "column": "Police_force",
+      "label": "police force",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "county_public_safety",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "city",
+      "column": "City_ID",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "city",
+      "column": "County_ID",
+      "label": "county id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "city",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "city",
+      "column": "White",
+      "label": "white",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "city",
+      "column": "Black",
+      "label": "black",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "city",
+      "column": "Amerindian",
+      "label": "amerindian",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "city",
+      "column": "Asian",
+      "label": "asian",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "city",
+      "column": "Multiracial",
+      "label": "multiracial",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "city",
+      "column": "Hispanic",
+      "label": "hispanic",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "city.County_ID",
+      "to": "county_public_safety.County_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "county id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "population"
+      ],
+      [
+        0,
+        "police officers"
+      ],
+      [
+        0,
+        "residents per officer"
+      ],
+      [
+        0,
+        "case burden"
+      ],
+      [
+        0,
+        "crime rate"
+      ],
+      [
+        0,
+        "police force"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        1,
+        "city id"
+      ],
+      [
+        1,
+        "county id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "white"
+      ],
+      [
+        1,
+        "black"
+      ],
+      [
+        1,
+        "amerindian"
+      ],
+      [
+        1,
+        "asian"
+      ],
+      [
+        1,
+        "multiracial"
+      ],
+      [
+        1,
+        "hispanic"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "County_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Population"
+      ],
+      [
+        0,
+        "Police_officers"
+      ],
+      [
+        0,
+        "Residents_per_officer"
+      ],
+      [
+        0,
+        "Case_burden"
+      ],
+      [
+        0,
+        "Crime_rate"
+      ],
+      [
+        0,
+        "Police_force"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        1,
+        "City_ID"
+      ],
+      [
+        1,
+        "County_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "White"
+      ],
+      [
+        1,
+        "Black"
+      ],
+      [
+        1,
+        "Amerindian"
+      ],
+      [
+        1,
+        "Asian"
+      ],
+      [
+        1,
+        "Multiracial"
+      ],
+      [
+        1,
+        "Hispanic"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "county_public_safety",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10
+    ],
+    "table_names": [
+      "county public safety",
+      "city"
+    ],
+    "table_names_original": [
+      "county_public_safety",
+      "city"
+    ]
+  }
+}

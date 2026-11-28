@@ -1,0 +1,151 @@
+{
+  "version": "1.0",
+  "dataset_id": "twitter_1",
+  "dialect": "sqlite",
+  "domain_id": "social_networks_and_reviews",
+  "domain_label_zh": "社交关系与用户评价",
+  "topic_label_zh": "社交媒体用户关注与推文",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "follows",
+      "label": "follows",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "tweets",
+      "label": "tweets",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "user_profiles",
+      "label": "user profiles",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "follows",
+      "column": "f1",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "follows",
+      "column": "f2",
+      "label": "follower id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "tweets",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "tweets",
+      "column": "uid",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "tweets",
+      "column": "text",
+      "label": "text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "tweets",
+      "column": "createdate",
+      "label": "create date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "user_profiles",
+      "column": "uid",
+      "label": "uid",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "user_profiles",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "user_profiles",
+      "column": "email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "user_profiles",
+      "column": "partitionid",
+      "label": "partition id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "user_profiles",
+      "column": "followers",
+      "label": "followers",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "follows.f2",
+      "to": "user_profiles.uid"
+    },
+    {
+      "from": "follows.f1",
+      "to": "user_profiles.uid"
+    },
+    {
+      "from": "tweets.uid",
+      "to": "user_profiles.uid"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {}
+}

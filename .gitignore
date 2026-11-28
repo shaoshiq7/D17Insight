@@ -1,0 +1,25 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Runtime state and generated artifacts
+data/
+runs/
+models/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+# Large local model weights
+*.safetensors
+*.bin
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

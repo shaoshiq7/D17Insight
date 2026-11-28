@@ -1,0 +1,200 @@
+{
+  "version": "1.0",
+  "dataset_id": "club_1",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学生社团成员关系",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Student",
+      "label": "student",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Club",
+      "label": "club",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "Member_of_club",
+      "label": "member of club",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Student",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Student",
+      "column": "LName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Student",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Student",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Student",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Student",
+      "column": "Major",
+      "label": "major",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Student",
+      "column": "Advisor",
+      "label": "advisor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Student",
+      "column": "city_code",
+      "label": "city code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Club",
+      "column": "ClubID",
+      "label": "club id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Club",
+      "column": "ClubName",
+      "label": "club name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Club",
+      "column": "ClubDesc",
+      "label": "club description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Club",
+      "column": "ClubLocation",
+      "label": "club location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Member_of_club",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Member_of_club",
+      "column": "ClubID",
+      "label": "club id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Member_of_club",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Member_of_club.ClubID",
+      "to": "Club.ClubID"
+    },
+    {
+      "from": "Member_of_club.StuID",
+      "to": "Student.StuID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

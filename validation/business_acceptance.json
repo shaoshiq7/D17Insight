@@ -1,0 +1,135 @@
+{
+  "mode": "handwritten_SQL_business_acceptance_not_model_accuracy",
+  "case_count": 7,
+  "passed": 7,
+  "cases": [
+    {
+      "case": "monthly_paid_revenue",
+      "expected": [
+        {
+          "payment_month": "2026-08",
+          "payment_gmv": 2000
+        },
+        {
+          "payment_month": "2026-09",
+          "payment_gmv": 1600
+        }
+      ],
+      "handwritten_sql": "SELECT payment_month, SUM(paid_amount) AS payment_gmv FROM sales_orders WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01' AND region_id = 'east' AND status = 'PAID' GROUP BY payment_month ORDER BY payment_month",
+      "actual": [
+        {
+          "payment_month": "2026-08",
+          "payment_gmv": "2000.00"
+        },
+        {
+          "payment_month": "2026-09",
+          "payment_gmv": "1600.00"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "monthly_paid_order_count",
+      "expected": [
+        {
+          "payment_month": "2026-08",
+          "paid_order_count": 4
+        },
+        {
+          "payment_month": "2026-09",
+          "paid_order_count": 4
+        }
+      ],
+      "handwritten_sql": "SELECT payment_month, COUNT(DISTINCT order_id) AS paid_order_count FROM sales_orders WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01' AND region_id = 'east' AND status = 'PAID' GROUP BY payment_month ORDER BY payment_month",
+      "actual": [
+        {
+          "payment_month": "2026-08",
+          "paid_order_count": 4
+        },
+        {
+          "payment_month": "2026-09",
+          "paid_order_count": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "monthly_average_order_value",
+      "expected": [
+        {
+          "payment_month": "2026-08",
+          "average_order_value": 500
+        },
+        {
+          "payment_month": "2026-09",
+          "average_order_value": 400
+        }
+      ],
+      "handwritten_sql": "SELECT payment_month, SUM(paid_amount) / NULLIF(COUNT(DISTINCT order_id), 0) AS average_order_value FROM sales_orders WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01' AND region_id = 'east' AND status = 'PAID' GROUP BY payment_month ORDER BY payment_month",
+      "actual": [
+        {
+          "payment_month": "2026-08",
+          "average_order_value": "500.0000000000000000"
+        },
+        {
+          "payment_month": "2026-09",
+          "average_order_value": "400.0000000000000000"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "channel_revenue",
+      "expected": [
+        {
+          "channel_name": "Live",
+          "payment_gmv": 1900
+        },
+        {
+          "channel_name": "Search",
+          "payment_gmv": 1700
+        }
+      ],
+      "handwritten_sql": "SELECT channel_name, SUM(paid_amount) AS payment_gmv FROM sales_orders WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01' AND region_id = 'east' AND status = 'PAID' GROUP BY channel_name ORDER BY channel_name",
+      "actual": [
+        {
+          "channel_name": "Live",
+          "payment_gmv": "1900.00"
+        },
+        {
+          "channel_name": "Search",
+          "payment_gmv": "1700.00"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty_region",
+      "expected": [],
+      "handwritten_sql": "SELECT payment_month, SUM(paid_amount) AS payment_gmv FROM sales_orders WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01' AND region_id = 'west' AND status = 'PAID' GROUP BY payment_month ORDER BY payment_month",
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case": "september_paid_count",
+      "expected": [
+        {
+          "paid_order_count": 4
+        }
+      ],
+      "handwritten_sql": "SELECT COUNT(DISTINCT order_id) AS paid_order_count FROM sales_orders WHERE paid_at >= '2026-09-01' AND paid_at < '2026-10-01' AND region_id = 'east' AND status = 'PAID'",
+      "actual": [
+        {
+          "paid_order_count": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "duplicate_dimension_key_rejected",
+      "passed": true,
+      "error": "Relationship target must be non-null and unique",
+      "previous_snapshot_retained": true
+    }
+  ]
+}

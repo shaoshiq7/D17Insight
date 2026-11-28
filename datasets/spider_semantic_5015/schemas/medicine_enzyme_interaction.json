@@ -1,0 +1,331 @@
+{
+  "db_id": "medicine_enzyme_interaction",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "medicine",
+      "label": "medicine",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "enzyme",
+      "label": "enzyme",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "medicine_enzyme_interaction",
+      "label": "medicine enzyme interaction",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "medicine",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "medicine",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "medicine",
+      "column": "Trade_Name",
+      "label": "trade name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "medicine",
+      "column": "FDA_approved",
+      "label": "fda approved",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "enzyme",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "enzyme",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "enzyme",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "enzyme",
+      "column": "Product",
+      "label": "product",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "enzyme",
+      "column": "Chromosome",
+      "label": "chromosome",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "enzyme",
+      "column": "OMIM",
+      "label": "omim",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "enzyme",
+      "column": "Porphyria",
+      "label": "porphyria",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "medicine_enzyme_interaction",
+      "column": "enzyme_id",
+      "label": "enzyme id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "medicine_enzyme_interaction",
+      "column": "medicine_id",
+      "label": "medicine id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "medicine_enzyme_interaction",
+      "column": "interaction_type",
+      "label": "interaction type",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "medicine_enzyme_interaction.medicine_id",
+      "to": "medicine.id"
+    },
+    {
+      "from": "medicine_enzyme_interaction.enzyme_id",
+      "to": "enzyme.id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "trade name"
+      ],
+      [
+        0,
+        "fda approved"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "product"
+      ],
+      [
+        1,
+        "chromosome"
+      ],
+      [
+        1,
+        "omim"
+      ],
+      [
+        1,
+        "porphyria"
+      ],
+      [
+        2,
+        "enzyme id"
+      ],
+      [
+        2,
+        "medicine id"
+      ],
+      [
+        2,
+        "interaction type"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "Trade_Name"
+      ],
+      [
+        0,
+        "FDA_approved"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Product"
+      ],
+      [
+        1,
+        "Chromosome"
+      ],
+      [
+        1,
+        "OMIM"
+      ],
+      [
+        1,
+        "Porphyria"
+      ],
+      [
+        2,
+        "enzyme_id"
+      ],
+      [
+        2,
+        "medicine_id"
+      ],
+      [
+        2,
+        "interaction_type"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "medicine_enzyme_interaction",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        5
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      12
+    ],
+    "table_names": [
+      "medicine",
+      "enzyme",
+      "medicine enzyme interaction"
+    ],
+    "table_names_original": [
+      "medicine",
+      "enzyme",
+      "medicine_enzyme_interaction"
+    ]
+  }
+}

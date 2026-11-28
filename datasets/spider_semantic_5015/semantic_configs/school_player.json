@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "dataset_id": "school_player",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "学校体育表现与球员招生",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "school",
+      "label": "school",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "school_details",
+      "label": "school details",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "school_performance",
+      "label": "school performance",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "school",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "school",
+      "column": "School",
+      "label": "school",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "school",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "school",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "school",
+      "column": "Founded",
+      "label": "founded",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "school",
+      "column": "Denomination",
+      "label": "denomination",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "school",
+      "column": "Boys_or_Girls",
+      "label": "boys or girls",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "school",
+      "column": "Day_or_Boarding",
+      "label": "day or boarding",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "school",
+      "column": "Year_Entered_Competition",
+      "label": "year entered competition",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "school",
+      "column": "School_Colors",
+      "label": "school colors",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "school_details",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "school_details",
+      "column": "Nickname",
+      "label": "nickname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "school_details",
+      "column": "Colors",
+      "label": "colors",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "school_details",
+      "column": "League",
+      "label": "league",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "school_details",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "school_details",
+      "column": "Division",
+      "label": "division",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "school_performance",
+      "column": "School_Id",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "school_performance",
+      "column": "School_Year",
+      "label": "school year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "school_performance",
+      "column": "Class_A",
+      "label": "class a",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "school_performance",
+      "column": "Class_AA",
+      "label": "class aa",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "player",
+      "column": "Player_ID",
+      "label": "player id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "player",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "player",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "player",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "player",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "player",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "school_details.School_ID",
+      "to": "school.School_ID"
+    },
+    {
+      "from": "school_performance.School_Id",
+      "to": "school.School_ID"
+    },
+    {
+      "from": "player.School_ID",
+      "to": "school.School_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

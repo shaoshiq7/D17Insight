@@ -1,0 +1,428 @@
+{
+  "db_id": "shop_membership",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "member",
+      "label": "member",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "branch",
+      "label": "branch",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "membership_register_branch",
+      "label": "membership register branch",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "purchase",
+      "label": "purchase",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "member",
+      "column": "Member_ID",
+      "label": "member id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "member",
+      "column": "Card_Number",
+      "label": "card number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "member",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "member",
+      "column": "Hometown",
+      "label": "hometown",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "member",
+      "column": "Level",
+      "label": "level",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "branch",
+      "column": "Branch_ID",
+      "label": "branch id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "branch",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "branch",
+      "column": "Open_year",
+      "label": "open year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "branch",
+      "column": "Address_road",
+      "label": "address road",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "branch",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "branch",
+      "column": "membership_amount",
+      "label": "membership amount",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "membership_register_branch",
+      "column": "Member_ID",
+      "label": "member id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "membership_register_branch",
+      "column": "Branch_ID",
+      "label": "branch id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "membership_register_branch",
+      "column": "Register_Year",
+      "label": "register year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "purchase",
+      "column": "Member_ID",
+      "label": "member id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "purchase",
+      "column": "Branch_ID",
+      "label": "branch id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "purchase",
+      "column": "Year",
+      "label": "year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "purchase",
+      "column": "Total_pounds",
+      "label": "total pounds",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "membership_register_branch.Branch_ID",
+      "to": "branch.Branch_ID"
+    },
+    {
+      "from": "membership_register_branch.Member_ID",
+      "to": "member.Member_ID"
+    },
+    {
+      "from": "purchase.Branch_ID",
+      "to": "branch.Branch_ID"
+    },
+    {
+      "from": "purchase.Member_ID",
+      "to": "member.Member_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "member id"
+      ],
+      [
+        0,
+        "card number"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "hometown"
+      ],
+      [
+        0,
+        "level"
+      ],
+      [
+        1,
+        "branch id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "open year"
+      ],
+      [
+        1,
+        "address road"
+      ],
+      [
+        1,
+        "city"
+      ],
+      [
+        1,
+        "membership amount"
+      ],
+      [
+        2,
+        "member id"
+      ],
+      [
+        2,
+        "branch id"
+      ],
+      [
+        2,
+        "register year"
+      ],
+      [
+        3,
+        "member id"
+      ],
+      [
+        3,
+        "branch id"
+      ],
+      [
+        3,
+        "year"
+      ],
+      [
+        3,
+        "total pounds"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Member_ID"
+      ],
+      [
+        0,
+        "Card_Number"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Hometown"
+      ],
+      [
+        0,
+        "Level"
+      ],
+      [
+        1,
+        "Branch_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Open_year"
+      ],
+      [
+        1,
+        "Address_road"
+      ],
+      [
+        1,
+        "City"
+      ],
+      [
+        1,
+        "membership_amount"
+      ],
+      [
+        2,
+        "Member_ID"
+      ],
+      [
+        2,
+        "Branch_ID"
+      ],
+      [
+        2,
+        "Register_Year"
+      ],
+      [
+        3,
+        "Member_ID"
+      ],
+      [
+        3,
+        "Branch_ID"
+      ],
+      [
+        3,
+        "Year"
+      ],
+      [
+        3,
+        "Total_pounds"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "shop_membership",
+    "foreign_keys": [
+      [
+        13,
+        6
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        15,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      12,
+      15
+    ],
+    "table_names": [
+      "member",
+      "branch",
+      "membership register branch",
+      "purchase"
+    ],
+    "table_names_original": [
+      "member",
+      "branch",
+      "membership_register_branch",
+      "purchase"
+    ]
+  }
+}

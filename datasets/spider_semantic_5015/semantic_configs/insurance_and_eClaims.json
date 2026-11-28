@@ -1,0 +1,399 @@
+{
+  "version": "1.0",
+  "dataset_id": "insurance_and_eClaims",
+  "dialect": "sqlite",
+  "domain_id": "insurance",
+  "domain_label_zh": "保险承保与理赔",
+  "topic_label_zh": "电子保险理赔材料与处理阶段",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Policies",
+      "label": "policies",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "Claim_Headers",
+      "label": "claim headers",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Claims_Documents",
+      "label": "claims documents",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "Claims_Processing_Stages",
+      "label": "claims processing stages",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Claims_Processing",
+      "label": "claims processing",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "Customer_Details",
+      "label": "customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Staff",
+      "column": "Staff_ID",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Staff",
+      "column": "Staff_Details",
+      "label": "staff details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Policies",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Policies",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Policies",
+      "column": "Policy_Type_Code",
+      "label": "policy type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Policies",
+      "column": "Start_Date",
+      "label": "start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Policies",
+      "column": "End_Date",
+      "label": "end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Claim_Headers",
+      "column": "Claim_Header_ID",
+      "label": "claim header id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "Claim_Headers",
+      "column": "Claim_Status_Code",
+      "label": "claim status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Claim_Headers",
+      "column": "Claim_Type_Code",
+      "label": "claim type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Claim_Headers",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Claim_Headers",
+      "column": "Date_of_Claim",
+      "label": "date of claim",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Claim_Headers",
+      "column": "Date_of_Settlement",
+      "label": "date of settlement",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Claim_Headers",
+      "column": "Amount_Claimed",
+      "label": "amount claimed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Claim_Headers",
+      "column": "Amount_Piad",
+      "label": "amount piad",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Claims_Documents",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Claims_Documents",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Claims_Documents",
+      "column": "Created_by_Staff_ID",
+      "label": "created by staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Claims_Documents",
+      "column": "Created_Date",
+      "label": "created date",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Stage_ID",
+      "label": "claim stage id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "Claims_Processing_Stages",
+      "column": "Next_Claim_Stage_ID",
+      "label": "next claim stage id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Status_Name",
+      "label": "claim status name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Status_Description",
+      "label": "claim status description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Claims_Processing",
+      "column": "Claim_Processing_ID",
+      "label": "claim processing id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Claims_Processing",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Claims_Processing",
+      "column": "Claim_Outcome_Code",
+      "label": "claim outcome code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Claims_Processing",
+      "column": "Claim_Stage_ID",
+      "label": "claim stage id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Claims_Processing",
+      "column": "Staff_ID",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Policies.Customer_ID",
+      "to": "Customers.Customer_ID"
+    },
+    {
+      "from": "Claim_Headers.Policy_ID",
+      "to": "Policies.Policy_ID"
+    },
+    {
+      "from": "Claims_Documents.Created_by_Staff_ID",
+      "to": "Staff.Staff_ID"
+    },
+    {
+      "from": "Claims_Documents.Claim_ID",
+      "to": "Claim_Headers.Claim_Header_ID"
+    },
+    {
+      "from": "Claims_Processing.Staff_ID",
+      "to": "Staff.Staff_ID"
+    },
+    {
+      "from": "Claims_Processing.Claim_ID",
+      "to": "Claim_Headers.Claim_Header_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

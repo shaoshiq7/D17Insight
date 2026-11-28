@@ -1,0 +1,528 @@
+{
+  "version": "1.0",
+  "dataset_id": "college_1",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学院院系课程班级与学生注册",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "CLASS",
+      "label": "class",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "COURSE",
+      "label": "course",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "DEPARTMENT",
+      "label": "department",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "EMPLOYEE",
+      "label": "employee",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ]
+    },
+    {
+      "id": "ENROLL",
+      "label": "enroll",
+      "field_ids": [
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "id": "PROFESSOR",
+      "label": "professor",
+      "field_ids": [
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "STUDENT",
+      "label": "student",
+      "field_ids": [
+        "c32",
+        "c33",
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "CLASS",
+      "column": "CLASS_CODE",
+      "label": "class code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "CLASS",
+      "column": "CRS_CODE",
+      "label": "course code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "CLASS",
+      "column": "CLASS_SECTION",
+      "label": "class section",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "CLASS",
+      "column": "CLASS_TIME",
+      "label": "class time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "CLASS",
+      "column": "CLASS_ROOM",
+      "label": "class room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "CLASS",
+      "column": "PROF_NUM",
+      "label": "professor employee number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "COURSE",
+      "column": "CRS_CODE",
+      "label": "course code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "COURSE",
+      "column": "DEPT_CODE",
+      "label": "department code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "COURSE",
+      "column": "CRS_DESCRIPTION",
+      "label": "course description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "COURSE",
+      "column": "CRS_CREDIT",
+      "label": "course credit",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "DEPARTMENT",
+      "column": "DEPT_CODE",
+      "label": "department code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "DEPARTMENT",
+      "column": "DEPT_NAME",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "DEPARTMENT",
+      "column": "SCHOOL_CODE",
+      "label": "school code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "DEPARTMENT",
+      "column": "EMP_NUM",
+      "label": "employee number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "DEPARTMENT",
+      "column": "DEPT_ADDRESS",
+      "label": "department address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "DEPARTMENT",
+      "column": "DEPT_EXTENSION",
+      "label": "department extension",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "EMPLOYEE",
+      "column": "EMP_NUM",
+      "label": "employee number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "EMPLOYEE",
+      "column": "EMP_LNAME",
+      "label": "employee last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "EMPLOYEE",
+      "column": "EMP_FNAME",
+      "label": "employee first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "EMPLOYEE",
+      "column": "EMP_INITIAL",
+      "label": "employee initial",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "EMPLOYEE",
+      "column": "EMP_JOBCODE",
+      "label": "employee job code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "EMPLOYEE",
+      "column": "EMP_HIREDATE",
+      "label": "employee hire date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "EMPLOYEE",
+      "column": "EMP_DOB",
+      "label": "employee date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "ENROLL",
+      "column": "CLASS_CODE",
+      "label": "class code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "ENROLL",
+      "column": "STU_NUM",
+      "label": "student number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "ENROLL",
+      "column": "ENROLL_GRADE",
+      "label": "enroll grade",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "PROFESSOR",
+      "column": "EMP_NUM",
+      "label": "employee number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "PROFESSOR",
+      "column": "DEPT_CODE",
+      "label": "department code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "PROFESSOR",
+      "column": "PROF_OFFICE",
+      "label": "professor office",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "PROFESSOR",
+      "column": "PROF_EXTENSION",
+      "label": "professor extension",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "PROFESSOR",
+      "column": "PROF_HIGH_DEGREE",
+      "label": "professor high degree",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "STUDENT",
+      "column": "STU_NUM",
+      "label": "student num",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c33",
+      "table": "STUDENT",
+      "column": "STU_LNAME",
+      "label": "student last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "STUDENT",
+      "column": "STU_FNAME",
+      "label": "student first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "STUDENT",
+      "column": "STU_INIT",
+      "label": "student init",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "STUDENT",
+      "column": "STU_DOB",
+      "label": "student date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "STUDENT",
+      "column": "STU_HRS",
+      "label": "student class hours took",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "STUDENT",
+      "column": "STU_CLASS",
+      "label": "student class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "STUDENT",
+      "column": "STU_GPA",
+      "label": "student gpa",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "STUDENT",
+      "column": "STU_TRANSFER",
+      "label": "student transfer",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "STUDENT",
+      "column": "DEPT_CODE",
+      "label": "department code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "STUDENT",
+      "column": "STU_PHONE",
+      "label": "student phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "STUDENT",
+      "column": "PROF_NUM",
+      "label": "professor number",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "CLASS.PROF_NUM",
+      "to": "EMPLOYEE.EMP_NUM"
+    },
+    {
+      "from": "CLASS.CRS_CODE",
+      "to": "COURSE.CRS_CODE"
+    },
+    {
+      "from": "COURSE.DEPT_CODE",
+      "to": "DEPARTMENT.DEPT_CODE"
+    },
+    {
+      "from": "DEPARTMENT.EMP_NUM",
+      "to": "EMPLOYEE.EMP_NUM"
+    },
+    {
+      "from": "ENROLL.STU_NUM",
+      "to": "STUDENT.STU_NUM"
+    },
+    {
+      "from": "ENROLL.CLASS_CODE",
+      "to": "CLASS.CLASS_CODE"
+    },
+    {
+      "from": "PROFESSOR.DEPT_CODE",
+      "to": "DEPARTMENT.DEPT_CODE"
+    },
+    {
+      "from": "PROFESSOR.EMP_NUM",
+      "to": "EMPLOYEE.EMP_NUM"
+    },
+    {
+      "from": "STUDENT.DEPT_CODE",
+      "to": "DEPARTMENT.DEPT_CODE"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

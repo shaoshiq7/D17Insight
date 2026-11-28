@@ -1,0 +1,5 @@
+mcp_servers: [data-analysis]
+tools: []
+skills: []
+rules: _shared/rules.md
+mcp_tools_allowlist: [get_dataset_detail, get_metric_definition, load_artifact, search_datasets, search_dimension_values, validate_query_spec]

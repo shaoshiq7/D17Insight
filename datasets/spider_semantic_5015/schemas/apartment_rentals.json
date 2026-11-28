@@ -1,0 +1,696 @@
+{
+  "db_id": "apartment_rentals",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Apartment_Buildings",
+      "label": "apartment buildings",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Apartments",
+      "label": "apartments",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Apartment_Facilities",
+      "label": "apartment facilities",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Guests",
+      "label": "guests",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "Apartment_Bookings",
+      "label": "apartment bookings",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "View_Unit_Status",
+      "label": "view unit status",
+      "field_ids": [
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Apartment_Buildings",
+      "column": "building_id",
+      "label": "building id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Apartment_Buildings",
+      "column": "building_short_name",
+      "label": "building short name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Apartment_Buildings",
+      "column": "building_full_name",
+      "label": "building full name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Apartment_Buildings",
+      "column": "building_description",
+      "label": "building description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Apartment_Buildings",
+      "column": "building_address",
+      "label": "building address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Apartment_Buildings",
+      "column": "building_manager",
+      "label": "building manager",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Apartment_Buildings",
+      "column": "building_phone",
+      "label": "building phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Apartments",
+      "column": "apt_id",
+      "label": "apartment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Apartments",
+      "column": "building_id",
+      "label": "building id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Apartments",
+      "column": "apt_type_code",
+      "label": "apartment type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Apartments",
+      "column": "apt_number",
+      "label": "apartment number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Apartments",
+      "column": "bathroom_count",
+      "label": "bathroom count",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Apartments",
+      "column": "bedroom_count",
+      "label": "bedroom count",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Apartments",
+      "column": "room_count",
+      "label": "room count",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Apartment_Facilities",
+      "column": "apt_id",
+      "label": "apartment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Apartment_Facilities",
+      "column": "facility_code",
+      "label": "facility code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Guests",
+      "column": "guest_id",
+      "label": "guest id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Guests",
+      "column": "gender_code",
+      "label": "gender code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Guests",
+      "column": "guest_first_name",
+      "label": "guest first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Guests",
+      "column": "guest_last_name",
+      "label": "guest last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Guests",
+      "column": "date_of_birth",
+      "label": "date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Apartment_Bookings",
+      "column": "apt_booking_id",
+      "label": "apartment booking id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "Apartment_Bookings",
+      "column": "apt_id",
+      "label": "apartment id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Apartment_Bookings",
+      "column": "guest_id",
+      "label": "guest id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Apartment_Bookings",
+      "column": "booking_status_code",
+      "label": "booking status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Apartment_Bookings",
+      "column": "booking_start_date",
+      "label": "booking start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Apartment_Bookings",
+      "column": "booking_end_date",
+      "label": "booking end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "View_Unit_Status",
+      "column": "apt_id",
+      "label": "apartment id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "View_Unit_Status",
+      "column": "apt_booking_id",
+      "label": "apartment booking id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "View_Unit_Status",
+      "column": "status_date",
+      "label": "status date",
+      "type": "time",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "View_Unit_Status",
+      "column": "available_yn",
+      "label": "available yes or no",
+      "type": "others",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Apartments.building_id",
+      "to": "Apartment_Buildings.building_id"
+    },
+    {
+      "from": "Apartment_Facilities.apt_id",
+      "to": "Apartments.apt_id"
+    },
+    {
+      "from": "Apartment_Bookings.guest_id",
+      "to": "Guests.guest_id"
+    },
+    {
+      "from": "Apartment_Bookings.apt_id",
+      "to": "Apartments.apt_id"
+    },
+    {
+      "from": "View_Unit_Status.apt_booking_id",
+      "to": "Apartment_Bookings.apt_booking_id"
+    },
+    {
+      "from": "View_Unit_Status.apt_id",
+      "to": "Apartments.apt_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "building id"
+      ],
+      [
+        0,
+        "building short name"
+      ],
+      [
+        0,
+        "building full name"
+      ],
+      [
+        0,
+        "building description"
+      ],
+      [
+        0,
+        "building address"
+      ],
+      [
+        0,
+        "building manager"
+      ],
+      [
+        0,
+        "building phone"
+      ],
+      [
+        1,
+        "apartment id"
+      ],
+      [
+        1,
+        "building id"
+      ],
+      [
+        1,
+        "apartment type code"
+      ],
+      [
+        1,
+        "apartment number"
+      ],
+      [
+        1,
+        "bathroom count"
+      ],
+      [
+        1,
+        "bedroom count"
+      ],
+      [
+        1,
+        "room count"
+      ],
+      [
+        2,
+        "apartment id"
+      ],
+      [
+        2,
+        "facility code"
+      ],
+      [
+        3,
+        "guest id"
+      ],
+      [
+        3,
+        "gender code"
+      ],
+      [
+        3,
+        "guest first name"
+      ],
+      [
+        3,
+        "guest last name"
+      ],
+      [
+        3,
+        "date of birth"
+      ],
+      [
+        4,
+        "apartment booking id"
+      ],
+      [
+        4,
+        "apartment id"
+      ],
+      [
+        4,
+        "guest id"
+      ],
+      [
+        4,
+        "booking status code"
+      ],
+      [
+        4,
+        "booking start date"
+      ],
+      [
+        4,
+        "booking end date"
+      ],
+      [
+        5,
+        "apartment id"
+      ],
+      [
+        5,
+        "apartment booking id"
+      ],
+      [
+        5,
+        "status date"
+      ],
+      [
+        5,
+        "available yes or no"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "building_id"
+      ],
+      [
+        0,
+        "building_short_name"
+      ],
+      [
+        0,
+        "building_full_name"
+      ],
+      [
+        0,
+        "building_description"
+      ],
+      [
+        0,
+        "building_address"
+      ],
+      [
+        0,
+        "building_manager"
+      ],
+      [
+        0,
+        "building_phone"
+      ],
+      [
+        1,
+        "apt_id"
+      ],
+      [
+        1,
+        "building_id"
+      ],
+      [
+        1,
+        "apt_type_code"
+      ],
+      [
+        1,
+        "apt_number"
+      ],
+      [
+        1,
+        "bathroom_count"
+      ],
+      [
+        1,
+        "bedroom_count"
+      ],
+      [
+        1,
+        "room_count"
+      ],
+      [
+        2,
+        "apt_id"
+      ],
+      [
+        2,
+        "facility_code"
+      ],
+      [
+        3,
+        "guest_id"
+      ],
+      [
+        3,
+        "gender_code"
+      ],
+      [
+        3,
+        "guest_first_name"
+      ],
+      [
+        3,
+        "guest_last_name"
+      ],
+      [
+        3,
+        "date_of_birth"
+      ],
+      [
+        4,
+        "apt_booking_id"
+      ],
+      [
+        4,
+        "apt_id"
+      ],
+      [
+        4,
+        "guest_id"
+      ],
+      [
+        4,
+        "booking_status_code"
+      ],
+      [
+        4,
+        "booking_start_date"
+      ],
+      [
+        4,
+        "booking_end_date"
+      ],
+      [
+        5,
+        "apt_id"
+      ],
+      [
+        5,
+        "apt_booking_id"
+      ],
+      [
+        5,
+        "status_date"
+      ],
+      [
+        5,
+        "available_yn"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "number",
+      "number",
+      "time",
+      "others"
+    ],
+    "db_id": "apartment_rentals",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        24,
+        17
+      ],
+      [
+        23,
+        8
+      ],
+      [
+        29,
+        22
+      ],
+      [
+        28,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      15,
+      17,
+      22,
+      30
+    ],
+    "table_names": [
+      "apartment buildings",
+      "apartments",
+      "apartment facilities",
+      "guests",
+      "apartment bookings",
+      "view unit status"
+    ],
+    "table_names_original": [
+      "Apartment_Buildings",
+      "Apartments",
+      "Apartment_Facilities",
+      "Guests",
+      "Apartment_Bookings",
+      "View_Unit_Status"
+    ]
+  }
+}

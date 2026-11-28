@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "dataset_id": "voter_2",
+  "dialect": "sqlite",
+  "domain_id": "politics_and_elections",
+  "domain_label_zh": "政治组织与选举投票",
+  "topic_label_zh": "学生投票记录与选举参与",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Student",
+      "label": "student",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Voting_record",
+      "label": "voting record",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Student",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Student",
+      "column": "LName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Student",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Student",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Student",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Student",
+      "column": "Major",
+      "label": "major",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Student",
+      "column": "Advisor",
+      "label": "advisor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Student",
+      "column": "city_code",
+      "label": "city code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Voting_record",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Voting_record",
+      "column": "Registration_Date",
+      "label": "registration date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Voting_record",
+      "column": "Election_Cycle",
+      "label": "election cycle",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Voting_record",
+      "column": "President_Vote",
+      "label": "president vote",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Voting_record",
+      "column": "Vice_President_Vote",
+      "label": "vice president vote",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Voting_record",
+      "column": "Secretary_Vote",
+      "label": "secretary vote",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Voting_record",
+      "column": "Treasurer_Vote",
+      "label": "treasurer vote",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Voting_record",
+      "column": "Class_President_Vote",
+      "label": "class president vote",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Voting_record",
+      "column": "Class_Senator_Vote",
+      "label": "class senator vote",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Voting_record.Class_Senator_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.Class_President_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.Treasurer_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.Secretary_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.Vice_President_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.President_Vote",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Voting_record.StuID",
+      "to": "Student.StuID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

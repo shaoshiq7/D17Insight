@@ -1,0 +1,310 @@
+{
+  "version": "1.0",
+  "dataset_id": "city_record",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "城市赛事承办与气温记录",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "city",
+      "label": "city",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "match",
+      "label": "match",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "temperature",
+      "label": "temperature",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "hosting_city",
+      "label": "hosting city",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "city",
+      "column": "City_ID",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "city",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "city",
+      "column": "Hanzi",
+      "label": "hanzi",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "city",
+      "column": "Hanyu_Pinyin",
+      "label": "hanyu pinyin",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "city",
+      "column": "Regional_Population",
+      "label": "regional population",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "city",
+      "column": "GDP",
+      "label": "gdp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "match",
+      "column": "Match_ID",
+      "label": "match id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "match",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "match",
+      "column": "Venue",
+      "label": "venue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match",
+      "column": "Score",
+      "label": "score",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "match",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match",
+      "column": "Competition",
+      "label": "competition",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "temperature",
+      "column": "City_ID",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "temperature",
+      "column": "Jan",
+      "label": "jan",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "temperature",
+      "column": "Feb",
+      "label": "feb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "temperature",
+      "column": "Mar",
+      "label": "mar",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "temperature",
+      "column": "Apr",
+      "label": "apr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "temperature",
+      "column": "Jun",
+      "label": "jun",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "temperature",
+      "column": "Jul",
+      "label": "jul",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "temperature",
+      "column": "Aug",
+      "label": "aug",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "temperature",
+      "column": "Sep",
+      "label": "sep",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "temperature",
+      "column": "Oct",
+      "label": "oct",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "temperature",
+      "column": "Nov",
+      "label": "nov",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "temperature",
+      "column": "Dec",
+      "label": "dec",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "hosting_city",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "hosting_city",
+      "column": "Match_ID",
+      "label": "match id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "hosting_city",
+      "column": "Host_City",
+      "label": "host city",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "temperature.City_ID",
+      "to": "city.City_ID"
+    },
+    {
+      "from": "hosting_city.Match_ID",
+      "to": "match.Match_ID"
+    },
+    {
+      "from": "hosting_city.Host_City",
+      "to": "city.City_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

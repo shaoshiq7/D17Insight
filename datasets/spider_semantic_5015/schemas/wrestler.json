@@ -1,0 +1,278 @@
+{
+  "db_id": "wrestler",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "wrestler",
+      "label": "wrestler",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Elimination",
+      "label": "elimination",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "wrestler",
+      "column": "Wrestler_ID",
+      "label": "wrestler id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "wrestler",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "wrestler",
+      "column": "Reign",
+      "label": "reign",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "wrestler",
+      "column": "Days_held",
+      "label": "days held",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "wrestler",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "wrestler",
+      "column": "Event",
+      "label": "event",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Elimination",
+      "column": "Elimination_ID",
+      "label": "elimination id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Elimination",
+      "column": "Wrestler_ID",
+      "label": "wrestler id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Elimination",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Elimination",
+      "column": "Eliminated_By",
+      "label": "eliminated by",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Elimination",
+      "column": "Elimination_Move",
+      "label": "elimination move",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Elimination",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Elimination.Wrestler_ID",
+      "to": "wrestler.Wrestler_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "wrestler id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "reign"
+      ],
+      [
+        0,
+        "days held"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "event"
+      ],
+      [
+        1,
+        "elimination id"
+      ],
+      [
+        1,
+        "wrestler id"
+      ],
+      [
+        1,
+        "team"
+      ],
+      [
+        1,
+        "eliminated by"
+      ],
+      [
+        1,
+        "elimination move"
+      ],
+      [
+        1,
+        "time"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Wrestler_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Reign"
+      ],
+      [
+        0,
+        "Days_held"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "Event"
+      ],
+      [
+        1,
+        "Elimination_ID"
+      ],
+      [
+        1,
+        "Wrestler_ID"
+      ],
+      [
+        1,
+        "Team"
+      ],
+      [
+        1,
+        "Eliminated_By"
+      ],
+      [
+        1,
+        "Elimination_Move"
+      ],
+      [
+        1,
+        "Time"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "wrestler",
+    "foreign_keys": [
+      [
+        8,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "wrestler",
+      "elimination"
+    ],
+    "table_names_original": [
+      "wrestler",
+      "Elimination"
+    ]
+  }
+}

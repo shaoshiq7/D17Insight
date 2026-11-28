@@ -1,0 +1,8 @@
+D17Insight is derived from DATAGEN.
+The upstream MIT license and Copyright (c) 2024 starpig1129 are retained in LICENSE.
+Upstream reference: https://github.com/starpig1129/DATAGEN
+This distribution adds business-semantic modeling, governed SQL execution, metadata hybrid retrieval, durable artifacts/checkpoints, evaluation tooling, and Spider-derived structured training data.
+
+Software: MIT unless otherwise noted.
+Spider-derived data: CC BY-SA 4.0; see datasets/spider_semantic_5015/DATA_LICENSE.txt.
+Qwen tokenizer assets: Apache-2.0; see datasets/spider_semantic_5015/tokenizer/LICENSE.

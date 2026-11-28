@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "dataset_id": "musical",
+  "dialect": "sqlite",
+  "domain_id": "music_and_performing_arts",
+  "domain_label_zh": "音乐与舞台演出",
+  "topic_label_zh": "音乐剧作品与演员阵容",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "musical",
+      "label": "musical",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "actor",
+      "label": "actor",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "musical",
+      "column": "Musical_ID",
+      "label": "musical id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "musical",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "musical",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "musical",
+      "column": "Award",
+      "label": "award",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "musical",
+      "column": "Category",
+      "label": "category",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "musical",
+      "column": "Nominee",
+      "label": "nominee",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "musical",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "actor",
+      "column": "Actor_ID",
+      "label": "actor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "actor",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "actor",
+      "column": "Musical_ID",
+      "label": "musical id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "actor",
+      "column": "Character",
+      "label": "character",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "actor",
+      "column": "Duration",
+      "label": "duration",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "actor",
+      "column": "age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "actor.Musical_ID",
+      "to": "actor.Actor_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

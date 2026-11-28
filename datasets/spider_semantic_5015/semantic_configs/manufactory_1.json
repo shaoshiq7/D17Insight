@@ -1,0 +1,160 @@
+{
+  "version": "1.0",
+  "dataset_id": "manufactory_1",
+  "dialect": "sqlite",
+  "domain_id": "industrial_assets_and_maintenance",
+  "domain_label_zh": "工业制造与设备维护",
+  "topic_label_zh": "制造商产品目录与价格",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Manufacturers",
+      "label": "manufacturers",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Manufacturers",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Manufacturers",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Manufacturers",
+      "column": "Headquarter",
+      "label": "headquarter",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Manufacturers",
+      "column": "Founder",
+      "label": "founder",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Manufacturers",
+      "column": "Revenue",
+      "label": "revenue",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Products",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Products",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Products",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Products",
+      "column": "Manufacturer",
+      "label": "manufacturer",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Products.Manufacturer",
+      "to": "Manufacturers.Code"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "db_id": "candidate_poll",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "candidate",
+      "label": "candidate",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "candidate",
+      "column": "Candidate_ID",
+      "label": "candidate id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "candidate",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "candidate",
+      "column": "Poll_Source",
+      "label": "poll source",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "candidate",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "candidate",
+      "column": "Support_rate",
+      "label": "support rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "candidate",
+      "column": "Consider_rate",
+      "label": "consider rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "candidate",
+      "column": "Oppose_rate",
+      "label": "oppose rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "candidate",
+      "column": "Unsure_rate",
+      "label": "unsure rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "people",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "people",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "people",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "people",
+      "column": "Date_of_Birth",
+      "label": "date of birth",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "people",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "people",
+      "column": "Weight",
+      "label": "weight",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "candidate.People_ID",
+      "to": "people.People_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "candidate id"
+      ],
+      [
+        0,
+        "people id"
+      ],
+      [
+        0,
+        "poll source"
+      ],
+      [
+        0,
+        "date"
+      ],
+      [
+        0,
+        "support rate"
+      ],
+      [
+        0,
+        "consider rate"
+      ],
+      [
+        0,
+        "oppose rate"
+      ],
+      [
+        0,
+        "unsure rate"
+      ],
+      [
+        1,
+        "people id"
+      ],
+      [
+        1,
+        "sex"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "date of birth"
+      ],
+      [
+        1,
+        "height"
+      ],
+      [
+        1,
+        "weight"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Candidate_ID"
+      ],
+      [
+        0,
+        "People_ID"
+      ],
+      [
+        0,
+        "Poll_Source"
+      ],
+      [
+        0,
+        "Date"
+      ],
+      [
+        0,
+        "Support_rate"
+      ],
+      [
+        0,
+        "Consider_rate"
+      ],
+      [
+        0,
+        "Oppose_rate"
+      ],
+      [
+        0,
+        "Unsure_rate"
+      ],
+      [
+        1,
+        "People_ID"
+      ],
+      [
+        1,
+        "Sex"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Date_of_Birth"
+      ],
+      [
+        1,
+        "Height"
+      ],
+      [
+        1,
+        "Weight"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "candidate_poll",
+    "foreign_keys": [
+      [
+        2,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9
+    ],
+    "table_names": [
+      "candidate",
+      "people"
+    ],
+    "table_names_original": [
+      "candidate",
+      "people"
+    ]
+  }
+}

@@ -1,0 +1,1274 @@
+{
+  "db_id": "department_store",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Suppliers",
+      "label": "suppliers",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Department_Store_Chain",
+      "label": "department store chain",
+      "field_ids": [
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "Supplier_Addresses",
+      "label": "supplier addresses",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Customer_Addresses",
+      "label": "customer addresses",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Customer_Orders",
+      "label": "customer orders",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "id": "Department_Stores",
+      "label": "department stores",
+      "field_ids": [
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39"
+      ]
+    },
+    {
+      "id": "Departments",
+      "label": "departments",
+      "field_ids": [
+        "c40",
+        "c41",
+        "c42"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c43",
+        "c44",
+        "c45"
+      ]
+    },
+    {
+      "id": "Product_Suppliers",
+      "label": "product suppliers",
+      "field_ids": [
+        "c46",
+        "c47",
+        "c48",
+        "c49",
+        "c50",
+        "c51"
+      ]
+    },
+    {
+      "id": "Staff_Department_Assignments",
+      "label": "staff department assignments",
+      "field_ids": [
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "address_details",
+      "label": "address details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Staff",
+      "column": "staff_gender",
+      "label": "staff gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Staff",
+      "column": "staff_name",
+      "label": "staff name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Suppliers",
+      "column": "supplier_id",
+      "label": "supplier id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Suppliers",
+      "column": "supplier_name",
+      "label": "supplier name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Suppliers",
+      "column": "supplier_phone",
+      "label": "supplier phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Department_Store_Chain",
+      "column": "dept_store_chain_id",
+      "label": "department store chain id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Department_Store_Chain",
+      "column": "dept_store_chain_name",
+      "label": "department store chain name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Customers",
+      "column": "payment_method_code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Customers",
+      "column": "customer_code",
+      "label": "customer code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers",
+      "column": "customer_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customers",
+      "column": "customer_address",
+      "label": "customer address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customers",
+      "column": "customer_phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customers",
+      "column": "customer_email",
+      "label": "customer email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Products",
+      "column": "product_type_code",
+      "label": "product type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Products",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Products",
+      "column": "product_price",
+      "label": "product price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Supplier_Addresses",
+      "column": "supplier_id",
+      "label": "supplier id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "Supplier_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Supplier_Addresses",
+      "column": "date_from",
+      "label": "date from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Supplier_Addresses",
+      "column": "date_to",
+      "label": "date to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Customer_Addresses",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Customer_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Customer_Addresses",
+      "column": "date_from",
+      "label": "date from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Customer_Addresses",
+      "column": "date_to",
+      "label": "date to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Customer_Orders",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "Customer_Orders",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Customer_Orders",
+      "column": "order_status_code",
+      "label": "order status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Customer_Orders",
+      "column": "order_date",
+      "label": "order date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Department_Stores",
+      "column": "dept_store_id",
+      "label": "department store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c35",
+      "table": "Department_Stores",
+      "column": "dept_store_chain_id",
+      "label": "department store chain id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Department_Stores",
+      "column": "store_name",
+      "label": "store name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Department_Stores",
+      "column": "store_address",
+      "label": "store address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Department_Stores",
+      "column": "store_phone",
+      "label": "store phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Department_Stores",
+      "column": "store_email",
+      "label": "store email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Departments",
+      "column": "department_id",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c41",
+      "table": "Departments",
+      "column": "dept_store_id",
+      "label": "department store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "Departments",
+      "column": "department_name",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Order_Items",
+      "column": "order_item_id",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c44",
+      "table": "Order_Items",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Order_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Product_Suppliers",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c47",
+      "table": "Product_Suppliers",
+      "column": "supplier_id",
+      "label": "supplier id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "Product_Suppliers",
+      "column": "date_supplied_from",
+      "label": "date supplied from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Product_Suppliers",
+      "column": "date_supplied_to",
+      "label": "date supplied to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Product_Suppliers",
+      "column": "total_amount_purchased",
+      "label": "total amount purchased",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Product_Suppliers",
+      "column": "total_value_purchased",
+      "label": "total value purchased",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Staff_Department_Assignments",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c53",
+      "table": "Staff_Department_Assignments",
+      "column": "department_id",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "Staff_Department_Assignments",
+      "column": "date_assigned_from",
+      "label": "date assigned from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "Staff_Department_Assignments",
+      "column": "job_title_code",
+      "label": "job title code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "Staff_Department_Assignments",
+      "column": "date_assigned_to",
+      "label": "date assigned to",
+      "type": "time",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Supplier_Addresses.supplier_id",
+      "to": "Suppliers.supplier_id"
+    },
+    {
+      "from": "Supplier_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customer_Addresses.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Customer_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customer_Orders.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Department_Stores.dept_store_chain_id",
+      "to": "Department_Store_Chain.dept_store_chain_id"
+    },
+    {
+      "from": "Departments.dept_store_id",
+      "to": "Department_Stores.dept_store_id"
+    },
+    {
+      "from": "Order_Items.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Order_Items.order_id",
+      "to": "Customer_Orders.order_id"
+    },
+    {
+      "from": "Product_Suppliers.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Product_Suppliers.supplier_id",
+      "to": "Suppliers.supplier_id"
+    },
+    {
+      "from": "Staff_Department_Assignments.staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Staff_Department_Assignments.department_id",
+      "to": "Departments.department_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address id"
+      ],
+      [
+        0,
+        "address details"
+      ],
+      [
+        1,
+        "staff id"
+      ],
+      [
+        1,
+        "staff gender"
+      ],
+      [
+        1,
+        "staff name"
+      ],
+      [
+        2,
+        "supplier id"
+      ],
+      [
+        2,
+        "supplier name"
+      ],
+      [
+        2,
+        "supplier phone"
+      ],
+      [
+        3,
+        "department store chain id"
+      ],
+      [
+        3,
+        "department store chain name"
+      ],
+      [
+        4,
+        "customer id"
+      ],
+      [
+        4,
+        "payment method code"
+      ],
+      [
+        4,
+        "customer code"
+      ],
+      [
+        4,
+        "customer name"
+      ],
+      [
+        4,
+        "customer address"
+      ],
+      [
+        4,
+        "customer phone"
+      ],
+      [
+        4,
+        "customer email"
+      ],
+      [
+        5,
+        "product id"
+      ],
+      [
+        5,
+        "product type code"
+      ],
+      [
+        5,
+        "product name"
+      ],
+      [
+        5,
+        "product price"
+      ],
+      [
+        6,
+        "supplier id"
+      ],
+      [
+        6,
+        "address id"
+      ],
+      [
+        6,
+        "date from"
+      ],
+      [
+        6,
+        "date to"
+      ],
+      [
+        7,
+        "customer id"
+      ],
+      [
+        7,
+        "address id"
+      ],
+      [
+        7,
+        "date from"
+      ],
+      [
+        7,
+        "date to"
+      ],
+      [
+        8,
+        "order id"
+      ],
+      [
+        8,
+        "customer id"
+      ],
+      [
+        8,
+        "order status code"
+      ],
+      [
+        8,
+        "order date"
+      ],
+      [
+        9,
+        "department store id"
+      ],
+      [
+        9,
+        "department store chain id"
+      ],
+      [
+        9,
+        "store name"
+      ],
+      [
+        9,
+        "store address"
+      ],
+      [
+        9,
+        "store phone"
+      ],
+      [
+        9,
+        "store email"
+      ],
+      [
+        10,
+        "department id"
+      ],
+      [
+        10,
+        "department store id"
+      ],
+      [
+        10,
+        "department name"
+      ],
+      [
+        11,
+        "order item id"
+      ],
+      [
+        11,
+        "order id"
+      ],
+      [
+        11,
+        "product id"
+      ],
+      [
+        12,
+        "product id"
+      ],
+      [
+        12,
+        "supplier id"
+      ],
+      [
+        12,
+        "date supplied from"
+      ],
+      [
+        12,
+        "date supplied to"
+      ],
+      [
+        12,
+        "total amount purchased"
+      ],
+      [
+        12,
+        "total value purchased"
+      ],
+      [
+        13,
+        "staff id"
+      ],
+      [
+        13,
+        "department id"
+      ],
+      [
+        13,
+        "date assigned from"
+      ],
+      [
+        13,
+        "job title code"
+      ],
+      [
+        13,
+        "date assigned to"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address_id"
+      ],
+      [
+        0,
+        "address_details"
+      ],
+      [
+        1,
+        "staff_id"
+      ],
+      [
+        1,
+        "staff_gender"
+      ],
+      [
+        1,
+        "staff_name"
+      ],
+      [
+        2,
+        "supplier_id"
+      ],
+      [
+        2,
+        "supplier_name"
+      ],
+      [
+        2,
+        "supplier_phone"
+      ],
+      [
+        3,
+        "dept_store_chain_id"
+      ],
+      [
+        3,
+        "dept_store_chain_name"
+      ],
+      [
+        4,
+        "customer_id"
+      ],
+      [
+        4,
+        "payment_method_code"
+      ],
+      [
+        4,
+        "customer_code"
+      ],
+      [
+        4,
+        "customer_name"
+      ],
+      [
+        4,
+        "customer_address"
+      ],
+      [
+        4,
+        "customer_phone"
+      ],
+      [
+        4,
+        "customer_email"
+      ],
+      [
+        5,
+        "product_id"
+      ],
+      [
+        5,
+        "product_type_code"
+      ],
+      [
+        5,
+        "product_name"
+      ],
+      [
+        5,
+        "product_price"
+      ],
+      [
+        6,
+        "supplier_id"
+      ],
+      [
+        6,
+        "address_id"
+      ],
+      [
+        6,
+        "date_from"
+      ],
+      [
+        6,
+        "date_to"
+      ],
+      [
+        7,
+        "customer_id"
+      ],
+      [
+        7,
+        "address_id"
+      ],
+      [
+        7,
+        "date_from"
+      ],
+      [
+        7,
+        "date_to"
+      ],
+      [
+        8,
+        "order_id"
+      ],
+      [
+        8,
+        "customer_id"
+      ],
+      [
+        8,
+        "order_status_code"
+      ],
+      [
+        8,
+        "order_date"
+      ],
+      [
+        9,
+        "dept_store_id"
+      ],
+      [
+        9,
+        "dept_store_chain_id"
+      ],
+      [
+        9,
+        "store_name"
+      ],
+      [
+        9,
+        "store_address"
+      ],
+      [
+        9,
+        "store_phone"
+      ],
+      [
+        9,
+        "store_email"
+      ],
+      [
+        10,
+        "department_id"
+      ],
+      [
+        10,
+        "dept_store_id"
+      ],
+      [
+        10,
+        "department_name"
+      ],
+      [
+        11,
+        "order_item_id"
+      ],
+      [
+        11,
+        "order_id"
+      ],
+      [
+        11,
+        "product_id"
+      ],
+      [
+        12,
+        "product_id"
+      ],
+      [
+        12,
+        "supplier_id"
+      ],
+      [
+        12,
+        "date_supplied_from"
+      ],
+      [
+        12,
+        "date_supplied_to"
+      ],
+      [
+        12,
+        "total_amount_purchased"
+      ],
+      [
+        12,
+        "total_value_purchased"
+      ],
+      [
+        13,
+        "staff_id"
+      ],
+      [
+        13,
+        "department_id"
+      ],
+      [
+        13,
+        "date_assigned_from"
+      ],
+      [
+        13,
+        "job_title_code"
+      ],
+      [
+        13,
+        "date_assigned_to"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "time",
+      "text",
+      "time"
+    ],
+    "db_id": "department_store",
+    "foreign_keys": [
+      [
+        22,
+        6
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        26,
+        11
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        31,
+        11
+      ],
+      [
+        35,
+        9
+      ],
+      [
+        41,
+        34
+      ],
+      [
+        45,
+        18
+      ],
+      [
+        44,
+        30
+      ],
+      [
+        46,
+        18
+      ],
+      [
+        47,
+        6
+      ],
+      [
+        52,
+        3
+      ],
+      [
+        53,
+        40
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      6,
+      9,
+      11,
+      18,
+      22,
+      26,
+      30,
+      34,
+      40,
+      43,
+      46,
+      52
+    ],
+    "table_names": [
+      "addresses",
+      "staff",
+      "suppliers",
+      "department store chain",
+      "customers",
+      "products",
+      "supplier addresses",
+      "customer addresses",
+      "customer orders",
+      "department stores",
+      "departments",
+      "order items",
+      "product suppliers",
+      "staff department assignments"
+    ],
+    "table_names_original": [
+      "Addresses",
+      "Staff",
+      "Suppliers",
+      "Department_Store_Chain",
+      "Customers",
+      "Products",
+      "Supplier_Addresses",
+      "Customer_Addresses",
+      "Customer_Orders",
+      "Department_Stores",
+      "Departments",
+      "Order_Items",
+      "Product_Suppliers",
+      "Staff_Department_Assignments"
+    ]
+  }
+}

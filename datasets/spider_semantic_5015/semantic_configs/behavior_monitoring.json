@@ -1,0 +1,716 @@
+{
+  "version": "1.0",
+  "dataset_id": "behavior_monitoring",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学生行为事件评估与留校处分",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Ref_Address_Types",
+      "label": "reference address types",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Ref_Detention_Type",
+      "label": "reference detention type",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Ref_Incident_Type",
+      "label": "reference incident type",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "Students",
+      "label": "students",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Teachers",
+      "label": "teachers",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34"
+      ]
+    },
+    {
+      "id": "Assessment_Notes",
+      "label": "assessment notes",
+      "field_ids": [
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "id": "Behavior_Incident",
+      "label": "behavior incident",
+      "field_ids": [
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46",
+        "c47",
+        "c48"
+      ]
+    },
+    {
+      "id": "Detention",
+      "label": "detention",
+      "field_ids": [
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55"
+      ]
+    },
+    {
+      "id": "Student_Addresses",
+      "label": "student addresses",
+      "field_ids": [
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61"
+      ]
+    },
+    {
+      "id": "Students_in_Detention",
+      "label": "students in detention",
+      "field_ids": [
+        "c62",
+        "c63",
+        "c64"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Address_Types",
+      "column": "address_type_code",
+      "label": "address type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Address_Types",
+      "column": "address_type_description",
+      "label": "address type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Ref_Detention_Type",
+      "column": "detention_type_code",
+      "label": "detention type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Ref_Detention_Type",
+      "column": "detention_type_description",
+      "label": "detention type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Ref_Incident_Type",
+      "column": "incident_type_code",
+      "label": "incident type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Ref_Incident_Type",
+      "column": "incident_type_description",
+      "label": "incident type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Addresses",
+      "column": "line_1",
+      "label": "line 1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Addresses",
+      "column": "line_2",
+      "label": "line 2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Addresses",
+      "column": "line_3",
+      "label": "line 3",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Addresses",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Addresses",
+      "column": "other_address_details",
+      "label": "other address details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Students",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "Students",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Students",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Students",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Students",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Students",
+      "column": "cell_mobile_number",
+      "label": "cell mobile number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Students",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Students",
+      "column": "date_first_rental",
+      "label": "date first rental",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Students",
+      "column": "date_left_university",
+      "label": "date left university",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Students",
+      "column": "other_student_details",
+      "label": "other student details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Teachers",
+      "column": "teacher_id",
+      "label": "teacher id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Teachers",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Teachers",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Teachers",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Teachers",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Teachers",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Teachers",
+      "column": "cell_mobile_number",
+      "label": "cell mobile number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Teachers",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Teachers",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Assessment_Notes",
+      "column": "notes_id",
+      "label": "notes id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Assessment_Notes",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Assessment_Notes",
+      "column": "teacher_id",
+      "label": "teacher id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Assessment_Notes",
+      "column": "date_of_notes",
+      "label": "date of notes",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Assessment_Notes",
+      "column": "text_of_notes",
+      "label": "text of notes",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Assessment_Notes",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Behavior_Incident",
+      "column": "incident_id",
+      "label": "incident id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c42",
+      "table": "Behavior_Incident",
+      "column": "incident_type_code",
+      "label": "incident type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Behavior_Incident",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Behavior_Incident",
+      "column": "date_incident_start",
+      "label": "date incident start",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Behavior_Incident",
+      "column": "date_incident_end",
+      "label": "date incident end",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Behavior_Incident",
+      "column": "incident_summary",
+      "label": "incident summary",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Behavior_Incident",
+      "column": "recommendations",
+      "label": "recommendations",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "Behavior_Incident",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Detention",
+      "column": "detention_id",
+      "label": "detention id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c50",
+      "table": "Detention",
+      "column": "detention_type_code",
+      "label": "detention type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Detention",
+      "column": "teacher_id",
+      "label": "teacher id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Detention",
+      "column": "datetime_detention_start",
+      "label": "datetime detention start",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "Detention",
+      "column": "datetime_detention_end",
+      "label": "datetime detention end",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "Detention",
+      "column": "detention_summary",
+      "label": "detention summary",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "Detention",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "Student_Addresses",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "Student_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "Student_Addresses",
+      "column": "date_address_from",
+      "label": "date address from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "Student_Addresses",
+      "column": "date_address_to",
+      "label": "date address to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "Student_Addresses",
+      "column": "monthly_rental",
+      "label": "monthly rental",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "Student_Addresses",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "Students_in_Detention",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "Students_in_Detention",
+      "column": "detention_id",
+      "label": "detention id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "Students_in_Detention",
+      "column": "incident_id",
+      "label": "incident id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Students.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Teachers.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Assessment_Notes.teacher_id",
+      "to": "Teachers.teacher_id"
+    },
+    {
+      "from": "Assessment_Notes.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Behavior_Incident.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Behavior_Incident.incident_type_code",
+      "to": "Ref_Incident_Type.incident_type_code"
+    },
+    {
+      "from": "Detention.teacher_id",
+      "to": "Teachers.teacher_id"
+    },
+    {
+      "from": "Detention.detention_type_code",
+      "to": "Ref_Detention_Type.detention_type_code"
+    },
+    {
+      "from": "Student_Addresses.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Student_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Students_in_Detention.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Students_in_Detention.detention_id",
+      "to": "Detention.detention_id"
+    },
+    {
+      "from": "Students_in_Detention.incident_id",
+      "to": "Behavior_Incident.incident_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {}
+}

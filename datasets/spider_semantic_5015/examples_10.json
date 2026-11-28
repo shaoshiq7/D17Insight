@@ -1,0 +1,4899 @@
+[
+  {
+    "id": "spider_train_00034",
+    "db_id": "farm",
+    "domain_id": "agriculture_food_and_dining",
+    "original_question": "Show the years and the official names of the host cities of competitions.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "farm",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "Year",
+              "quoted": false
+            },
+            "relation": {
+              "op": "name",
+              "text": "T2",
+              "quoted": false
+            }
+          },
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "Official_Name",
+              "quoted": false
+            },
+            "relation": {
+              "op": "name",
+              "text": "T1",
+              "quoted": false
+            }
+          }
+        ],
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "city",
+              "quoted": false
+            },
+            "alias": {
+              "op": "source_alias",
+              "this": {
+                "op": "name",
+                "text": "T1",
+                "quoted": false
+              }
+            }
+          }
+        },
+        "joins": [
+          {
+            "op": "join",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "farm_competition",
+                "quoted": false
+              },
+              "alias": {
+                "op": "source_alias",
+                "this": {
+                  "op": "name",
+                  "text": "T2",
+                  "quoted": false
+                }
+              }
+            },
+            "on": {
+              "op": "eq",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "City_ID",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              },
+              "expression": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "Host_city_ID",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T2",
+                  "quoted": false
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "semantic_config_ref": "semantic_configs/farm.json",
+    "schema_ref": "schemas/farm.json",
+    "schema_ddl_ref": "schemas/farm.sql",
+    "target_sql": "SELECT T2.Year ,  T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID",
+    "sql_id": "88ebdecdbca67a73b517",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 34,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "farm",
+      "dialect": "sqlite",
+      "domain_id": "agriculture_food_and_dining",
+      "domain_label_zh": "农业食品与餐饮",
+      "topic_label_zh": "农场经营与农业竞赛",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "city",
+          "label": "city",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6"
+          ]
+        },
+        {
+          "id": "farm",
+          "label": "farm",
+          "field_ids": [
+            "c7",
+            "c8",
+            "c9",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16"
+          ]
+        },
+        {
+          "id": "farm_competition",
+          "label": "farm competition",
+          "field_ids": [
+            "c17",
+            "c18",
+            "c19",
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "competition_record",
+          "label": "competition record",
+          "field_ids": [
+            "c22",
+            "c23",
+            "c24"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "city",
+          "column": "City_ID",
+          "label": "city id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "city",
+          "column": "Official_Name",
+          "label": "official name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "city",
+          "column": "Status",
+          "label": "status",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "city",
+          "column": "Area_km_2",
+          "label": "area km 2",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "city",
+          "column": "Population",
+          "label": "population",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "city",
+          "column": "Census_Ranking",
+          "label": "census ranking",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "farm",
+          "column": "Farm_ID",
+          "label": "farm id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c8",
+          "table": "farm",
+          "column": "Year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "farm",
+          "column": "Total_Horses",
+          "label": "total horses",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "farm",
+          "column": "Working_Horses",
+          "label": "working horses",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "farm",
+          "column": "Total_Cattle",
+          "label": "total cattle",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "farm",
+          "column": "Oxen",
+          "label": "oxen",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c13",
+          "table": "farm",
+          "column": "Bulls",
+          "label": "bulls",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "farm",
+          "column": "Cows",
+          "label": "cows",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "farm",
+          "column": "Pigs",
+          "label": "pigs",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c16",
+          "table": "farm",
+          "column": "Sheep_and_Goats",
+          "label": "sheep and goats",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c17",
+          "table": "farm_competition",
+          "column": "Competition_ID",
+          "label": "competition id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c18",
+          "table": "farm_competition",
+          "column": "Year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c19",
+          "table": "farm_competition",
+          "column": "Theme",
+          "label": "theme",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c20",
+          "table": "farm_competition",
+          "column": "Host_city_ID",
+          "label": "host city id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "farm_competition",
+          "column": "Hosts",
+          "label": "hosts",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "competition_record",
+          "column": "Competition_ID",
+          "label": "competition id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c23",
+          "table": "competition_record",
+          "column": "Farm_ID",
+          "label": "farm id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "competition_record",
+          "column": "Rank",
+          "label": "rank",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "farm_competition.Host_city_ID",
+          "to": "city.City_ID"
+        },
+        {
+          "from": "competition_record.Farm_ID",
+          "to": "farm.Farm_ID"
+        },
+        {
+          "from": "competition_record.Competition_ID",
+          "to": "farm_competition.Competition_ID"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_max": {
+          "id": "agg_max",
+          "kind": "parameterized_aggregate",
+          "operator": "Max",
+          "label": "Max over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"city\" (\n  \"City_ID\" REAL,\n  \"Official_Name\" TEXT,\n  \"Status\" TEXT,\n  \"Area_km_2\" REAL,\n  \"Population\" REAL,\n  \"Census_Ranking\" TEXT\n);\n\nCREATE TABLE \"farm\" (\n  \"Farm_ID\" REAL,\n  \"Year\" REAL,\n  \"Total_Horses\" REAL,\n  \"Working_Horses\" REAL,\n  \"Total_Cattle\" REAL,\n  \"Oxen\" REAL,\n  \"Bulls\" REAL,\n  \"Cows\" REAL,\n  \"Pigs\" REAL,\n  \"Sheep_and_Goats\" REAL\n);\n\nCREATE TABLE \"farm_competition\" (\n  \"Competition_ID\" REAL,\n  \"Year\" REAL,\n  \"Theme\" TEXT,\n  \"Host_city_ID\" REAL,\n  \"Hosts\" TEXT\n);\n\nCREATE TABLE \"competition_record\" (\n  \"Competition_ID\" REAL,\n  \"Farm_ID\" REAL,\n  \"Rank\" REAL\n);"
+  },
+  {
+    "id": "spider_train_00056",
+    "db_id": "student_assessment",
+    "domain_id": "education_and_campus",
+    "original_question": "which course has most number of registered students?",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "student_assessment",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "course_name",
+              "quoted": false
+            },
+            "relation": {
+              "op": "name",
+              "text": "T1",
+              "quoted": false
+            }
+          }
+        ],
+        "row_limit": {
+          "op": "limit",
+          "expression": {
+            "op": "value",
+            "value": "1",
+            "is_text": false
+          }
+        },
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "courses",
+              "quoted": false
+            },
+            "alias": {
+              "op": "source_alias",
+              "this": {
+                "op": "name",
+                "text": "T1",
+                "quoted": false
+              }
+            }
+          }
+        },
+        "joins": [
+          {
+            "op": "join",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "student_course_registrations",
+                "quoted": false
+              },
+              "alias": {
+                "op": "source_alias",
+                "this": {
+                  "op": "name",
+                  "text": "T2",
+                  "quoted": false
+                }
+              }
+            },
+            "on": {
+              "op": "eq",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "course_id",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              },
+              "expression": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "course_Id",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T2",
+                  "quoted": false
+                }
+              }
+            }
+          }
+        ],
+        "group_by": {
+          "op": "group",
+          "expressions": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "course_id",
+                "quoted": false
+              },
+              "relation": {
+                "op": "name",
+                "text": "T1",
+                "quoted": false
+              }
+            }
+          ]
+        },
+        "sort": {
+          "op": "order",
+          "expressions": [
+            {
+              "op": "ordered",
+              "this": {
+                "metric": "agg_count",
+                "arguments": {
+                  "this": {
+                    "op": "star"
+                  },
+                  "expressions": [],
+                  "big_int": true
+                }
+              },
+              "desc": true,
+              "nulls_first": false
+            }
+          ]
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/student_assessment.json",
+    "schema_ref": "schemas/student_assessment.json",
+    "schema_ddl_ref": "schemas/student_assessment.sql",
+    "target_sql": "SELECT T1.course_name FROM courses AS T1 JOIN student_course_registrations AS T2 ON T1.course_id = T2.course_Id GROUP BY T1.course_id ORDER BY count(*) DESC LIMIT 1",
+    "sql_id": "917abdc077e23c09ed35",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 56,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "student_assessment",
+      "dialect": "sqlite",
+      "domain_id": "education_and_campus",
+      "domain_label_zh": "教育教学与校园管理",
+      "topic_label_zh": "学生课程出勤与资格考核",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "Addresses",
+          "label": "addresses",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7"
+          ]
+        },
+        {
+          "id": "People",
+          "label": "people",
+          "field_ids": [
+            "c8",
+            "c9",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15"
+          ]
+        },
+        {
+          "id": "Students",
+          "label": "students",
+          "field_ids": [
+            "c16",
+            "c17"
+          ]
+        },
+        {
+          "id": "Courses",
+          "label": "courses",
+          "field_ids": [
+            "c18",
+            "c19",
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "People_Addresses",
+          "label": "people addresses",
+          "field_ids": [
+            "c22",
+            "c23",
+            "c24",
+            "c25",
+            "c26"
+          ]
+        },
+        {
+          "id": "Student_Course_Registrations",
+          "label": "student course registrations",
+          "field_ids": [
+            "c27",
+            "c28",
+            "c29"
+          ]
+        },
+        {
+          "id": "Student_Course_Attendance",
+          "label": "student course attendance",
+          "field_ids": [
+            "c30",
+            "c31",
+            "c32"
+          ]
+        },
+        {
+          "id": "Candidates",
+          "label": "candidates",
+          "field_ids": [
+            "c33",
+            "c34"
+          ]
+        },
+        {
+          "id": "Candidate_Assessments",
+          "label": "candidate assessments",
+          "field_ids": [
+            "c35",
+            "c36",
+            "c37",
+            "c38"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "Addresses",
+          "column": "address_id",
+          "label": "address id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "Addresses",
+          "column": "line_1",
+          "label": "line 1",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "Addresses",
+          "column": "line_2",
+          "label": "line 2",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "Addresses",
+          "column": "city",
+          "label": "city",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "Addresses",
+          "column": "zip_postcode",
+          "label": "zip postcode",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "Addresses",
+          "column": "state_province_county",
+          "label": "state province county",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "Addresses",
+          "column": "country",
+          "label": "country",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "People",
+          "column": "person_id",
+          "label": "person id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c9",
+          "table": "People",
+          "column": "first_name",
+          "label": "first name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "People",
+          "column": "middle_name",
+          "label": "middle name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "People",
+          "column": "last_name",
+          "label": "last name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "People",
+          "column": "cell_mobile_number",
+          "label": "cell mobile number",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c13",
+          "table": "People",
+          "column": "email_address",
+          "label": "email address",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "People",
+          "column": "login_name",
+          "label": "login name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "People",
+          "column": "password",
+          "label": "password",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c16",
+          "table": "Students",
+          "column": "student_id",
+          "label": "student id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c17",
+          "table": "Students",
+          "column": "student_details",
+          "label": "student details",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c18",
+          "table": "Courses",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c19",
+          "table": "Courses",
+          "column": "course_name",
+          "label": "course name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c20",
+          "table": "Courses",
+          "column": "course_description",
+          "label": "course description",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "Courses",
+          "column": "other_details",
+          "label": "other details",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "People_Addresses",
+          "column": "person_address_id",
+          "label": "person address id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c23",
+          "table": "People_Addresses",
+          "column": "person_id",
+          "label": "person id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "People_Addresses",
+          "column": "address_id",
+          "label": "address id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c25",
+          "table": "People_Addresses",
+          "column": "date_from",
+          "label": "date from",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c26",
+          "table": "People_Addresses",
+          "column": "date_to",
+          "label": "date to",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c27",
+          "table": "Student_Course_Registrations",
+          "column": "student_id",
+          "label": "student id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c28",
+          "table": "Student_Course_Registrations",
+          "column": "course_id",
+          "label": "course id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c29",
+          "table": "Student_Course_Registrations",
+          "column": "registration_date",
+          "label": "registration date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c30",
+          "table": "Student_Course_Attendance",
+          "column": "student_id",
+          "label": "student id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c31",
+          "table": "Student_Course_Attendance",
+          "column": "course_id",
+          "label": "course id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c32",
+          "table": "Student_Course_Attendance",
+          "column": "date_of_attendance",
+          "label": "date of attendance",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c33",
+          "table": "Candidates",
+          "column": "candidate_id",
+          "label": "candidate id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c34",
+          "table": "Candidates",
+          "column": "candidate_details",
+          "label": "candidate details",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c35",
+          "table": "Candidate_Assessments",
+          "column": "candidate_id",
+          "label": "candidate id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c36",
+          "table": "Candidate_Assessments",
+          "column": "qualification",
+          "label": "qualification",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c37",
+          "table": "Candidate_Assessments",
+          "column": "assessment_date",
+          "label": "assessment date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c38",
+          "table": "Candidate_Assessments",
+          "column": "asessment_outcome_code",
+          "label": "asessment outcome code",
+          "type": "text",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Students.student_id",
+          "to": "People.person_id"
+        },
+        {
+          "from": "People_Addresses.address_id",
+          "to": "Addresses.address_id"
+        },
+        {
+          "from": "People_Addresses.person_id",
+          "to": "People.person_id"
+        },
+        {
+          "from": "Student_Course_Registrations.course_id",
+          "to": "Courses.course_id"
+        },
+        {
+          "from": "Student_Course_Registrations.student_id",
+          "to": "Students.student_id"
+        },
+        {
+          "from": "Student_Course_Attendance.student_id",
+          "to": "Student_Course_Registrations.student_id"
+        },
+        {
+          "from": "Student_Course_Attendance.course_id",
+          "to": "Student_Course_Registrations.course_id"
+        },
+        {
+          "from": "Candidates.candidate_id",
+          "to": "People.person_id"
+        },
+        {
+          "from": "Candidate_Assessments.candidate_id",
+          "to": "Candidates.candidate_id"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"Addresses\" (\n  \"address_id\" REAL,\n  \"line_1\" TEXT,\n  \"line_2\" TEXT,\n  \"city\" TEXT,\n  \"zip_postcode\" TEXT,\n  \"state_province_county\" TEXT,\n  \"country\" TEXT\n);\n\nCREATE TABLE \"People\" (\n  \"person_id\" REAL,\n  \"first_name\" TEXT,\n  \"middle_name\" TEXT,\n  \"last_name\" TEXT,\n  \"cell_mobile_number\" TEXT,\n  \"email_address\" TEXT,\n  \"login_name\" TEXT,\n  \"password\" TEXT\n);\n\nCREATE TABLE \"Students\" (\n  \"student_id\" REAL,\n  \"student_details\" TEXT\n);\n\nCREATE TABLE \"Courses\" (\n  \"course_id\" TEXT,\n  \"course_name\" TEXT,\n  \"course_description\" TEXT,\n  \"other_details\" TEXT\n);\n\nCREATE TABLE \"People_Addresses\" (\n  \"person_address_id\" REAL,\n  \"person_id\" REAL,\n  \"address_id\" REAL,\n  \"date_from\" TEXT,\n  \"date_to\" TEXT\n);\n\nCREATE TABLE \"Student_Course_Registrations\" (\n  \"student_id\" REAL,\n  \"course_id\" REAL,\n  \"registration_date\" TEXT\n);\n\nCREATE TABLE \"Student_Course_Attendance\" (\n  \"student_id\" REAL,\n  \"course_id\" REAL,\n  \"date_of_attendance\" TEXT\n);\n\nCREATE TABLE \"Candidates\" (\n  \"candidate_id\" REAL,\n  \"candidate_details\" TEXT\n);\n\nCREATE TABLE \"Candidate_Assessments\" (\n  \"candidate_id\" REAL,\n  \"qualification\" TEXT,\n  \"assessment_date\" TEXT,\n  \"asessment_outcome_code\" TEXT\n);"
+  },
+  {
+    "id": "spider_train_00141",
+    "db_id": "bike_1",
+    "domain_id": "ground_transport",
+    "original_question": "What are the ids of stations that are located in San Francisco and have average bike availability above 10.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "bike_1",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "intersect",
+        "this": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "id",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "station",
+                "quoted": false
+              }
+            }
+          },
+          "filter": {
+            "op": "where",
+            "this": {
+              "op": "eq",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "city",
+                  "quoted": false
+                }
+              },
+              "expression": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "San Francisco",
+                  "quoted": true
+                }
+              }
+            }
+          }
+        },
+        "distinct": true,
+        "expression": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "station_id",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "status",
+                "quoted": false
+              }
+            }
+          },
+          "group_by": {
+            "op": "group",
+            "expressions": [
+              {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "station_id",
+                  "quoted": false
+                }
+              }
+            ]
+          },
+          "having": {
+            "op": "having",
+            "this": {
+              "op": "gt",
+              "this": {
+                "metric": "agg_avg",
+                "arguments": {
+                  "this": {
+                    "op": "field",
+                    "name": {
+                      "op": "name",
+                      "text": "bikes_available",
+                      "quoted": false
+                    }
+                  }
+                }
+              },
+              "expression": {
+                "op": "value",
+                "value": "10",
+                "is_text": false
+              }
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/bike_1.json",
+    "schema_ref": "schemas/bike_1.json",
+    "schema_ddl_ref": "schemas/bike_1.sql",
+    "target_sql": "SELECT id FROM station WHERE city  =  \"San Francisco\" INTERSECT SELECT station_id FROM status GROUP BY station_id HAVING avg(bikes_available)  >  10",
+    "sql_id": "7ba9ca172ee2886876e7",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 141,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "bike_1",
+      "dialect": "sqlite",
+      "domain_id": "ground_transport",
+      "domain_label_zh": "铁路与城市地面出行",
+      "topic_label_zh": "公共自行车站点行程与天气",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "station",
+          "label": "station",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7"
+          ]
+        },
+        {
+          "id": "status",
+          "label": "status",
+          "field_ids": [
+            "c8",
+            "c9",
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "trip",
+          "label": "trip",
+          "field_ids": [
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17",
+            "c18",
+            "c19",
+            "c20",
+            "c21",
+            "c22"
+          ]
+        },
+        {
+          "id": "weather",
+          "label": "weather",
+          "field_ids": [
+            "c23",
+            "c24",
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31",
+            "c32",
+            "c33",
+            "c34",
+            "c35",
+            "c36",
+            "c37",
+            "c38",
+            "c39",
+            "c40",
+            "c41",
+            "c42",
+            "c43",
+            "c44",
+            "c45",
+            "c46"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "station",
+          "column": "id",
+          "label": "id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "station",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "station",
+          "column": "lat",
+          "label": "latitude",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "station",
+          "column": "long",
+          "label": "longitude",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "station",
+          "column": "dock_count",
+          "label": "dock count",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "station",
+          "column": "city",
+          "label": "city",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "station",
+          "column": "installation_date",
+          "label": "installation date",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "status",
+          "column": "station_id",
+          "label": "station id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "status",
+          "column": "bikes_available",
+          "label": "bikes available",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "status",
+          "column": "docks_available",
+          "label": "docks available",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "status",
+          "column": "time",
+          "label": "time",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "trip",
+          "column": "id",
+          "label": "id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c13",
+          "table": "trip",
+          "column": "duration",
+          "label": "duration",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "trip",
+          "column": "start_date",
+          "label": "start date",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "trip",
+          "column": "start_station_name",
+          "label": "start station name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c16",
+          "table": "trip",
+          "column": "start_station_id",
+          "label": "start station id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c17",
+          "table": "trip",
+          "column": "end_date",
+          "label": "end date",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c18",
+          "table": "trip",
+          "column": "end_station_name",
+          "label": "end station name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c19",
+          "table": "trip",
+          "column": "end_station_id",
+          "label": "end station id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c20",
+          "table": "trip",
+          "column": "bike_id",
+          "label": "bike id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "trip",
+          "column": "subscription_type",
+          "label": "subscription type",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "trip",
+          "column": "zip_code",
+          "label": "zip code",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c23",
+          "table": "weather",
+          "column": "date",
+          "label": "date",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "weather",
+          "column": "max_temperature_f",
+          "label": "max temperature f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c25",
+          "table": "weather",
+          "column": "mean_temperature_f",
+          "label": "mean temperature f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c26",
+          "table": "weather",
+          "column": "min_temperature_f",
+          "label": "min temperature f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c27",
+          "table": "weather",
+          "column": "max_dew_point_f",
+          "label": "max dew point f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c28",
+          "table": "weather",
+          "column": "mean_dew_point_f",
+          "label": "mean dew point f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c29",
+          "table": "weather",
+          "column": "min_dew_point_f",
+          "label": "min dew point f",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c30",
+          "table": "weather",
+          "column": "max_humidity",
+          "label": "max humidity",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c31",
+          "table": "weather",
+          "column": "mean_humidity",
+          "label": "mean humidity",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c32",
+          "table": "weather",
+          "column": "min_humidity",
+          "label": "min humidity",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c33",
+          "table": "weather",
+          "column": "max_sea_level_pressure_inches",
+          "label": "max sea level pressure inches",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c34",
+          "table": "weather",
+          "column": "mean_sea_level_pressure_inches",
+          "label": "mean sea level pressure inches",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c35",
+          "table": "weather",
+          "column": "min_sea_level_pressure_inches",
+          "label": "min sea level pressure inches",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c36",
+          "table": "weather",
+          "column": "max_visibility_miles",
+          "label": "max visibility miles",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c37",
+          "table": "weather",
+          "column": "mean_visibility_miles",
+          "label": "mean visibility miles",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c38",
+          "table": "weather",
+          "column": "min_visibility_miles",
+          "label": "min visibility miles",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c39",
+          "table": "weather",
+          "column": "max_wind_Speed_mph",
+          "label": "max wind speed mph",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c40",
+          "table": "weather",
+          "column": "mean_wind_speed_mph",
+          "label": "mean wind speed mph",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c41",
+          "table": "weather",
+          "column": "max_gust_speed_mph",
+          "label": "max gust speed mph",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c42",
+          "table": "weather",
+          "column": "precipitation_inches",
+          "label": "precipitation inches",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c43",
+          "table": "weather",
+          "column": "cloud_cover",
+          "label": "cloud cover",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c44",
+          "table": "weather",
+          "column": "events",
+          "label": "events",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c45",
+          "table": "weather",
+          "column": "wind_dir_degrees",
+          "label": "wind dir degrees",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c46",
+          "table": "weather",
+          "column": "zip_code",
+          "label": "zip code",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "status.station_id",
+          "to": "station.id"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_max": {
+          "id": "agg_max",
+          "kind": "parameterized_aggregate",
+          "operator": "Max",
+          "label": "Max over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_sum": {
+          "id": "agg_sum",
+          "kind": "parameterized_aggregate",
+          "operator": "Sum",
+          "label": "Sum over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"station\" (\n  \"id\" REAL,\n  \"name\" TEXT,\n  \"lat\" REAL,\n  \"long\" REAL,\n  \"dock_count\" REAL,\n  \"city\" TEXT,\n  \"installation_date\" TEXT\n);\n\nCREATE TABLE \"status\" (\n  \"station_id\" REAL,\n  \"bikes_available\" REAL,\n  \"docks_available\" REAL,\n  \"time\" TEXT\n);\n\nCREATE TABLE \"trip\" (\n  \"id\" REAL,\n  \"duration\" REAL,\n  \"start_date\" TEXT,\n  \"start_station_name\" TEXT,\n  \"start_station_id\" REAL,\n  \"end_date\" TEXT,\n  \"end_station_name\" TEXT,\n  \"end_station_id\" REAL,\n  \"bike_id\" REAL,\n  \"subscription_type\" TEXT,\n  \"zip_code\" REAL\n);\n\nCREATE TABLE \"weather\" (\n  \"date\" TEXT,\n  \"max_temperature_f\" REAL,\n  \"mean_temperature_f\" REAL,\n  \"min_temperature_f\" REAL,\n  \"max_dew_point_f\" REAL,\n  \"mean_dew_point_f\" REAL,\n  \"min_dew_point_f\" REAL,\n  \"max_humidity\" REAL,\n  \"mean_humidity\" REAL,\n  \"min_humidity\" REAL,\n  \"max_sea_level_pressure_inches\" REAL,\n  \"mean_sea_level_pressure_inches\" REAL,\n  \"min_sea_level_pressure_inches\" REAL,\n  \"max_visibility_miles\" REAL,\n  \"mean_visibility_miles\" REAL,\n  \"min_visibility_miles\" REAL,\n  \"max_wind_Speed_mph\" REAL,\n  \"mean_wind_speed_mph\" REAL,\n  \"max_gust_speed_mph\" REAL,\n  \"precipitation_inches\" REAL,\n  \"cloud_cover\" REAL,\n  \"events\" TEXT,\n  \"wind_dir_degrees\" REAL,\n  \"zip_code\" REAL\n);"
+  },
+  {
+    "id": "spider_train_00269",
+    "db_id": "musical",
+    "domain_id": "music_and_performing_arts",
+    "original_question": "What are the names of musicals who have no actors?",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "musical",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "Name",
+              "quoted": false
+            }
+          }
+        ],
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "musical",
+              "quoted": false
+            }
+          }
+        },
+        "filter": {
+          "op": "where",
+          "this": {
+            "op": "not",
+            "this": {
+              "op": "in",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "Musical_ID",
+                  "quoted": false
+                }
+              },
+              "query": {
+                "op": "subquery",
+                "this": {
+                  "op": "query",
+                  "outputs": [
+                    {
+                      "op": "field",
+                      "name": {
+                        "op": "name",
+                        "text": "Musical_ID",
+                        "quoted": false
+                      }
+                    }
+                  ],
+                  "source": {
+                    "op": "from",
+                    "this": {
+                      "op": "entity",
+                      "name": {
+                        "op": "name",
+                        "text": "actor",
+                        "quoted": false
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/musical.json",
+    "schema_ref": "schemas/musical.json",
+    "schema_ddl_ref": "schemas/musical.sql",
+    "target_sql": "SELECT Name FROM musical WHERE Musical_ID NOT IN (SELECT Musical_ID FROM actor)",
+    "sql_id": "193c870b4fc235935094",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 269,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "musical",
+      "dialect": "sqlite",
+      "domain_id": "music_and_performing_arts",
+      "domain_label_zh": "音乐与舞台演出",
+      "topic_label_zh": "音乐剧作品与演员阵容",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "musical",
+          "label": "musical",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7"
+          ]
+        },
+        {
+          "id": "actor",
+          "label": "actor",
+          "field_ids": [
+            "c8",
+            "c9",
+            "c10",
+            "c11",
+            "c12",
+            "c13"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "musical",
+          "column": "Musical_ID",
+          "label": "musical id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "musical",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "musical",
+          "column": "Year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "musical",
+          "column": "Award",
+          "label": "award",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "musical",
+          "column": "Category",
+          "label": "category",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "musical",
+          "column": "Nominee",
+          "label": "nominee",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "musical",
+          "column": "Result",
+          "label": "result",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "actor",
+          "column": "Actor_ID",
+          "label": "actor id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c9",
+          "table": "actor",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "actor",
+          "column": "Musical_ID",
+          "label": "musical id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "actor",
+          "column": "Character",
+          "label": "character",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "actor",
+          "column": "Duration",
+          "label": "duration",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c13",
+          "table": "actor",
+          "column": "age",
+          "label": "age",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "actor.Musical_ID",
+          "to": "actor.Actor_ID"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"musical\" (\n  \"Musical_ID\" REAL,\n  \"Name\" TEXT,\n  \"Year\" REAL,\n  \"Award\" TEXT,\n  \"Category\" TEXT,\n  \"Nominee\" TEXT,\n  \"Result\" TEXT\n);\n\nCREATE TABLE \"actor\" (\n  \"Actor_ID\" REAL,\n  \"Name\" TEXT,\n  \"Musical_ID\" REAL,\n  \"Character\" TEXT,\n  \"Duration\" TEXT,\n  \"age\" REAL\n);"
+  },
+  {
+    "id": "spider_train_01476",
+    "db_id": "college_2",
+    "domain_id": "education_and_campus",
+    "original_question": "Find courses that ran in Fall 2009 or in Spring 2010.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "college_2",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "union",
+        "this": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "course_id",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "SECTION",
+                "quoted": false
+              }
+            }
+          },
+          "filter": {
+            "op": "where",
+            "this": {
+              "op": "and",
+              "this": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "semester",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "value",
+                  "value": "Fall",
+                  "is_text": true
+                }
+              },
+              "expression": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "YEAR",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "value",
+                  "value": "2009",
+                  "is_text": false
+                }
+              }
+            }
+          }
+        },
+        "distinct": true,
+        "expression": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "course_id",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "SECTION",
+                "quoted": false
+              }
+            }
+          },
+          "filter": {
+            "op": "where",
+            "this": {
+              "op": "and",
+              "this": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "semester",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "value",
+                  "value": "Spring",
+                  "is_text": true
+                }
+              },
+              "expression": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "YEAR",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "value",
+                  "value": "2010",
+                  "is_text": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/college_2.json",
+    "schema_ref": "schemas/college_2.json",
+    "schema_ddl_ref": "schemas/college_2.sql",
+    "target_sql": "SELECT course_id FROM SECTION WHERE semester  =  'Fall' AND YEAR  =  2009 UNION SELECT course_id FROM SECTION WHERE semester  =  'Spring' AND YEAR  =  2010",
+    "sql_id": "865c9a2a987e5b8062da",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 1476,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "college_2",
+      "dialect": "sqlite",
+      "domain_id": "education_and_campus",
+      "domain_label_zh": "教育教学与校园管理",
+      "topic_label_zh": "高校课程排课与师生选课",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "classroom",
+          "label": "classroom",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "department",
+          "label": "department",
+          "field_ids": [
+            "c4",
+            "c5",
+            "c6"
+          ]
+        },
+        {
+          "id": "course",
+          "label": "course",
+          "field_ids": [
+            "c7",
+            "c8",
+            "c9",
+            "c10"
+          ]
+        },
+        {
+          "id": "instructor",
+          "label": "instructor",
+          "field_ids": [
+            "c11",
+            "c12",
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "section",
+          "label": "section",
+          "field_ids": [
+            "c15",
+            "c16",
+            "c17",
+            "c18",
+            "c19",
+            "c20",
+            "c21"
+          ]
+        },
+        {
+          "id": "teaches",
+          "label": "teaches",
+          "field_ids": [
+            "c22",
+            "c23",
+            "c24",
+            "c25",
+            "c26"
+          ]
+        },
+        {
+          "id": "student",
+          "label": "student",
+          "field_ids": [
+            "c27",
+            "c28",
+            "c29",
+            "c30"
+          ]
+        },
+        {
+          "id": "takes",
+          "label": "takes classes",
+          "field_ids": [
+            "c31",
+            "c32",
+            "c33",
+            "c34",
+            "c35",
+            "c36"
+          ]
+        },
+        {
+          "id": "advisor",
+          "label": "advisor",
+          "field_ids": [
+            "c37",
+            "c38"
+          ]
+        },
+        {
+          "id": "time_slot",
+          "label": "time slot",
+          "field_ids": [
+            "c39",
+            "c40",
+            "c41",
+            "c42",
+            "c43",
+            "c44"
+          ]
+        },
+        {
+          "id": "prereq",
+          "label": "prerequisite",
+          "field_ids": [
+            "c45",
+            "c46"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "classroom",
+          "column": "building",
+          "label": "building",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "classroom",
+          "column": "room_number",
+          "label": "room number",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "classroom",
+          "column": "capacity",
+          "label": "capacity",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "department",
+          "column": "dept_name",
+          "label": "department name",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c5",
+          "table": "department",
+          "column": "building",
+          "label": "building",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "department",
+          "column": "budget",
+          "label": "budget",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "course",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c8",
+          "table": "course",
+          "column": "title",
+          "label": "title",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "course",
+          "column": "dept_name",
+          "label": "department name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "course",
+          "column": "credits",
+          "label": "credits",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "instructor",
+          "column": "ID",
+          "label": "id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c12",
+          "table": "instructor",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c13",
+          "table": "instructor",
+          "column": "dept_name",
+          "label": "department name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "instructor",
+          "column": "salary",
+          "label": "salary",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "section",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c16",
+          "table": "section",
+          "column": "sec_id",
+          "label": "section id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c17",
+          "table": "section",
+          "column": "semester",
+          "label": "semester",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c18",
+          "table": "section",
+          "column": "year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c19",
+          "table": "section",
+          "column": "building",
+          "label": "building",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c20",
+          "table": "section",
+          "column": "room_number",
+          "label": "room number",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "section",
+          "column": "time_slot_id",
+          "label": "time slot id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "teaches",
+          "column": "ID",
+          "label": "id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c23",
+          "table": "teaches",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "teaches",
+          "column": "sec_id",
+          "label": "section id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c25",
+          "table": "teaches",
+          "column": "semester",
+          "label": "semester",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c26",
+          "table": "teaches",
+          "column": "year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c27",
+          "table": "student",
+          "column": "ID",
+          "label": "id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c28",
+          "table": "student",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c29",
+          "table": "student",
+          "column": "dept_name",
+          "label": "department name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c30",
+          "table": "student",
+          "column": "tot_cred",
+          "label": "total credits",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c31",
+          "table": "takes",
+          "column": "ID",
+          "label": "id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c32",
+          "table": "takes",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c33",
+          "table": "takes",
+          "column": "sec_id",
+          "label": "section id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c34",
+          "table": "takes",
+          "column": "semester",
+          "label": "semester",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c35",
+          "table": "takes",
+          "column": "year",
+          "label": "year",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c36",
+          "table": "takes",
+          "column": "grade",
+          "label": "grade",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c37",
+          "table": "advisor",
+          "column": "s_ID",
+          "label": "student id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c38",
+          "table": "advisor",
+          "column": "i_ID",
+          "label": "instructor id",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c39",
+          "table": "time_slot",
+          "column": "time_slot_id",
+          "label": "time slot id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c40",
+          "table": "time_slot",
+          "column": "day",
+          "label": "day",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c41",
+          "table": "time_slot",
+          "column": "start_hr",
+          "label": "start hour",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c42",
+          "table": "time_slot",
+          "column": "start_min",
+          "label": "start minute",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c43",
+          "table": "time_slot",
+          "column": "end_hr",
+          "label": "end hour",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c44",
+          "table": "time_slot",
+          "column": "end_min",
+          "label": "end minute",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c45",
+          "table": "prereq",
+          "column": "course_id",
+          "label": "course id",
+          "type": "text",
+          "is_primary_key": true
+        },
+        {
+          "id": "c46",
+          "table": "prereq",
+          "column": "prereq_id",
+          "label": "prerequisite id",
+          "type": "text",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "course.dept_name",
+          "to": "department.dept_name"
+        },
+        {
+          "from": "instructor.dept_name",
+          "to": "department.dept_name"
+        },
+        {
+          "from": "section.building",
+          "to": "classroom.building"
+        },
+        {
+          "from": "section.room_number",
+          "to": "classroom.room_number"
+        },
+        {
+          "from": "section.course_id",
+          "to": "course.course_id"
+        },
+        {
+          "from": "teaches.ID",
+          "to": "instructor.ID"
+        },
+        {
+          "from": "teaches.course_id",
+          "to": "section.course_id"
+        },
+        {
+          "from": "teaches.sec_id",
+          "to": "section.sec_id"
+        },
+        {
+          "from": "teaches.semester",
+          "to": "section.semester"
+        },
+        {
+          "from": "teaches.year",
+          "to": "section.year"
+        },
+        {
+          "from": "student.dept_name",
+          "to": "department.dept_name"
+        },
+        {
+          "from": "takes.ID",
+          "to": "student.ID"
+        },
+        {
+          "from": "takes.course_id",
+          "to": "section.course_id"
+        },
+        {
+          "from": "takes.sec_id",
+          "to": "section.sec_id"
+        },
+        {
+          "from": "takes.semester",
+          "to": "section.semester"
+        },
+        {
+          "from": "takes.year",
+          "to": "section.year"
+        },
+        {
+          "from": "advisor.s_ID",
+          "to": "student.ID"
+        },
+        {
+          "from": "advisor.i_ID",
+          "to": "instructor.ID"
+        },
+        {
+          "from": "prereq.prereq_id",
+          "to": "course.course_id"
+        },
+        {
+          "from": "prereq.course_id",
+          "to": "course.course_id"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_sum": {
+          "id": "agg_sum",
+          "kind": "parameterized_aggregate",
+          "operator": "Sum",
+          "label": "Sum over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_max": {
+          "id": "agg_max",
+          "kind": "parameterized_aggregate",
+          "operator": "Max",
+          "label": "Max over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"classroom\" (\n  \"building\" TEXT,\n  \"room_number\" TEXT,\n  \"capacity\" REAL\n);\n\nCREATE TABLE \"department\" (\n  \"dept_name\" TEXT,\n  \"building\" TEXT,\n  \"budget\" REAL\n);\n\nCREATE TABLE \"course\" (\n  \"course_id\" TEXT,\n  \"title\" TEXT,\n  \"dept_name\" TEXT,\n  \"credits\" REAL\n);\n\nCREATE TABLE \"instructor\" (\n  \"ID\" TEXT,\n  \"name\" TEXT,\n  \"dept_name\" TEXT,\n  \"salary\" REAL\n);\n\nCREATE TABLE \"section\" (\n  \"course_id\" TEXT,\n  \"sec_id\" TEXT,\n  \"semester\" TEXT,\n  \"year\" REAL,\n  \"building\" TEXT,\n  \"room_number\" TEXT,\n  \"time_slot_id\" TEXT\n);\n\nCREATE TABLE \"teaches\" (\n  \"ID\" TEXT,\n  \"course_id\" TEXT,\n  \"sec_id\" TEXT,\n  \"semester\" TEXT,\n  \"year\" REAL\n);\n\nCREATE TABLE \"student\" (\n  \"ID\" TEXT,\n  \"name\" TEXT,\n  \"dept_name\" TEXT,\n  \"tot_cred\" REAL\n);\n\nCREATE TABLE \"takes\" (\n  \"ID\" TEXT,\n  \"course_id\" TEXT,\n  \"sec_id\" TEXT,\n  \"semester\" TEXT,\n  \"year\" REAL,\n  \"grade\" TEXT\n);\n\nCREATE TABLE \"advisor\" (\n  \"s_ID\" TEXT,\n  \"i_ID\" TEXT\n);\n\nCREATE TABLE \"time_slot\" (\n  \"time_slot_id\" TEXT,\n  \"day\" TEXT,\n  \"start_hr\" REAL,\n  \"start_min\" REAL,\n  \"end_hr\" REAL,\n  \"end_min\" REAL\n);\n\nCREATE TABLE \"prereq\" (\n  \"course_id\" TEXT,\n  \"prereq_id\" TEXT\n);"
+  },
+  {
+    "id": "spider_train_00311",
+    "db_id": "product_catalog",
+    "domain_id": "commerce_and_customer_operations",
+    "original_question": "Which catalog publisher has published the most catalogs?",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "product_catalog",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "catalog_publisher",
+              "quoted": false
+            }
+          }
+        ],
+        "row_limit": {
+          "op": "limit",
+          "expression": {
+            "op": "value",
+            "value": "1",
+            "is_text": false
+          }
+        },
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "catalogs",
+              "quoted": false
+            }
+          }
+        },
+        "group_by": {
+          "op": "group",
+          "expressions": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "catalog_publisher",
+                "quoted": false
+              }
+            }
+          ]
+        },
+        "sort": {
+          "op": "order",
+          "expressions": [
+            {
+              "op": "ordered",
+              "this": {
+                "metric": "agg_count",
+                "arguments": {
+                  "this": {
+                    "op": "star"
+                  },
+                  "expressions": [],
+                  "big_int": true
+                }
+              },
+              "desc": true,
+              "nulls_first": false
+            }
+          ]
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/product_catalog.json",
+    "schema_ref": "schemas/product_catalog.json",
+    "schema_ddl_ref": "schemas/product_catalog.sql",
+    "target_sql": "SELECT catalog_publisher FROM catalogs GROUP BY catalog_publisher ORDER BY count(*) DESC LIMIT 1",
+    "sql_id": "1d7b0137c9b30f1b6f8f",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 311,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "product_catalog",
+      "dialect": "sqlite",
+      "domain_id": "commerce_and_customer_operations",
+      "domain_label_zh": "商品流通与客户经营",
+      "topic_label_zh": "商品目录层级与可扩展属性",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "Attribute_Definitions",
+          "label": "attribute definitions",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "Catalogs",
+          "label": "catalogs",
+          "field_ids": [
+            "c4",
+            "c5",
+            "c6",
+            "c7",
+            "c8"
+          ]
+        },
+        {
+          "id": "Catalog_Structure",
+          "label": "catalog structure",
+          "field_ids": [
+            "c9",
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "Catalog_Contents",
+          "label": "catalog contents",
+          "field_ids": [
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17",
+            "c18",
+            "c19",
+            "c20",
+            "c21",
+            "c22",
+            "c23",
+            "c24",
+            "c25"
+          ]
+        },
+        {
+          "id": "Catalog_Contents_Additional_Attributes",
+          "label": "catalog contents additional attributes",
+          "field_ids": [
+            "c26",
+            "c27",
+            "c28",
+            "c29"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "Attribute_Definitions",
+          "column": "attribute_id",
+          "label": "attribute id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "Attribute_Definitions",
+          "column": "attribute_name",
+          "label": "attribute name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "Attribute_Definitions",
+          "column": "attribute_data_type",
+          "label": "attribute data type",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "Catalogs",
+          "column": "catalog_id",
+          "label": "catalog id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c5",
+          "table": "Catalogs",
+          "column": "catalog_name",
+          "label": "catalog name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "Catalogs",
+          "column": "catalog_publisher",
+          "label": "catalog publisher",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "Catalogs",
+          "column": "date_of_publication",
+          "label": "date of publication",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "Catalogs",
+          "column": "date_of_latest_revision",
+          "label": "date of latest revision",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "Catalog_Structure",
+          "column": "catalog_level_number",
+          "label": "catalog level number",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c10",
+          "table": "Catalog_Structure",
+          "column": "catalog_id",
+          "label": "catalog id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "Catalog_Structure",
+          "column": "catalog_level_name",
+          "label": "catalog level name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "Catalog_Contents",
+          "column": "catalog_entry_id",
+          "label": "catalog entry id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c13",
+          "table": "Catalog_Contents",
+          "column": "catalog_level_number",
+          "label": "catalog level number",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "Catalog_Contents",
+          "column": "parent_entry_id",
+          "label": "parent entry id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "Catalog_Contents",
+          "column": "previous_entry_id",
+          "label": "previous entry id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c16",
+          "table": "Catalog_Contents",
+          "column": "next_entry_id",
+          "label": "next entry id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c17",
+          "table": "Catalog_Contents",
+          "column": "catalog_entry_name",
+          "label": "catalog entry name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c18",
+          "table": "Catalog_Contents",
+          "column": "product_stock_number",
+          "label": "product stock number",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c19",
+          "table": "Catalog_Contents",
+          "column": "price_in_dollars",
+          "label": "price in dollars",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c20",
+          "table": "Catalog_Contents",
+          "column": "price_in_euros",
+          "label": "price in euros",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "Catalog_Contents",
+          "column": "price_in_pounds",
+          "label": "price in pounds",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "Catalog_Contents",
+          "column": "capacity",
+          "label": "capacity",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c23",
+          "table": "Catalog_Contents",
+          "column": "length",
+          "label": "length",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "Catalog_Contents",
+          "column": "height",
+          "label": "height",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c25",
+          "table": "Catalog_Contents",
+          "column": "width",
+          "label": "width",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c26",
+          "table": "Catalog_Contents_Additional_Attributes",
+          "column": "catalog_entry_id",
+          "label": "catalog entry id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c27",
+          "table": "Catalog_Contents_Additional_Attributes",
+          "column": "catalog_level_number",
+          "label": "catalog level number",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c28",
+          "table": "Catalog_Contents_Additional_Attributes",
+          "column": "attribute_id",
+          "label": "attribute id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c29",
+          "table": "Catalog_Contents_Additional_Attributes",
+          "column": "attribute_value",
+          "label": "attribute value",
+          "type": "text",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Catalog_Structure.catalog_id",
+          "to": "Catalogs.catalog_id"
+        },
+        {
+          "from": "Catalog_Contents.catalog_level_number",
+          "to": "Catalog_Structure.catalog_level_number"
+        },
+        {
+          "from": "Catalog_Contents_Additional_Attributes.catalog_level_number",
+          "to": "Catalog_Structure.catalog_level_number"
+        },
+        {
+          "from": "Catalog_Contents_Additional_Attributes.catalog_entry_id",
+          "to": "Catalog_Contents.catalog_entry_id"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"Attribute_Definitions\" (\n  \"attribute_id\" REAL,\n  \"attribute_name\" TEXT,\n  \"attribute_data_type\" TEXT\n);\n\nCREATE TABLE \"Catalogs\" (\n  \"catalog_id\" REAL,\n  \"catalog_name\" TEXT,\n  \"catalog_publisher\" TEXT,\n  \"date_of_publication\" TEXT,\n  \"date_of_latest_revision\" TEXT\n);\n\nCREATE TABLE \"Catalog_Structure\" (\n  \"catalog_level_number\" REAL,\n  \"catalog_id\" REAL,\n  \"catalog_level_name\" TEXT\n);\n\nCREATE TABLE \"Catalog_Contents\" (\n  \"catalog_entry_id\" REAL,\n  \"catalog_level_number\" REAL,\n  \"parent_entry_id\" REAL,\n  \"previous_entry_id\" REAL,\n  \"next_entry_id\" REAL,\n  \"catalog_entry_name\" TEXT,\n  \"product_stock_number\" TEXT,\n  \"price_in_dollars\" REAL,\n  \"price_in_euros\" REAL,\n  \"price_in_pounds\" REAL,\n  \"capacity\" TEXT,\n  \"length\" TEXT,\n  \"height\" TEXT,\n  \"width\" TEXT\n);\n\nCREATE TABLE \"Catalog_Contents_Additional_Attributes\" (\n  \"catalog_entry_id\" REAL,\n  \"catalog_level_number\" REAL,\n  \"attribute_id\" REAL,\n  \"attribute_value\" TEXT\n);"
+  },
+  {
+    "id": "spider_train_00817",
+    "db_id": "chinook_1",
+    "domain_id": "commerce_and_customer_operations",
+    "original_question": "Find the names of all artists that have \"a\" in their names.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "chinook_1",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "op": "field",
+            "name": {
+              "op": "name",
+              "text": "Name",
+              "quoted": false
+            }
+          }
+        ],
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "ARTIST",
+              "quoted": false
+            }
+          }
+        },
+        "filter": {
+          "op": "where",
+          "this": {
+            "op": "like",
+            "this": {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "Name",
+                "quoted": false
+              }
+            },
+            "expression": {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "%a%",
+                "quoted": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/chinook_1.json",
+    "schema_ref": "schemas/chinook_1.json",
+    "schema_ddl_ref": "schemas/chinook_1.sql",
+    "target_sql": "SELECT Name FROM ARTIST WHERE Name LIKE \"%a%\"",
+    "sql_id": "cd33229efa9010c241f8",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 817,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "chinook_1",
+      "dialect": "sqlite",
+      "domain_id": "commerce_and_customer_operations",
+      "domain_label_zh": "商品流通与客户经营",
+      "topic_label_zh": "数字音乐商店客户发票与播放列表",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "Album",
+          "label": "album",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "Artist",
+          "label": "artist",
+          "field_ids": [
+            "c4",
+            "c5"
+          ]
+        },
+        {
+          "id": "Customer",
+          "label": "customer",
+          "field_ids": [
+            "c6",
+            "c7",
+            "c8",
+            "c9",
+            "c10",
+            "c11",
+            "c12",
+            "c13",
+            "c14",
+            "c15",
+            "c16",
+            "c17",
+            "c18"
+          ]
+        },
+        {
+          "id": "Employee",
+          "label": "employee",
+          "field_ids": [
+            "c19",
+            "c20",
+            "c21",
+            "c22",
+            "c23",
+            "c24",
+            "c25",
+            "c26",
+            "c27",
+            "c28",
+            "c29",
+            "c30",
+            "c31",
+            "c32",
+            "c33"
+          ]
+        },
+        {
+          "id": "Genre",
+          "label": "genre",
+          "field_ids": [
+            "c34",
+            "c35"
+          ]
+        },
+        {
+          "id": "Invoice",
+          "label": "invoice",
+          "field_ids": [
+            "c36",
+            "c37",
+            "c38",
+            "c39",
+            "c40",
+            "c41",
+            "c42",
+            "c43",
+            "c44"
+          ]
+        },
+        {
+          "id": "InvoiceLine",
+          "label": "invoice line",
+          "field_ids": [
+            "c45",
+            "c46",
+            "c47",
+            "c48",
+            "c49"
+          ]
+        },
+        {
+          "id": "MediaType",
+          "label": "media type",
+          "field_ids": [
+            "c50",
+            "c51"
+          ]
+        },
+        {
+          "id": "Playlist",
+          "label": "playlist",
+          "field_ids": [
+            "c52",
+            "c53"
+          ]
+        },
+        {
+          "id": "PlaylistTrack",
+          "label": "playlist track",
+          "field_ids": [
+            "c54",
+            "c55"
+          ]
+        },
+        {
+          "id": "Track",
+          "label": "track",
+          "field_ids": [
+            "c56",
+            "c57",
+            "c58",
+            "c59",
+            "c60",
+            "c61",
+            "c62",
+            "c63",
+            "c64"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "Album",
+          "column": "AlbumId",
+          "label": "album id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "Album",
+          "column": "Title",
+          "label": "title",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "Album",
+          "column": "ArtistId",
+          "label": "artist id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "Artist",
+          "column": "ArtistId",
+          "label": "artist id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c5",
+          "table": "Artist",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "Customer",
+          "column": "CustomerId",
+          "label": "customer id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c7",
+          "table": "Customer",
+          "column": "FirstName",
+          "label": "first name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "Customer",
+          "column": "LastName",
+          "label": "last name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "Customer",
+          "column": "Company",
+          "label": "company",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "Customer",
+          "column": "Address",
+          "label": "address",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "Customer",
+          "column": "City",
+          "label": "city",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "Customer",
+          "column": "State",
+          "label": "state",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c13",
+          "table": "Customer",
+          "column": "Country",
+          "label": "country",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "Customer",
+          "column": "PostalCode",
+          "label": "postal code",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "Customer",
+          "column": "Phone",
+          "label": "phone",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c16",
+          "table": "Customer",
+          "column": "Fax",
+          "label": "fax",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c17",
+          "table": "Customer",
+          "column": "Email",
+          "label": "email",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c18",
+          "table": "Customer",
+          "column": "SupportRepId",
+          "label": "support representative id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c19",
+          "table": "Employee",
+          "column": "EmployeeId",
+          "label": "employee id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c20",
+          "table": "Employee",
+          "column": "LastName",
+          "label": "last name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c21",
+          "table": "Employee",
+          "column": "FirstName",
+          "label": "first name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c22",
+          "table": "Employee",
+          "column": "Title",
+          "label": "title",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c23",
+          "table": "Employee",
+          "column": "ReportsTo",
+          "label": "reports to",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c24",
+          "table": "Employee",
+          "column": "BirthDate",
+          "label": "birth date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c25",
+          "table": "Employee",
+          "column": "HireDate",
+          "label": "hire date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c26",
+          "table": "Employee",
+          "column": "Address",
+          "label": "address",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c27",
+          "table": "Employee",
+          "column": "City",
+          "label": "city",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c28",
+          "table": "Employee",
+          "column": "State",
+          "label": "state",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c29",
+          "table": "Employee",
+          "column": "Country",
+          "label": "country",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c30",
+          "table": "Employee",
+          "column": "PostalCode",
+          "label": "postal code",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c31",
+          "table": "Employee",
+          "column": "Phone",
+          "label": "phone",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c32",
+          "table": "Employee",
+          "column": "Fax",
+          "label": "fax",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c33",
+          "table": "Employee",
+          "column": "Email",
+          "label": "email",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c34",
+          "table": "Genre",
+          "column": "GenreId",
+          "label": "genre id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c35",
+          "table": "Genre",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c36",
+          "table": "Invoice",
+          "column": "InvoiceId",
+          "label": "invoice id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c37",
+          "table": "Invoice",
+          "column": "CustomerId",
+          "label": "customer id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c38",
+          "table": "Invoice",
+          "column": "InvoiceDate",
+          "label": "invoice date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c39",
+          "table": "Invoice",
+          "column": "BillingAddress",
+          "label": "billing address",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c40",
+          "table": "Invoice",
+          "column": "BillingCity",
+          "label": "billing city",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c41",
+          "table": "Invoice",
+          "column": "BillingState",
+          "label": "billing state",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c42",
+          "table": "Invoice",
+          "column": "BillingCountry",
+          "label": "billing country",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c43",
+          "table": "Invoice",
+          "column": "BillingPostalCode",
+          "label": "billing postal code",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c44",
+          "table": "Invoice",
+          "column": "Total",
+          "label": "total",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c45",
+          "table": "InvoiceLine",
+          "column": "InvoiceLineId",
+          "label": "invoice line id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c46",
+          "table": "InvoiceLine",
+          "column": "InvoiceId",
+          "label": "invoice id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c47",
+          "table": "InvoiceLine",
+          "column": "TrackId",
+          "label": "track id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c48",
+          "table": "InvoiceLine",
+          "column": "UnitPrice",
+          "label": "unit price",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c49",
+          "table": "InvoiceLine",
+          "column": "Quantity",
+          "label": "quantity",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c50",
+          "table": "MediaType",
+          "column": "MediaTypeId",
+          "label": "media type id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c51",
+          "table": "MediaType",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c52",
+          "table": "Playlist",
+          "column": "PlaylistId",
+          "label": "play list id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c53",
+          "table": "Playlist",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c54",
+          "table": "PlaylistTrack",
+          "column": "PlaylistId",
+          "label": "play list id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c55",
+          "table": "PlaylistTrack",
+          "column": "TrackId",
+          "label": "track id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c56",
+          "table": "Track",
+          "column": "TrackId",
+          "label": "track id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c57",
+          "table": "Track",
+          "column": "Name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c58",
+          "table": "Track",
+          "column": "AlbumId",
+          "label": "album id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c59",
+          "table": "Track",
+          "column": "MediaTypeId",
+          "label": "media type id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c60",
+          "table": "Track",
+          "column": "GenreId",
+          "label": "genre id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c61",
+          "table": "Track",
+          "column": "Composer",
+          "label": "composer",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c62",
+          "table": "Track",
+          "column": "Milliseconds",
+          "label": "milliseconds",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c63",
+          "table": "Track",
+          "column": "Bytes",
+          "label": "bytes",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c64",
+          "table": "Track",
+          "column": "UnitPrice",
+          "label": "unit price",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "Album.ArtistId",
+          "to": "Artist.ArtistId"
+        },
+        {
+          "from": "Customer.SupportRepId",
+          "to": "Employee.EmployeeId"
+        },
+        {
+          "from": "Employee.ReportsTo",
+          "to": "Employee.EmployeeId"
+        },
+        {
+          "from": "Invoice.CustomerId",
+          "to": "Customer.CustomerId"
+        },
+        {
+          "from": "InvoiceLine.TrackId",
+          "to": "Track.TrackId"
+        },
+        {
+          "from": "InvoiceLine.InvoiceId",
+          "to": "Invoice.InvoiceId"
+        },
+        {
+          "from": "PlaylistTrack.TrackId",
+          "to": "Track.TrackId"
+        },
+        {
+          "from": "PlaylistTrack.PlaylistId",
+          "to": "Playlist.PlaylistId"
+        },
+        {
+          "from": "Track.MediaTypeId",
+          "to": "MediaType.MediaTypeId"
+        },
+        {
+          "from": "Track.GenreId",
+          "to": "Genre.GenreId"
+        },
+        {
+          "from": "Track.AlbumId",
+          "to": "Album.AlbumId"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_max": {
+          "id": "agg_max",
+          "kind": "parameterized_aggregate",
+          "operator": "Max",
+          "label": "Max over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"Album\" (\n  \"AlbumId\" REAL,\n  \"Title\" TEXT,\n  \"ArtistId\" REAL\n);\n\nCREATE TABLE \"Artist\" (\n  \"ArtistId\" REAL,\n  \"Name\" TEXT\n);\n\nCREATE TABLE \"Customer\" (\n  \"CustomerId\" REAL,\n  \"FirstName\" TEXT,\n  \"LastName\" TEXT,\n  \"Company\" TEXT,\n  \"Address\" TEXT,\n  \"City\" TEXT,\n  \"State\" TEXT,\n  \"Country\" TEXT,\n  \"PostalCode\" TEXT,\n  \"Phone\" TEXT,\n  \"Fax\" TEXT,\n  \"Email\" TEXT,\n  \"SupportRepId\" REAL\n);\n\nCREATE TABLE \"Employee\" (\n  \"EmployeeId\" REAL,\n  \"LastName\" TEXT,\n  \"FirstName\" TEXT,\n  \"Title\" TEXT,\n  \"ReportsTo\" REAL,\n  \"BirthDate\" TEXT,\n  \"HireDate\" TEXT,\n  \"Address\" TEXT,\n  \"City\" TEXT,\n  \"State\" TEXT,\n  \"Country\" TEXT,\n  \"PostalCode\" TEXT,\n  \"Phone\" TEXT,\n  \"Fax\" TEXT,\n  \"Email\" TEXT\n);\n\nCREATE TABLE \"Genre\" (\n  \"GenreId\" REAL,\n  \"Name\" TEXT\n);\n\nCREATE TABLE \"Invoice\" (\n  \"InvoiceId\" REAL,\n  \"CustomerId\" REAL,\n  \"InvoiceDate\" TEXT,\n  \"BillingAddress\" TEXT,\n  \"BillingCity\" TEXT,\n  \"BillingState\" TEXT,\n  \"BillingCountry\" TEXT,\n  \"BillingPostalCode\" TEXT,\n  \"Total\" REAL\n);\n\nCREATE TABLE \"InvoiceLine\" (\n  \"InvoiceLineId\" REAL,\n  \"InvoiceId\" REAL,\n  \"TrackId\" REAL,\n  \"UnitPrice\" REAL,\n  \"Quantity\" REAL\n);\n\nCREATE TABLE \"MediaType\" (\n  \"MediaTypeId\" REAL,\n  \"Name\" TEXT\n);\n\nCREATE TABLE \"Playlist\" (\n  \"PlaylistId\" REAL,\n  \"Name\" TEXT\n);\n\nCREATE TABLE \"PlaylistTrack\" (\n  \"PlaylistId\" REAL,\n  \"TrackId\" REAL\n);\n\nCREATE TABLE \"Track\" (\n  \"TrackId\" REAL,\n  \"Name\" TEXT,\n  \"AlbumId\" REAL,\n  \"MediaTypeId\" REAL,\n  \"GenreId\" REAL,\n  \"Composer\" TEXT,\n  \"Milliseconds\" REAL,\n  \"Bytes\" REAL,\n  \"UnitPrice\" REAL\n);"
+  },
+  {
+    "id": "spider_train_00231",
+    "db_id": "book_2",
+    "domain_id": "arts_exhibitions_and_publishing",
+    "original_question": "What is the number of distinct publication dates?",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "book_2",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "metric": "agg_count",
+            "arguments": {
+              "this": {
+                "op": "distinct",
+                "expressions": [
+                  {
+                    "op": "field",
+                    "name": {
+                      "op": "name",
+                      "text": "Publication_Date",
+                      "quoted": false
+                    }
+                  }
+                ]
+              },
+              "expressions": [],
+              "big_int": true
+            }
+          }
+        ],
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "publication",
+              "quoted": false
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/book_2.json",
+    "schema_ref": "schemas/book_2.json",
+    "schema_ddl_ref": "schemas/book_2.sql",
+    "target_sql": "SELECT COUNT (DISTINCT Publication_Date) FROM publication",
+    "sql_id": "a0b8e3be18431ea29046",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 231,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "book_2",
+      "dialect": "sqlite",
+      "domain_id": "arts_exhibitions_and_publishing",
+      "domain_label_zh": "文化出版与艺术展览",
+      "topic_label_zh": "图书出版物与版本资料",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "publication",
+          "label": "publication",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        },
+        {
+          "id": "book",
+          "label": "book",
+          "field_ids": [
+            "c6",
+            "c7",
+            "c8",
+            "c9"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "publication",
+          "column": "Publication_ID",
+          "label": "publication id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "publication",
+          "column": "Book_ID",
+          "label": "book id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "publication",
+          "column": "Publisher",
+          "label": "publisher",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "publication",
+          "column": "Publication_Date",
+          "label": "publication date",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "publication",
+          "column": "Price",
+          "label": "price",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "book",
+          "column": "Book_ID",
+          "label": "book id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c7",
+          "table": "book",
+          "column": "Title",
+          "label": "title",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "book",
+          "column": "Issues",
+          "label": "issues",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "book",
+          "column": "Writer",
+          "label": "writer",
+          "type": "text",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "publication.Book_ID",
+          "to": "book.Book_ID"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"publication\" (\n  \"Publication_ID\" REAL,\n  \"Book_ID\" REAL,\n  \"Publisher\" TEXT,\n  \"Publication_Date\" TEXT,\n  \"Price\" REAL\n);\n\nCREATE TABLE \"book\" (\n  \"Book_ID\" REAL,\n  \"Title\" TEXT,\n  \"Issues\" REAL,\n  \"Writer\" TEXT\n);"
+  },
+  {
+    "id": "spider_train_00353",
+    "db_id": "flight_1",
+    "domain_id": "aviation",
+    "original_question": "What is the minimum, average, and maximum distance of all aircrafts.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "flight_1",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "query",
+        "outputs": [
+          {
+            "metric": "agg_min",
+            "arguments": {
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "distance",
+                  "quoted": false
+                }
+              },
+              "expressions": []
+            }
+          },
+          {
+            "metric": "agg_avg",
+            "arguments": {
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "distance",
+                  "quoted": false
+                }
+              }
+            }
+          },
+          {
+            "metric": "agg_max",
+            "arguments": {
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "distance",
+                  "quoted": false
+                }
+              },
+              "expressions": []
+            }
+          }
+        ],
+        "source": {
+          "op": "from",
+          "this": {
+            "op": "entity",
+            "name": {
+              "op": "name",
+              "text": "Aircraft",
+              "quoted": false
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/flight_1.json",
+    "schema_ref": "schemas/flight_1.json",
+    "schema_ddl_ref": "schemas/flight_1.sql",
+    "target_sql": "SELECT min(distance) ,  avg(distance) ,  max(distance) FROM Aircraft",
+    "sql_id": "5049597f41f1ed02a29f",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 353,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "flight_1",
+      "dialect": "sqlite",
+      "domain_id": "aviation",
+      "domain_label_zh": "航空运输与飞行运营",
+      "topic_label_zh": "航空员工机型认证与航班",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "flight",
+          "label": "flight",
+          "field_ids": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "c7",
+            "c8"
+          ]
+        },
+        {
+          "id": "aircraft",
+          "label": "aircraft",
+          "field_ids": [
+            "c9",
+            "c10",
+            "c11"
+          ]
+        },
+        {
+          "id": "employee",
+          "label": "employee",
+          "field_ids": [
+            "c12",
+            "c13",
+            "c14"
+          ]
+        },
+        {
+          "id": "certificate",
+          "label": "certificate",
+          "field_ids": [
+            "c15",
+            "c16"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "flight",
+          "column": "flno",
+          "label": "flight number",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "flight",
+          "column": "origin",
+          "label": "origin",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "flight",
+          "column": "destination",
+          "label": "destination",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c4",
+          "table": "flight",
+          "column": "distance",
+          "label": "distance",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "flight",
+          "column": "departure_date",
+          "label": "departure date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "flight",
+          "column": "arrival_date",
+          "label": "arrival date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "flight",
+          "column": "price",
+          "label": "price",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c8",
+          "table": "flight",
+          "column": "aid",
+          "label": "airline id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "aircraft",
+          "column": "aid",
+          "label": "airline id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c10",
+          "table": "aircraft",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "aircraft",
+          "column": "distance",
+          "label": "distance",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c12",
+          "table": "employee",
+          "column": "eid",
+          "label": "employee id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c13",
+          "table": "employee",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c14",
+          "table": "employee",
+          "column": "salary",
+          "label": "salary",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c15",
+          "table": "certificate",
+          "column": "eid",
+          "label": "employee id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c16",
+          "table": "certificate",
+          "column": "aid",
+          "label": "airline id",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "flight.aid",
+          "to": "aircraft.aid"
+        },
+        {
+          "from": "certificate.aid",
+          "to": "aircraft.aid"
+        },
+        {
+          "from": "certificate.eid",
+          "to": "employee.eid"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {
+        "agg_count": {
+          "id": "agg_count",
+          "kind": "parameterized_aggregate",
+          "operator": "Count",
+          "label": "Count over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_min": {
+          "id": "agg_min",
+          "kind": "parameterized_aggregate",
+          "operator": "Min",
+          "label": "Min over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_avg": {
+          "id": "agg_avg",
+          "kind": "parameterized_aggregate",
+          "operator": "Avg",
+          "label": "Avg over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        },
+        "agg_max": {
+          "id": "agg_max",
+          "kind": "parameterized_aggregate",
+          "operator": "Max",
+          "label": "Max over the specified expression",
+          "null_semantics": "SQLite native aggregate semantics",
+          "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+        }
+      }
+    },
+    "schema_ddl": "CREATE TABLE \"flight\" (\n  \"flno\" REAL,\n  \"origin\" TEXT,\n  \"destination\" TEXT,\n  \"distance\" REAL,\n  \"departure_date\" TEXT,\n  \"arrival_date\" TEXT,\n  \"price\" REAL,\n  \"aid\" REAL\n);\n\nCREATE TABLE \"aircraft\" (\n  \"aid\" REAL,\n  \"name\" TEXT,\n  \"distance\" REAL\n);\n\nCREATE TABLE \"employee\" (\n  \"eid\" REAL,\n  \"name\" TEXT,\n  \"salary\" REAL\n);\n\nCREATE TABLE \"certificate\" (\n  \"eid\" REAL,\n  \"aid\" REAL\n);"
+  },
+  {
+    "id": "spider_train_00288",
+    "db_id": "twitter_1",
+    "domain_id": "social_networks_and_reviews",
+    "original_question": "Find the id of users who are followed by Mary and Susan.",
+    "query_spec": {
+      "version": "spider_semantic_v1",
+      "dataset_id": "twitter_1",
+      "semantic_version": "1.0",
+      "request": {
+        "op": "intersect",
+        "this": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "f1",
+                "quoted": false
+              },
+              "relation": {
+                "op": "name",
+                "text": "T2",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "user_profiles",
+                "quoted": false
+              },
+              "alias": {
+                "op": "source_alias",
+                "this": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              }
+            }
+          },
+          "joins": [
+            {
+              "op": "join",
+              "this": {
+                "op": "entity",
+                "name": {
+                  "op": "name",
+                  "text": "follows",
+                  "quoted": false
+                },
+                "alias": {
+                  "op": "source_alias",
+                  "this": {
+                    "op": "name",
+                    "text": "T2",
+                    "quoted": false
+                  }
+                }
+              },
+              "on": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "uid",
+                    "quoted": false
+                  },
+                  "relation": {
+                    "op": "name",
+                    "text": "T1",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "f2",
+                    "quoted": false
+                  },
+                  "relation": {
+                    "op": "name",
+                    "text": "T2",
+                    "quoted": false
+                  }
+                }
+              }
+            }
+          ],
+          "filter": {
+            "op": "where",
+            "this": {
+              "op": "eq",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "name",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              },
+              "expression": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "Mary",
+                  "quoted": true
+                }
+              }
+            }
+          }
+        },
+        "distinct": true,
+        "expression": {
+          "op": "query",
+          "outputs": [
+            {
+              "op": "field",
+              "name": {
+                "op": "name",
+                "text": "f1",
+                "quoted": false
+              },
+              "relation": {
+                "op": "name",
+                "text": "T2",
+                "quoted": false
+              }
+            }
+          ],
+          "source": {
+            "op": "from",
+            "this": {
+              "op": "entity",
+              "name": {
+                "op": "name",
+                "text": "user_profiles",
+                "quoted": false
+              },
+              "alias": {
+                "op": "source_alias",
+                "this": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              }
+            }
+          },
+          "joins": [
+            {
+              "op": "join",
+              "this": {
+                "op": "entity",
+                "name": {
+                  "op": "name",
+                  "text": "follows",
+                  "quoted": false
+                },
+                "alias": {
+                  "op": "source_alias",
+                  "this": {
+                    "op": "name",
+                    "text": "T2",
+                    "quoted": false
+                  }
+                }
+              },
+              "on": {
+                "op": "eq",
+                "this": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "uid",
+                    "quoted": false
+                  },
+                  "relation": {
+                    "op": "name",
+                    "text": "T1",
+                    "quoted": false
+                  }
+                },
+                "expression": {
+                  "op": "field",
+                  "name": {
+                    "op": "name",
+                    "text": "f2",
+                    "quoted": false
+                  },
+                  "relation": {
+                    "op": "name",
+                    "text": "T2",
+                    "quoted": false
+                  }
+                }
+              }
+            }
+          ],
+          "filter": {
+            "op": "where",
+            "this": {
+              "op": "eq",
+              "this": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "name",
+                  "quoted": false
+                },
+                "relation": {
+                  "op": "name",
+                  "text": "T1",
+                  "quoted": false
+                }
+              },
+              "expression": {
+                "op": "field",
+                "name": {
+                  "op": "name",
+                  "text": "Susan",
+                  "quoted": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "semantic_config_ref": "semantic_configs/twitter_1.json",
+    "schema_ref": "schemas/twitter_1.json",
+    "schema_ddl_ref": "schemas/twitter_1.sql",
+    "target_sql": "SELECT T2.f1 FROM user_profiles AS T1 JOIN follows AS T2 ON T1.uid  =  T2.f2 WHERE T1.name  =  \"Mary\" INTERSECT SELECT T2.f1 FROM user_profiles AS T1 JOIN follows AS T2 ON T1.uid  =  T2.f2 WHERE T1.name  =  \"Susan\"",
+    "sql_id": "a0f9026ac47d2d469e9f",
+    "provenance": {
+      "dataset": "Spider 1.0",
+      "split": "train_spider",
+      "source_index": 288,
+      "queryspec_origin": "gold_sql_derived",
+      "question_is_original": true,
+      "sql_is_original": true
+    },
+    "semantic_config": {
+      "version": "1.0",
+      "dataset_id": "twitter_1",
+      "dialect": "sqlite",
+      "domain_id": "social_networks_and_reviews",
+      "domain_label_zh": "社交关系与用户评价",
+      "topic_label_zh": "社交媒体用户关注与推文",
+      "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+      "entities": [
+        {
+          "id": "follows",
+          "label": "follows",
+          "field_ids": [
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "id": "tweets",
+          "label": "tweets",
+          "field_ids": [
+            "c3",
+            "c4",
+            "c5",
+            "c6"
+          ]
+        },
+        {
+          "id": "user_profiles",
+          "label": "user profiles",
+          "field_ids": [
+            "c7",
+            "c8",
+            "c9",
+            "c10",
+            "c11"
+          ]
+        }
+      ],
+      "fields": [
+        {
+          "id": "c1",
+          "table": "follows",
+          "column": "f1",
+          "label": "user id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c2",
+          "table": "follows",
+          "column": "f2",
+          "label": "follower id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c3",
+          "table": "tweets",
+          "column": "id",
+          "label": "id",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c4",
+          "table": "tweets",
+          "column": "uid",
+          "label": "user id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c5",
+          "table": "tweets",
+          "column": "text",
+          "label": "text",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c6",
+          "table": "tweets",
+          "column": "createdate",
+          "label": "create date",
+          "type": "time",
+          "is_primary_key": false
+        },
+        {
+          "id": "c7",
+          "table": "user_profiles",
+          "column": "uid",
+          "label": "uid",
+          "type": "number",
+          "is_primary_key": true
+        },
+        {
+          "id": "c8",
+          "table": "user_profiles",
+          "column": "name",
+          "label": "name",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c9",
+          "table": "user_profiles",
+          "column": "email",
+          "label": "email",
+          "type": "text",
+          "is_primary_key": false
+        },
+        {
+          "id": "c10",
+          "table": "user_profiles",
+          "column": "partitionid",
+          "label": "partition id",
+          "type": "number",
+          "is_primary_key": false
+        },
+        {
+          "id": "c11",
+          "table": "user_profiles",
+          "column": "followers",
+          "label": "followers",
+          "type": "number",
+          "is_primary_key": false
+        }
+      ],
+      "relationships": [
+        {
+          "from": "follows.f2",
+          "to": "user_profiles.uid"
+        },
+        {
+          "from": "follows.f1",
+          "to": "user_profiles.uid"
+        },
+        {
+          "from": "tweets.uid",
+          "to": "user_profiles.uid"
+        }
+      ],
+      "policy": {
+        "read_only": true,
+        "implicit_filters": [],
+        "default_aggregation": null,
+        "warning": "No business status, time convention, or join cardinality is inferred."
+      },
+      "metrics": {}
+    },
+    "schema_ddl": "CREATE TABLE \"follows\" (\n  \"f1\" REAL,\n  \"f2\" REAL\n);\n\nCREATE TABLE \"tweets\" (\n  \"id\" REAL,\n  \"uid\" REAL,\n  \"text\" TEXT,\n  \"createdate\" TEXT\n);\n\nCREATE TABLE \"user_profiles\" (\n  \"uid\" REAL,\n  \"name\" TEXT,\n  \"email\" TEXT,\n  \"partitionid\" REAL,\n  \"followers\" REAL\n);"
+  }
+]

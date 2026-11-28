@@ -1,0 +1,551 @@
+{
+  "db_id": "insurance_fnol",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Services",
+      "label": "services",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Available_Policies",
+      "label": "available policies",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Customers_Policies",
+      "label": "customers policies",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "First_Notification_of_Loss",
+      "label": "first notification of loss",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "Claims",
+      "label": "claims",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Settlements",
+      "label": "settlements",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "Customer_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Services",
+      "column": "Service_ID",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Services",
+      "column": "Service_name",
+      "label": "service name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Available_Policies",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Available_Policies",
+      "column": "policy_type_code",
+      "label": "policy type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Available_Policies",
+      "column": "Customer_Phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Customers_Policies",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Customers_Policies",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers_Policies",
+      "column": "Date_Opened",
+      "label": "date opened",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers_Policies",
+      "column": "Date_Closed",
+      "label": "date closed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "First_Notification_of_Loss",
+      "column": "FNOL_ID",
+      "label": "fnol id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "First_Notification_of_Loss",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "First_Notification_of_Loss",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "First_Notification_of_Loss",
+      "column": "Service_ID",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Claims",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "Claims",
+      "column": "FNOL_ID",
+      "label": "fnol id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Claims",
+      "column": "Effective_Date",
+      "label": "effective date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Settlements",
+      "column": "Settlement_ID",
+      "label": "settlement id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "Settlements",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Settlements",
+      "column": "Effective_Date",
+      "label": "effective date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Settlements",
+      "column": "Settlement_Amount",
+      "label": "settlement amount",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Customers_Policies.Policy_ID",
+      "to": "Available_Policies.Policy_ID"
+    },
+    {
+      "from": "Customers_Policies.Customer_ID",
+      "to": "Customers.Customer_ID"
+    },
+    {
+      "from": "First_Notification_of_Loss.Customer_ID",
+      "to": "Customers_Policies.Customer_ID"
+    },
+    {
+      "from": "First_Notification_of_Loss.Policy_ID",
+      "to": "Customers_Policies.Policy_ID"
+    },
+    {
+      "from": "First_Notification_of_Loss.Service_ID",
+      "to": "Services.Service_ID"
+    },
+    {
+      "from": "Claims.FNOL_ID",
+      "to": "First_Notification_of_Loss.FNOL_ID"
+    },
+    {
+      "from": "Settlements.Claim_ID",
+      "to": "Claims.Claim_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "customer name"
+      ],
+      [
+        1,
+        "service id"
+      ],
+      [
+        1,
+        "service name"
+      ],
+      [
+        2,
+        "policy id"
+      ],
+      [
+        2,
+        "policy type code"
+      ],
+      [
+        2,
+        "customer phone"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "policy id"
+      ],
+      [
+        3,
+        "date opened"
+      ],
+      [
+        3,
+        "date closed"
+      ],
+      [
+        4,
+        "fnol id"
+      ],
+      [
+        4,
+        "customer id"
+      ],
+      [
+        4,
+        "policy id"
+      ],
+      [
+        4,
+        "service id"
+      ],
+      [
+        5,
+        "claim id"
+      ],
+      [
+        5,
+        "fnol id"
+      ],
+      [
+        5,
+        "effective date"
+      ],
+      [
+        6,
+        "settlement id"
+      ],
+      [
+        6,
+        "claim id"
+      ],
+      [
+        6,
+        "effective date"
+      ],
+      [
+        6,
+        "settlement amount"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Customer_ID"
+      ],
+      [
+        0,
+        "Customer_name"
+      ],
+      [
+        1,
+        "Service_ID"
+      ],
+      [
+        1,
+        "Service_name"
+      ],
+      [
+        2,
+        "Policy_ID"
+      ],
+      [
+        2,
+        "policy_type_code"
+      ],
+      [
+        2,
+        "Customer_Phone"
+      ],
+      [
+        3,
+        "Customer_ID"
+      ],
+      [
+        3,
+        "Policy_ID"
+      ],
+      [
+        3,
+        "Date_Opened"
+      ],
+      [
+        3,
+        "Date_Closed"
+      ],
+      [
+        4,
+        "FNOL_ID"
+      ],
+      [
+        4,
+        "Customer_ID"
+      ],
+      [
+        4,
+        "Policy_ID"
+      ],
+      [
+        4,
+        "Service_ID"
+      ],
+      [
+        5,
+        "Claim_ID"
+      ],
+      [
+        5,
+        "FNOL_ID"
+      ],
+      [
+        5,
+        "Effective_Date"
+      ],
+      [
+        6,
+        "Settlement_ID"
+      ],
+      [
+        6,
+        "Claim_ID"
+      ],
+      [
+        6,
+        "Effective_Date"
+      ],
+      [
+        6,
+        "Settlement_Amount"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "time",
+      "number"
+    ],
+    "db_id": "insurance_fnol",
+    "foreign_keys": [
+      [
+        9,
+        5
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        17,
+        12
+      ],
+      [
+        20,
+        16
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      8,
+      12,
+      16,
+      19
+    ],
+    "table_names": [
+      "customers",
+      "services",
+      "available policies",
+      "customers policies",
+      "first notification of loss",
+      "claims",
+      "settlements"
+    ],
+    "table_names_original": [
+      "Customers",
+      "Services",
+      "Available_Policies",
+      "Customers_Policies",
+      "First_Notification_of_Loss",
+      "Claims",
+      "Settlements"
+    ]
+  }
+}

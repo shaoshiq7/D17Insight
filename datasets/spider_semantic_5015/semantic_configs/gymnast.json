@@ -1,0 +1,172 @@
+{
+  "version": "1.0",
+  "dataset_id": "gymnast",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "体操运动员人物与成绩档案",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "gymnast",
+      "label": "gymnast",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "people",
+      "label": "people",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "gymnast",
+      "column": "Gymnast_ID",
+      "label": "gymnast id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "gymnast",
+      "column": "Floor_Exercise_Points",
+      "label": "floor exercise points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "gymnast",
+      "column": "Pommel_Horse_Points",
+      "label": "pommel horse points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "gymnast",
+      "column": "Rings_Points",
+      "label": "rings points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "gymnast",
+      "column": "Vault_Points",
+      "label": "vault points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "gymnast",
+      "column": "Parallel_Bars_Points",
+      "label": "parallel bars points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "gymnast",
+      "column": "Horizontal_Bar_Points",
+      "label": "horizontal bar points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "gymnast",
+      "column": "Total_Points",
+      "label": "total points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "people",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "people",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "people",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "people",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "people",
+      "column": "Hometown",
+      "label": "hometown",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "gymnast.Gymnast_ID",
+      "to": "people.People_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

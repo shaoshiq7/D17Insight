@@ -1,0 +1,559 @@
+{
+  "db_id": "music_2",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Songs",
+      "label": "songs",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Albums",
+      "label": "albums",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Band",
+      "label": "band",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Instruments",
+      "label": "instruments",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Performance",
+      "label": "performance",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Tracklists",
+      "label": "track lists",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Vocals",
+      "label": "vocals",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Songs",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Songs",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Albums",
+      "column": "AId",
+      "label": "aid",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Albums",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Albums",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Albums",
+      "column": "Label",
+      "label": "label",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Albums",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Band",
+      "column": "Id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Band",
+      "column": "Firstname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Band",
+      "column": "Lastname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Instruments",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Instruments",
+      "column": "BandmateId",
+      "label": "bandmate id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Instruments",
+      "column": "Instrument",
+      "label": "instrument",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Performance",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Performance",
+      "column": "Bandmate",
+      "label": "bandmate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Performance",
+      "column": "StagePosition",
+      "label": "stage position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Tracklists",
+      "column": "AlbumId",
+      "label": "album id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Tracklists",
+      "column": "Position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Tracklists",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Vocals",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Vocals",
+      "column": "Bandmate",
+      "label": "bandmate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Vocals",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Instruments.BandmateId",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Instruments.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Performance.Bandmate",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Performance.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Tracklists.AlbumId",
+      "to": "Albums.AId"
+    },
+    {
+      "from": "Tracklists.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Vocals.Bandmate",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Vocals.SongId",
+      "to": "Songs.SongId"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "song id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        1,
+        "aid"
+      ],
+      [
+        1,
+        "title"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "label"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "first name"
+      ],
+      [
+        2,
+        "last name"
+      ],
+      [
+        3,
+        "song id"
+      ],
+      [
+        3,
+        "bandmate id"
+      ],
+      [
+        3,
+        "instrument"
+      ],
+      [
+        4,
+        "song id"
+      ],
+      [
+        4,
+        "bandmate"
+      ],
+      [
+        4,
+        "stage position"
+      ],
+      [
+        5,
+        "album id"
+      ],
+      [
+        5,
+        "position"
+      ],
+      [
+        5,
+        "song id"
+      ],
+      [
+        6,
+        "song id"
+      ],
+      [
+        6,
+        "bandmate"
+      ],
+      [
+        6,
+        "type"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "SongId"
+      ],
+      [
+        0,
+        "Title"
+      ],
+      [
+        1,
+        "AId"
+      ],
+      [
+        1,
+        "Title"
+      ],
+      [
+        1,
+        "Year"
+      ],
+      [
+        1,
+        "Label"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        2,
+        "Id"
+      ],
+      [
+        2,
+        "Firstname"
+      ],
+      [
+        2,
+        "Lastname"
+      ],
+      [
+        3,
+        "SongId"
+      ],
+      [
+        3,
+        "BandmateId"
+      ],
+      [
+        3,
+        "Instrument"
+      ],
+      [
+        4,
+        "SongId"
+      ],
+      [
+        4,
+        "Bandmate"
+      ],
+      [
+        4,
+        "StagePosition"
+      ],
+      [
+        5,
+        "AlbumId"
+      ],
+      [
+        5,
+        "Position"
+      ],
+      [
+        5,
+        "SongId"
+      ],
+      [
+        6,
+        "SongId"
+      ],
+      [
+        6,
+        "Bandmate"
+      ],
+      [
+        6,
+        "Type"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "music_2",
+    "foreign_keys": [
+      [
+        12,
+        8
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        21,
+        8
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      8,
+      11,
+      14,
+      17,
+      20
+    ],
+    "table_names": [
+      "songs",
+      "albums",
+      "band",
+      "instruments",
+      "performance",
+      "track lists",
+      "vocals"
+    ],
+    "table_names_original": [
+      "Songs",
+      "Albums",
+      "Band",
+      "Instruments",
+      "Performance",
+      "Tracklists",
+      "Vocals"
+    ]
+  }
+}

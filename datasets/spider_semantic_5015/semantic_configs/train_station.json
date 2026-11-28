@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "dataset_id": "train_station",
+  "dialect": "sqlite",
+  "domain_id": "ground_transport",
+  "domain_label_zh": "铁路与城市地面出行",
+  "topic_label_zh": "火车站列车停靠关系",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "station",
+      "label": "station",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "train",
+      "label": "train",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "train_station",
+      "label": "train station",
+      "field_ids": [
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "station",
+      "column": "Station_ID",
+      "label": "station id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "station",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "station",
+      "column": "Annual_entry_exit",
+      "label": "annual entry exit",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "station",
+      "column": "Annual_interchanges",
+      "label": "annual interchanges",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "station",
+      "column": "Total_Passengers",
+      "label": "total passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "station",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "station",
+      "column": "Main_Services",
+      "label": "main services",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "station",
+      "column": "Number_of_Platforms",
+      "label": "number of platforms",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "train",
+      "column": "Train_ID",
+      "label": "train id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "train",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "train",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "train",
+      "column": "Service",
+      "label": "service",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "train_station",
+      "column": "Train_ID",
+      "label": "train id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "train_station",
+      "column": "Station_ID",
+      "label": "station id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "train_station.Station_ID",
+      "to": "station.Station_ID"
+    },
+    {
+      "from": "train_station.Train_ID",
+      "to": "train.Train_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

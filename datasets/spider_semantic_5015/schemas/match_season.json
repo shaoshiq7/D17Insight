@@ -1,0 +1,474 @@
+{
+  "db_id": "match_season",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "country",
+      "label": "country",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "team",
+      "label": "team",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "match_season",
+      "label": "match season",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "country",
+      "column": "Country_id",
+      "label": "country id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "country",
+      "column": "Country_name",
+      "label": "country name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "country",
+      "column": "Capital",
+      "label": "capital",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "country",
+      "column": "Official_native_language",
+      "label": "official native language",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "team",
+      "column": "Team_id",
+      "label": "team id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "team",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "match_season",
+      "column": "Season",
+      "label": "season",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "match_season",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "match_season",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match_season",
+      "column": "Country",
+      "label": "country",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "match_season",
+      "column": "Team",
+      "label": "team",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match_season",
+      "column": "Draft_Pick_Number",
+      "label": "draft pick number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "match_season",
+      "column": "Draft_Class",
+      "label": "draft class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "match_season",
+      "column": "College",
+      "label": "college",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "player",
+      "column": "Player_ID",
+      "label": "player id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "player",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "player",
+      "column": "Years_Played",
+      "label": "years played",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "player",
+      "column": "Total_WL",
+      "label": "total wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "player",
+      "column": "Singles_WL",
+      "label": "singles wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "player",
+      "column": "Doubles_WL",
+      "label": "doubles wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "player",
+      "column": "Team",
+      "label": "team",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "match_season.Team",
+      "to": "team.Team_id"
+    },
+    {
+      "from": "match_season.Country",
+      "to": "country.Country_id"
+    },
+    {
+      "from": "player.Team",
+      "to": "team.Team_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "country id"
+      ],
+      [
+        0,
+        "country name"
+      ],
+      [
+        0,
+        "capital"
+      ],
+      [
+        0,
+        "official native language"
+      ],
+      [
+        1,
+        "team id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        2,
+        "season"
+      ],
+      [
+        2,
+        "player"
+      ],
+      [
+        2,
+        "position"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "team"
+      ],
+      [
+        2,
+        "draft pick number"
+      ],
+      [
+        2,
+        "draft class"
+      ],
+      [
+        2,
+        "college"
+      ],
+      [
+        3,
+        "player id"
+      ],
+      [
+        3,
+        "player"
+      ],
+      [
+        3,
+        "years played"
+      ],
+      [
+        3,
+        "total wl"
+      ],
+      [
+        3,
+        "singles wl"
+      ],
+      [
+        3,
+        "doubles wl"
+      ],
+      [
+        3,
+        "team"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Country_id"
+      ],
+      [
+        0,
+        "Country_name"
+      ],
+      [
+        0,
+        "Capital"
+      ],
+      [
+        0,
+        "Official_native_language"
+      ],
+      [
+        1,
+        "Team_id"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        2,
+        "Season"
+      ],
+      [
+        2,
+        "Player"
+      ],
+      [
+        2,
+        "Position"
+      ],
+      [
+        2,
+        "Country"
+      ],
+      [
+        2,
+        "Team"
+      ],
+      [
+        2,
+        "Draft_Pick_Number"
+      ],
+      [
+        2,
+        "Draft_Class"
+      ],
+      [
+        2,
+        "College"
+      ],
+      [
+        3,
+        "Player_ID"
+      ],
+      [
+        3,
+        "Player"
+      ],
+      [
+        3,
+        "Years_Played"
+      ],
+      [
+        3,
+        "Total_WL"
+      ],
+      [
+        3,
+        "Singles_WL"
+      ],
+      [
+        3,
+        "Doubles_WL"
+      ],
+      [
+        3,
+        "Team"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "match_season",
+    "foreign_keys": [
+      [
+        11,
+        5
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        21,
+        5
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      7,
+      15
+    ],
+    "table_names": [
+      "country",
+      "team",
+      "match season",
+      "player"
+    ],
+    "table_names_original": [
+      "country",
+      "team",
+      "match_season",
+      "player"
+    ]
+  }
+}

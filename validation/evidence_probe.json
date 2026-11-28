@@ -1,0 +1,75 @@
+{
+  "probe": "existing BusinessTools.run_review_checks numeric evidence semantics",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "source": "<workspace>\\work\\agent_evaluation\\source\\src\\services\\tools.py",
+  "source_sha256": "5fc4a974cffdb4f3bda119a5a0ffea491f4020614587536c10c3f94ffeb47526",
+  "source_line_locators": {
+    "def run_review_checks(": [
+      306
+    ],
+    "def numbers(value):": [
+      324
+    ],
+    "evidence.append(float(value))": [
+      328
+    ],
+    "for value in finding.get(\"values\", {}).values():": [
+      339
+    ],
+    "math.isclose(value, n, rel_tol=1e-8, abs_tol=1e-8)": [
+      341
+    ]
+  },
+  "external_database_or_model_calls": false,
+  "calculation_generated_by_actual_compare_periods_api": {
+    "baseline": 2000.0,
+    "current": 1600.0,
+    "change": -400.0,
+    "growth_rate": -0.2
+  },
+  "cases": [
+    {
+      "case": "correct_key_and_value",
+      "finding_values": {
+        "growth_rate": -0.2
+      },
+      "semantically_expected_pass": true,
+      "actual_review": {
+        "status": "success",
+        "passed": true,
+        "issues": []
+      },
+      "matches_semantic_expectation": true
+    },
+    {
+      "case": "value_absent_from_evidence",
+      "finding_values": {
+        "growth_rate": -0.25
+      },
+      "semantically_expected_pass": false,
+      "actual_review": {
+        "status": "success",
+        "passed": false,
+        "issues": [
+          "Finding value is unsupported by its evidence"
+        ]
+      },
+      "matches_semantic_expectation": true
+    },
+    {
+      "case": "value_from_different_key",
+      "finding_values": {
+        "growth_rate": 1600.0
+      },
+      "semantically_expected_pass": false,
+      "actual_review": {
+        "status": "success",
+        "passed": true,
+        "issues": []
+      },
+      "matches_semantic_expectation": false
+    }
+  ],
+  "semantic_mismatch_accepted": true,
+  "limitation": "Numeric membership in evidence is checked, but metric-key meaning is not bound to that value. This is a semantic review limitation, not evidence of a general database security vulnerability."
+}

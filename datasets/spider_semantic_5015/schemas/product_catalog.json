@@ -1,0 +1,634 @@
+{
+  "db_id": "product_catalog",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Attribute_Definitions",
+      "label": "attribute definitions",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Catalogs",
+      "label": "catalogs",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Catalog_Structure",
+      "label": "catalog structure",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Catalog_Contents",
+      "label": "catalog contents",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Catalog_Contents_Additional_Attributes",
+      "label": "catalog contents additional attributes",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Attribute_Definitions",
+      "column": "attribute_id",
+      "label": "attribute id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Attribute_Definitions",
+      "column": "attribute_name",
+      "label": "attribute name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Attribute_Definitions",
+      "column": "attribute_data_type",
+      "label": "attribute data type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Catalogs",
+      "column": "catalog_id",
+      "label": "catalog id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Catalogs",
+      "column": "catalog_name",
+      "label": "catalog name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Catalogs",
+      "column": "catalog_publisher",
+      "label": "catalog publisher",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Catalogs",
+      "column": "date_of_publication",
+      "label": "date of publication",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Catalogs",
+      "column": "date_of_latest_revision",
+      "label": "date of latest revision",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Catalog_Structure",
+      "column": "catalog_level_number",
+      "label": "catalog level number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Catalog_Structure",
+      "column": "catalog_id",
+      "label": "catalog id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Catalog_Structure",
+      "column": "catalog_level_name",
+      "label": "catalog level name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Catalog_Contents",
+      "column": "catalog_entry_id",
+      "label": "catalog entry id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Catalog_Contents",
+      "column": "catalog_level_number",
+      "label": "catalog level number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Catalog_Contents",
+      "column": "parent_entry_id",
+      "label": "parent entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Catalog_Contents",
+      "column": "previous_entry_id",
+      "label": "previous entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Catalog_Contents",
+      "column": "next_entry_id",
+      "label": "next entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Catalog_Contents",
+      "column": "catalog_entry_name",
+      "label": "catalog entry name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Catalog_Contents",
+      "column": "product_stock_number",
+      "label": "product stock number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Catalog_Contents",
+      "column": "price_in_dollars",
+      "label": "price in dollars",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Catalog_Contents",
+      "column": "price_in_euros",
+      "label": "price in euros",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Catalog_Contents",
+      "column": "price_in_pounds",
+      "label": "price in pounds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Catalog_Contents",
+      "column": "capacity",
+      "label": "capacity",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Catalog_Contents",
+      "column": "length",
+      "label": "length",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Catalog_Contents",
+      "column": "height",
+      "label": "height",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Catalog_Contents",
+      "column": "width",
+      "label": "width",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Catalog_Contents_Additional_Attributes",
+      "column": "catalog_entry_id",
+      "label": "catalog entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Catalog_Contents_Additional_Attributes",
+      "column": "catalog_level_number",
+      "label": "catalog level number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Catalog_Contents_Additional_Attributes",
+      "column": "attribute_id",
+      "label": "attribute id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Catalog_Contents_Additional_Attributes",
+      "column": "attribute_value",
+      "label": "attribute value",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Catalog_Structure.catalog_id",
+      "to": "Catalogs.catalog_id"
+    },
+    {
+      "from": "Catalog_Contents.catalog_level_number",
+      "to": "Catalog_Structure.catalog_level_number"
+    },
+    {
+      "from": "Catalog_Contents_Additional_Attributes.catalog_level_number",
+      "to": "Catalog_Structure.catalog_level_number"
+    },
+    {
+      "from": "Catalog_Contents_Additional_Attributes.catalog_entry_id",
+      "to": "Catalog_Contents.catalog_entry_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "attribute id"
+      ],
+      [
+        0,
+        "attribute name"
+      ],
+      [
+        0,
+        "attribute data type"
+      ],
+      [
+        1,
+        "catalog id"
+      ],
+      [
+        1,
+        "catalog name"
+      ],
+      [
+        1,
+        "catalog publisher"
+      ],
+      [
+        1,
+        "date of publication"
+      ],
+      [
+        1,
+        "date of latest revision"
+      ],
+      [
+        2,
+        "catalog level number"
+      ],
+      [
+        2,
+        "catalog id"
+      ],
+      [
+        2,
+        "catalog level name"
+      ],
+      [
+        3,
+        "catalog entry id"
+      ],
+      [
+        3,
+        "catalog level number"
+      ],
+      [
+        3,
+        "parent entry id"
+      ],
+      [
+        3,
+        "previous entry id"
+      ],
+      [
+        3,
+        "next entry id"
+      ],
+      [
+        3,
+        "catalog entry name"
+      ],
+      [
+        3,
+        "product stock number"
+      ],
+      [
+        3,
+        "price in dollars"
+      ],
+      [
+        3,
+        "price in euros"
+      ],
+      [
+        3,
+        "price in pounds"
+      ],
+      [
+        3,
+        "capacity"
+      ],
+      [
+        3,
+        "length"
+      ],
+      [
+        3,
+        "height"
+      ],
+      [
+        3,
+        "width"
+      ],
+      [
+        4,
+        "catalog entry id"
+      ],
+      [
+        4,
+        "catalog level number"
+      ],
+      [
+        4,
+        "attribute id"
+      ],
+      [
+        4,
+        "attribute value"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "attribute_id"
+      ],
+      [
+        0,
+        "attribute_name"
+      ],
+      [
+        0,
+        "attribute_data_type"
+      ],
+      [
+        1,
+        "catalog_id"
+      ],
+      [
+        1,
+        "catalog_name"
+      ],
+      [
+        1,
+        "catalog_publisher"
+      ],
+      [
+        1,
+        "date_of_publication"
+      ],
+      [
+        1,
+        "date_of_latest_revision"
+      ],
+      [
+        2,
+        "catalog_level_number"
+      ],
+      [
+        2,
+        "catalog_id"
+      ],
+      [
+        2,
+        "catalog_level_name"
+      ],
+      [
+        3,
+        "catalog_entry_id"
+      ],
+      [
+        3,
+        "catalog_level_number"
+      ],
+      [
+        3,
+        "parent_entry_id"
+      ],
+      [
+        3,
+        "previous_entry_id"
+      ],
+      [
+        3,
+        "next_entry_id"
+      ],
+      [
+        3,
+        "catalog_entry_name"
+      ],
+      [
+        3,
+        "product_stock_number"
+      ],
+      [
+        3,
+        "price_in_dollars"
+      ],
+      [
+        3,
+        "price_in_euros"
+      ],
+      [
+        3,
+        "price_in_pounds"
+      ],
+      [
+        3,
+        "capacity"
+      ],
+      [
+        3,
+        "length"
+      ],
+      [
+        3,
+        "height"
+      ],
+      [
+        3,
+        "width"
+      ],
+      [
+        4,
+        "catalog_entry_id"
+      ],
+      [
+        4,
+        "catalog_level_number"
+      ],
+      [
+        4,
+        "attribute_id"
+      ],
+      [
+        4,
+        "attribute_value"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "time",
+      "time",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "product_catalog",
+    "foreign_keys": [
+      [
+        10,
+        4
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        27,
+        9
+      ],
+      [
+        26,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      9,
+      12
+    ],
+    "table_names": [
+      "attribute definitions",
+      "catalogs",
+      "catalog structure",
+      "catalog contents",
+      "catalog contents additional attributes"
+    ],
+    "table_names_original": [
+      "Attribute_Definitions",
+      "Catalogs",
+      "Catalog_Structure",
+      "Catalog_Contents",
+      "Catalog_Contents_Additional_Attributes"
+    ]
+  }
+}

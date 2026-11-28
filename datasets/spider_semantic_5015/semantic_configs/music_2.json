@@ -1,0 +1,303 @@
+{
+  "version": "1.0",
+  "dataset_id": "music_2",
+  "dialect": "sqlite",
+  "domain_id": "music_and_performing_arts",
+  "domain_label_zh": "音乐与舞台演出",
+  "topic_label_zh": "乐队专辑曲目与乐器演奏分工",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Songs",
+      "label": "songs",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Albums",
+      "label": "albums",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Band",
+      "label": "band",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Instruments",
+      "label": "instruments",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Performance",
+      "label": "performance",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Tracklists",
+      "label": "track lists",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Vocals",
+      "label": "vocals",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Songs",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Songs",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Albums",
+      "column": "AId",
+      "label": "aid",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Albums",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Albums",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Albums",
+      "column": "Label",
+      "label": "label",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Albums",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Band",
+      "column": "Id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Band",
+      "column": "Firstname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Band",
+      "column": "Lastname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Instruments",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Instruments",
+      "column": "BandmateId",
+      "label": "bandmate id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Instruments",
+      "column": "Instrument",
+      "label": "instrument",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Performance",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Performance",
+      "column": "Bandmate",
+      "label": "bandmate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Performance",
+      "column": "StagePosition",
+      "label": "stage position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Tracklists",
+      "column": "AlbumId",
+      "label": "album id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Tracklists",
+      "column": "Position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Tracklists",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Vocals",
+      "column": "SongId",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Vocals",
+      "column": "Bandmate",
+      "label": "bandmate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Vocals",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Instruments.BandmateId",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Instruments.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Performance.Bandmate",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Performance.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Tracklists.AlbumId",
+      "to": "Albums.AId"
+    },
+    {
+      "from": "Tracklists.SongId",
+      "to": "Songs.SongId"
+    },
+    {
+      "from": "Vocals.Bandmate",
+      "to": "Band.Id"
+    },
+    {
+      "from": "Vocals.SongId",
+      "to": "Songs.SongId"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

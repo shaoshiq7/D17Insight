@@ -1,0 +1,582 @@
+{
+  "db_id": "city_record",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "city",
+      "label": "city",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "match",
+      "label": "match",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "temperature",
+      "label": "temperature",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "hosting_city",
+      "label": "hosting city",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "city",
+      "column": "City_ID",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "city",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "city",
+      "column": "Hanzi",
+      "label": "hanzi",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "city",
+      "column": "Hanyu_Pinyin",
+      "label": "hanyu pinyin",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "city",
+      "column": "Regional_Population",
+      "label": "regional population",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "city",
+      "column": "GDP",
+      "label": "gdp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "match",
+      "column": "Match_ID",
+      "label": "match id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "match",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "match",
+      "column": "Venue",
+      "label": "venue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match",
+      "column": "Score",
+      "label": "score",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "match",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match",
+      "column": "Competition",
+      "label": "competition",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "temperature",
+      "column": "City_ID",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "temperature",
+      "column": "Jan",
+      "label": "jan",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "temperature",
+      "column": "Feb",
+      "label": "feb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "temperature",
+      "column": "Mar",
+      "label": "mar",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "temperature",
+      "column": "Apr",
+      "label": "apr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "temperature",
+      "column": "Jun",
+      "label": "jun",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "temperature",
+      "column": "Jul",
+      "label": "jul",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "temperature",
+      "column": "Aug",
+      "label": "aug",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "temperature",
+      "column": "Sep",
+      "label": "sep",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "temperature",
+      "column": "Oct",
+      "label": "oct",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "temperature",
+      "column": "Nov",
+      "label": "nov",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "temperature",
+      "column": "Dec",
+      "label": "dec",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "hosting_city",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "hosting_city",
+      "column": "Match_ID",
+      "label": "match id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "hosting_city",
+      "column": "Host_City",
+      "label": "host city",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "temperature.City_ID",
+      "to": "city.City_ID"
+    },
+    {
+      "from": "hosting_city.Match_ID",
+      "to": "match.Match_ID"
+    },
+    {
+      "from": "hosting_city.Host_City",
+      "to": "city.City_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "city id"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "hanzi"
+      ],
+      [
+        0,
+        "hanyu pinyin"
+      ],
+      [
+        0,
+        "regional population"
+      ],
+      [
+        0,
+        "gdp"
+      ],
+      [
+        1,
+        "match id"
+      ],
+      [
+        1,
+        "date"
+      ],
+      [
+        1,
+        "venue"
+      ],
+      [
+        1,
+        "score"
+      ],
+      [
+        1,
+        "result"
+      ],
+      [
+        1,
+        "competition"
+      ],
+      [
+        2,
+        "city id"
+      ],
+      [
+        2,
+        "jan"
+      ],
+      [
+        2,
+        "feb"
+      ],
+      [
+        2,
+        "mar"
+      ],
+      [
+        2,
+        "apr"
+      ],
+      [
+        2,
+        "jun"
+      ],
+      [
+        2,
+        "jul"
+      ],
+      [
+        2,
+        "aug"
+      ],
+      [
+        2,
+        "sep"
+      ],
+      [
+        2,
+        "oct"
+      ],
+      [
+        2,
+        "nov"
+      ],
+      [
+        2,
+        "dec"
+      ],
+      [
+        3,
+        "year"
+      ],
+      [
+        3,
+        "match id"
+      ],
+      [
+        3,
+        "host city"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "City_ID"
+      ],
+      [
+        0,
+        "City"
+      ],
+      [
+        0,
+        "Hanzi"
+      ],
+      [
+        0,
+        "Hanyu_Pinyin"
+      ],
+      [
+        0,
+        "Regional_Population"
+      ],
+      [
+        0,
+        "GDP"
+      ],
+      [
+        1,
+        "Match_ID"
+      ],
+      [
+        1,
+        "Date"
+      ],
+      [
+        1,
+        "Venue"
+      ],
+      [
+        1,
+        "Score"
+      ],
+      [
+        1,
+        "Result"
+      ],
+      [
+        1,
+        "Competition"
+      ],
+      [
+        2,
+        "City_ID"
+      ],
+      [
+        2,
+        "Jan"
+      ],
+      [
+        2,
+        "Feb"
+      ],
+      [
+        2,
+        "Mar"
+      ],
+      [
+        2,
+        "Apr"
+      ],
+      [
+        2,
+        "Jun"
+      ],
+      [
+        2,
+        "Jul"
+      ],
+      [
+        2,
+        "Aug"
+      ],
+      [
+        2,
+        "Sep"
+      ],
+      [
+        2,
+        "Oct"
+      ],
+      [
+        2,
+        "Nov"
+      ],
+      [
+        2,
+        "Dec"
+      ],
+      [
+        3,
+        "Year"
+      ],
+      [
+        3,
+        "Match_ID"
+      ],
+      [
+        3,
+        "Host_City"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "city_record",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        26,
+        7
+      ],
+      [
+        27,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      13,
+      25
+    ],
+    "table_names": [
+      "city",
+      "match",
+      "temperature",
+      "hosting city"
+    ],
+    "table_names_original": [
+      "city",
+      "match",
+      "temperature",
+      "hosting_city"
+    ]
+  }
+}

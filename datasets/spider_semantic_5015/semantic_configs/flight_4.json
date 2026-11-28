@@ -1,0 +1,293 @@
+{
+  "version": "1.0",
+  "dataset_id": "flight_4",
+  "dialect": "sqlite",
+  "domain_id": "aviation",
+  "domain_label_zh": "航空运输与飞行运营",
+  "topic_label_zh": "航空公司航线网络",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "routes",
+      "label": "routes",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "airports",
+      "label": "airports",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "airlines",
+      "label": "airlines",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "routes",
+      "column": "rid",
+      "label": "route id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "routes",
+      "column": "dst_apid",
+      "label": "destination airport id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "routes",
+      "column": "dst_ap",
+      "label": "destination airport",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "routes",
+      "column": "src_apid",
+      "label": "source airport id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "routes",
+      "column": "src_ap",
+      "label": "source airport",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "routes",
+      "column": "alid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "routes",
+      "column": "airline",
+      "label": "airline",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "routes",
+      "column": "codeshare",
+      "label": "code share",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "airports",
+      "column": "apid",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "airports",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "airports",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "airports",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "airports",
+      "column": "x",
+      "label": "x",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "airports",
+      "column": "y",
+      "label": "y",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "airports",
+      "column": "elevation",
+      "label": "elevation",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "airports",
+      "column": "iata",
+      "label": "iata",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "airports",
+      "column": "icao",
+      "label": "icao",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "airlines",
+      "column": "alid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "airlines",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "airlines",
+      "column": "iata",
+      "label": "iata",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "airlines",
+      "column": "icao",
+      "label": "icao",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "airlines",
+      "column": "callsign",
+      "label": "call sign",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "airlines",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "airlines",
+      "column": "active",
+      "label": "active",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "routes.alid",
+      "to": "airlines.alid"
+    },
+    {
+      "from": "routes.src_apid",
+      "to": "airports.apid"
+    },
+    {
+      "from": "routes.dst_apid",
+      "to": "airports.apid"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

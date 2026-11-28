@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "dataset_id": "party_host",
+  "dialect": "sqlite",
+  "domain_id": "personal_events_and_ceremonies",
+  "domain_label_zh": "个人社交活动与仪式",
+  "topic_label_zh": "聚会活动主办人关系",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "party",
+      "label": "party",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "host",
+      "label": "host",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "party_host",
+      "label": "party host",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "party",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "party",
+      "column": "Party_Theme",
+      "label": "party theme",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "party",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "party",
+      "column": "First_year",
+      "label": "first year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "party",
+      "column": "Last_year",
+      "label": "last year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "party",
+      "column": "Number_of_hosts",
+      "label": "number of hosts",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "host",
+      "column": "Host_ID",
+      "label": "host id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "host",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "host",
+      "column": "Nationality",
+      "label": "nationality",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "host",
+      "column": "Age",
+      "label": "age",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "party_host",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "party_host",
+      "column": "Host_ID",
+      "label": "host id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "party_host",
+      "column": "Is_Main_in_Charge",
+      "label": "is main in charge",
+      "type": "others",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "party_host.Party_ID",
+      "to": "party.Party_ID"
+    },
+    {
+      "from": "party_host.Host_ID",
+      "to": "host.Host_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

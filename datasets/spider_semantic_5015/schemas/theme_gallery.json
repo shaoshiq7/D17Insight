@@ -1,0 +1,313 @@
+{
+  "db_id": "theme_gallery",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "artist",
+      "label": "artist",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "exhibition",
+      "label": "exhibition",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "exhibition_record",
+      "label": "exhibition record",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "artist",
+      "column": "Artist_ID",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "artist",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "artist",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "artist",
+      "column": "Year_Join",
+      "label": "year join",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "artist",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "exhibition",
+      "column": "Exhibition_ID",
+      "label": "exhibition id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "exhibition",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "exhibition",
+      "column": "Theme",
+      "label": "theme",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "exhibition",
+      "column": "Artist_ID",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "exhibition",
+      "column": "Ticket_Price",
+      "label": "ticket price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "exhibition_record",
+      "column": "Exhibition_ID",
+      "label": "exhibition id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "exhibition_record",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "exhibition_record",
+      "column": "Attendance",
+      "label": "attendance",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "exhibition.Artist_ID",
+      "to": "artist.Artist_ID"
+    },
+    {
+      "from": "exhibition_record.Exhibition_ID",
+      "to": "exhibition.Exhibition_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "artist id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "year join"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "exhibition id"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "theme"
+      ],
+      [
+        1,
+        "artist id"
+      ],
+      [
+        1,
+        "ticket price"
+      ],
+      [
+        2,
+        "exhibition id"
+      ],
+      [
+        2,
+        "date"
+      ],
+      [
+        2,
+        "attendance"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Artist_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Country"
+      ],
+      [
+        0,
+        "Year_Join"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        1,
+        "Exhibition_ID"
+      ],
+      [
+        1,
+        "Year"
+      ],
+      [
+        1,
+        "Theme"
+      ],
+      [
+        1,
+        "Artist_ID"
+      ],
+      [
+        1,
+        "Ticket_Price"
+      ],
+      [
+        2,
+        "Exhibition_ID"
+      ],
+      [
+        2,
+        "Date"
+      ],
+      [
+        2,
+        "Attendance"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "theme_gallery",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      11
+    ],
+    "table_names": [
+      "artist",
+      "exhibition",
+      "exhibition record"
+    ],
+    "table_names_original": [
+      "artist",
+      "exhibition",
+      "exhibition_record"
+    ]
+  }
+}

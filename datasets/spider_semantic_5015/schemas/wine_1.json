@@ -1,0 +1,438 @@
+{
+  "db_id": "wine_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "grapes",
+      "label": "grapes",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "appellations",
+      "label": "appellations",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "wine",
+      "label": "wine",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "grapes",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "grapes",
+      "column": "Grape",
+      "label": "grape",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "grapes",
+      "column": "Color",
+      "label": "color",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "appellations",
+      "column": "No",
+      "label": "no",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "appellations",
+      "column": "Appelation",
+      "label": "appelation",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "appellations",
+      "column": "County",
+      "label": "county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "appellations",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "appellations",
+      "column": "Area",
+      "label": "area",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "appellations",
+      "column": "isAVA",
+      "label": "isava",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "wine",
+      "column": "No",
+      "label": "no",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "wine",
+      "column": "Grape",
+      "label": "grape",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "wine",
+      "column": "Winery",
+      "label": "winery",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "wine",
+      "column": "Appelation",
+      "label": "appelation",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "wine",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "wine",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "wine",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "wine",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "wine",
+      "column": "Score",
+      "label": "score",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "wine",
+      "column": "Cases",
+      "label": "cases",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "wine",
+      "column": "Drink",
+      "label": "drink",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "wine.Appelation",
+      "to": "appellations.Appelation"
+    },
+    {
+      "from": "wine.Grape",
+      "to": "grapes.Grape"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "grape"
+      ],
+      [
+        0,
+        "color"
+      ],
+      [
+        1,
+        "no"
+      ],
+      [
+        1,
+        "appelation"
+      ],
+      [
+        1,
+        "county"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        1,
+        "area"
+      ],
+      [
+        1,
+        "isava"
+      ],
+      [
+        2,
+        "no"
+      ],
+      [
+        2,
+        "grape"
+      ],
+      [
+        2,
+        "winery"
+      ],
+      [
+        2,
+        "appelation"
+      ],
+      [
+        2,
+        "state"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "year"
+      ],
+      [
+        2,
+        "price"
+      ],
+      [
+        2,
+        "score"
+      ],
+      [
+        2,
+        "cases"
+      ],
+      [
+        2,
+        "drink"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "ID"
+      ],
+      [
+        0,
+        "Grape"
+      ],
+      [
+        0,
+        "Color"
+      ],
+      [
+        1,
+        "No"
+      ],
+      [
+        1,
+        "Appelation"
+      ],
+      [
+        1,
+        "County"
+      ],
+      [
+        1,
+        "State"
+      ],
+      [
+        1,
+        "Area"
+      ],
+      [
+        1,
+        "isAVA"
+      ],
+      [
+        2,
+        "No"
+      ],
+      [
+        2,
+        "Grape"
+      ],
+      [
+        2,
+        "Winery"
+      ],
+      [
+        2,
+        "Appelation"
+      ],
+      [
+        2,
+        "State"
+      ],
+      [
+        2,
+        "Name"
+      ],
+      [
+        2,
+        "Year"
+      ],
+      [
+        2,
+        "Price"
+      ],
+      [
+        2,
+        "Score"
+      ],
+      [
+        2,
+        "Cases"
+      ],
+      [
+        2,
+        "Drink"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "wine_1",
+    "foreign_keys": [
+      [
+        13,
+        5
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "grapes",
+      "appellations",
+      "wine"
+    ],
+    "table_names_original": [
+      "grapes",
+      "appellations",
+      "wine"
+    ]
+  }
+}

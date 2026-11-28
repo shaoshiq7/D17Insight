@@ -1,0 +1,278 @@
+{
+  "db_id": "climbing",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "mountain",
+      "label": "mountain",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "climber",
+      "label": "climber",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "mountain",
+      "column": "Mountain_ID",
+      "label": "mountain id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "mountain",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "mountain",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "mountain",
+      "column": "Prominence",
+      "label": "prominence",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "mountain",
+      "column": "Range",
+      "label": "range",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "mountain",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "climber",
+      "column": "Climber_ID",
+      "label": "climber id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "climber",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "climber",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "climber",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "climber",
+      "column": "Points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "climber",
+      "column": "Mountain_ID",
+      "label": "mountain id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "climber.Mountain_ID",
+      "to": "mountain.Mountain_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "mountain id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "height"
+      ],
+      [
+        0,
+        "prominence"
+      ],
+      [
+        0,
+        "range"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "climber id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "time"
+      ],
+      [
+        1,
+        "points"
+      ],
+      [
+        1,
+        "mountain id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Mountain_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Height"
+      ],
+      [
+        0,
+        "Prominence"
+      ],
+      [
+        0,
+        "Range"
+      ],
+      [
+        0,
+        "Country"
+      ],
+      [
+        1,
+        "Climber_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Country"
+      ],
+      [
+        1,
+        "Time"
+      ],
+      [
+        1,
+        "Points"
+      ],
+      [
+        1,
+        "Mountain_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "climbing",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "mountain",
+      "climber"
+    ],
+    "table_names_original": [
+      "mountain",
+      "climber"
+    ]
+  }
+}

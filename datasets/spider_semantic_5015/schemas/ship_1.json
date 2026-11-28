@@ -1,0 +1,278 @@
+{
+  "db_id": "ship_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "captain",
+      "label": "captain",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Ship",
+      "label": "ship",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "captain",
+      "column": "Captain_ID",
+      "label": "captain id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "captain",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "captain",
+      "column": "Ship_ID",
+      "label": "ship id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "captain",
+      "column": "age",
+      "label": "age",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "captain",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "captain",
+      "column": "Rank",
+      "label": "rank",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Ship",
+      "column": "Ship_ID",
+      "label": "ship id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Ship",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Ship",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Ship",
+      "column": "Built_Year",
+      "label": "built year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Ship",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Ship",
+      "column": "Flag",
+      "label": "flag",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "captain.Ship_ID",
+      "to": "Ship.Ship_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "captain id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "ship id"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "class"
+      ],
+      [
+        0,
+        "rank"
+      ],
+      [
+        1,
+        "ship id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        1,
+        "built year"
+      ],
+      [
+        1,
+        "class"
+      ],
+      [
+        1,
+        "flag"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Captain_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Ship_ID"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "Class"
+      ],
+      [
+        0,
+        "Rank"
+      ],
+      [
+        1,
+        "Ship_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        1,
+        "Built_Year"
+      ],
+      [
+        1,
+        "Class"
+      ],
+      [
+        1,
+        "Flag"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "ship_1",
+    "foreign_keys": [
+      [
+        3,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "captain",
+      "ship"
+    ],
+    "table_names_original": [
+      "captain",
+      "Ship"
+    ]
+  }
+}

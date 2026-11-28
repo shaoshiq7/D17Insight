@@ -1,0 +1,224 @@
+{
+  "db_id": "manufactory_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Manufacturers",
+      "label": "manufacturers",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Manufacturers",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Manufacturers",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Manufacturers",
+      "column": "Headquarter",
+      "label": "headquarter",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Manufacturers",
+      "column": "Founder",
+      "label": "founder",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Manufacturers",
+      "column": "Revenue",
+      "label": "revenue",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Products",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Products",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Products",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Products",
+      "column": "Manufacturer",
+      "label": "manufacturer",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Products.Manufacturer",
+      "to": "Manufacturers.Code"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "code"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "headquarter"
+      ],
+      [
+        0,
+        "founder"
+      ],
+      [
+        0,
+        "revenue"
+      ],
+      [
+        1,
+        "code"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "price"
+      ],
+      [
+        1,
+        "manufacturer"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Code"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Headquarter"
+      ],
+      [
+        0,
+        "Founder"
+      ],
+      [
+        0,
+        "Revenue"
+      ],
+      [
+        1,
+        "Code"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Price"
+      ],
+      [
+        1,
+        "Manufacturer"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "manufactory_1",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6
+    ],
+    "table_names": [
+      "manufacturers",
+      "products"
+    ],
+    "table_names_original": [
+      "Manufacturers",
+      "Products"
+    ]
+  }
+}

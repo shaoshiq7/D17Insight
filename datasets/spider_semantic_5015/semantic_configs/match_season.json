@@ -1,0 +1,256 @@
+{
+  "version": "1.0",
+  "dataset_id": "match_season",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "国家球队球员与赛季对阵",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "country",
+      "label": "country",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "team",
+      "label": "team",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "match_season",
+      "label": "match season",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "country",
+      "column": "Country_id",
+      "label": "country id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "country",
+      "column": "Country_name",
+      "label": "country name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "country",
+      "column": "Capital",
+      "label": "capital",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "country",
+      "column": "Official_native_language",
+      "label": "official native language",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "team",
+      "column": "Team_id",
+      "label": "team id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "team",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "match_season",
+      "column": "Season",
+      "label": "season",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "match_season",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "match_season",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match_season",
+      "column": "Country",
+      "label": "country",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "match_season",
+      "column": "Team",
+      "label": "team",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match_season",
+      "column": "Draft_Pick_Number",
+      "label": "draft pick number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "match_season",
+      "column": "Draft_Class",
+      "label": "draft class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "match_season",
+      "column": "College",
+      "label": "college",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "player",
+      "column": "Player_ID",
+      "label": "player id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "player",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "player",
+      "column": "Years_Played",
+      "label": "years played",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "player",
+      "column": "Total_WL",
+      "label": "total wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "player",
+      "column": "Singles_WL",
+      "label": "singles wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "player",
+      "column": "Doubles_WL",
+      "label": "doubles wl",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "player",
+      "column": "Team",
+      "label": "team",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "match_season.Team",
+      "to": "team.Team_id"
+    },
+    {
+      "from": "match_season.Country",
+      "to": "country.Country_id"
+    },
+    {
+      "from": "player.Team",
+      "to": "team.Team_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

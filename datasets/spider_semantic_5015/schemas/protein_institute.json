@@ -1,0 +1,475 @@
+{
+  "db_id": "protein_institute",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "building",
+      "label": "building",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Institution",
+      "label": "institution",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "protein",
+      "label": "protein",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "building",
+      "column": "building_id",
+      "label": "building id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "building",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "building",
+      "column": "Street_address",
+      "label": "street address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "building",
+      "column": "Years_as_tallest",
+      "label": "years as tallest",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "building",
+      "column": "Height_feet",
+      "label": "height feet",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "building",
+      "column": "Floors",
+      "label": "floors",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Institution",
+      "column": "Institution_id",
+      "label": "institution id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Institution",
+      "column": "Institution",
+      "label": "institution",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Institution",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Institution",
+      "column": "Founded",
+      "label": "founded",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Institution",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Institution",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Institution",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Institution",
+      "column": "Primary_Conference",
+      "label": "primary conference",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Institution",
+      "column": "building_id",
+      "label": "building id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "protein",
+      "column": "common_name",
+      "label": "common name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "protein",
+      "column": "protein_name",
+      "label": "protein name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "protein",
+      "column": "divergence_from_human_lineage",
+      "label": "divergence from human lineage",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "protein",
+      "column": "accession_number",
+      "label": "accession number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "protein",
+      "column": "sequence_length",
+      "label": "sequence length",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "protein",
+      "column": "sequence_identity_to_human_protein",
+      "label": "sequence identity to human protein",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "protein",
+      "column": "Institution_id",
+      "label": "institution id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Institution.building_id",
+      "to": "building.building_id"
+    },
+    {
+      "from": "protein.Institution_id",
+      "to": "Institution.Institution_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "building id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "street address"
+      ],
+      [
+        0,
+        "years as tallest"
+      ],
+      [
+        0,
+        "height feet"
+      ],
+      [
+        0,
+        "floors"
+      ],
+      [
+        1,
+        "institution id"
+      ],
+      [
+        1,
+        "institution"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "founded"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        1,
+        "enrollment"
+      ],
+      [
+        1,
+        "team"
+      ],
+      [
+        1,
+        "primary conference"
+      ],
+      [
+        1,
+        "building id"
+      ],
+      [
+        2,
+        "common name"
+      ],
+      [
+        2,
+        "protein name"
+      ],
+      [
+        2,
+        "divergence from human lineage"
+      ],
+      [
+        2,
+        "accession number"
+      ],
+      [
+        2,
+        "sequence length"
+      ],
+      [
+        2,
+        "sequence identity to human protein"
+      ],
+      [
+        2,
+        "institution id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "building_id"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Street_address"
+      ],
+      [
+        0,
+        "Years_as_tallest"
+      ],
+      [
+        0,
+        "Height_feet"
+      ],
+      [
+        0,
+        "Floors"
+      ],
+      [
+        1,
+        "Institution_id"
+      ],
+      [
+        1,
+        "Institution"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Founded"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        1,
+        "Enrollment"
+      ],
+      [
+        1,
+        "Team"
+      ],
+      [
+        1,
+        "Primary_Conference"
+      ],
+      [
+        1,
+        "building_id"
+      ],
+      [
+        2,
+        "common_name"
+      ],
+      [
+        2,
+        "protein_name"
+      ],
+      [
+        2,
+        "divergence_from_human_lineage"
+      ],
+      [
+        2,
+        "accession_number"
+      ],
+      [
+        2,
+        "sequence_length"
+      ],
+      [
+        2,
+        "sequence_identity_to_human_protein"
+      ],
+      [
+        2,
+        "Institution_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "protein_institute",
+    "foreign_keys": [
+      [
+        15,
+        1
+      ],
+      [
+        22,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      16
+    ],
+    "table_names": [
+      "building",
+      "institution",
+      "protein"
+    ],
+    "table_names_original": [
+      "building",
+      "Institution",
+      "protein"
+    ]
+  }
+}

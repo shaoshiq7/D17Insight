@@ -1,0 +1,288 @@
+{
+  "version": "1.0",
+  "dataset_id": "music_1",
+  "dialect": "sqlite",
+  "domain_id": "music_and_performing_arts",
+  "domain_label_zh": "音乐与舞台演出",
+  "topic_label_zh": "歌曲流派艺术家与音频文件",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "genre",
+      "label": "genre",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "artist",
+      "label": "artist",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "files",
+      "label": "files",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "song",
+      "label": "song",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "genre",
+      "column": "g_name",
+      "label": "genre name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "genre",
+      "column": "rating",
+      "label": "rating",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "genre",
+      "column": "most_popular_in",
+      "label": "most popular in",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "artist",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "artist",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "artist",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "artist",
+      "column": "preferred_genre",
+      "label": "preferred genre",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "files",
+      "column": "f_id",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "files",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "files",
+      "column": "file_size",
+      "label": "file size",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "files",
+      "column": "duration",
+      "label": "duration",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "files",
+      "column": "formats",
+      "label": "formats",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "song",
+      "column": "song_name",
+      "label": "song name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "song",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "song",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "song",
+      "column": "f_id",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "song",
+      "column": "genre_is",
+      "label": "genre is",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "song",
+      "column": "rating",
+      "label": "rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "song",
+      "column": "languages",
+      "label": "languages",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "song",
+      "column": "releasedate",
+      "label": "releasedate",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "song",
+      "column": "resolution",
+      "label": "resolution",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "artist.preferred_genre",
+      "to": "genre.g_name"
+    },
+    {
+      "from": "files.artist_name",
+      "to": "artist.artist_name"
+    },
+    {
+      "from": "song.genre_is",
+      "to": "genre.g_name"
+    },
+    {
+      "from": "song.f_id",
+      "to": "files.f_id"
+    },
+    {
+      "from": "song.artist_name",
+      "to": "artist.artist_name"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

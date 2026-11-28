@@ -1,0 +1,313 @@
+{
+  "db_id": "party_host",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "party",
+      "label": "party",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "host",
+      "label": "host",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "party_host",
+      "label": "party host",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "party",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "party",
+      "column": "Party_Theme",
+      "label": "party theme",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "party",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "party",
+      "column": "First_year",
+      "label": "first year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "party",
+      "column": "Last_year",
+      "label": "last year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "party",
+      "column": "Number_of_hosts",
+      "label": "number of hosts",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "host",
+      "column": "Host_ID",
+      "label": "host id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "host",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "host",
+      "column": "Nationality",
+      "label": "nationality",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "host",
+      "column": "Age",
+      "label": "age",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "party_host",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "party_host",
+      "column": "Host_ID",
+      "label": "host id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "party_host",
+      "column": "Is_Main_in_Charge",
+      "label": "is main in charge",
+      "type": "others",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "party_host.Party_ID",
+      "to": "party.Party_ID"
+    },
+    {
+      "from": "party_host.Host_ID",
+      "to": "host.Host_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "party id"
+      ],
+      [
+        0,
+        "party theme"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "first year"
+      ],
+      [
+        0,
+        "last year"
+      ],
+      [
+        0,
+        "number of hosts"
+      ],
+      [
+        1,
+        "host id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "nationality"
+      ],
+      [
+        1,
+        "age"
+      ],
+      [
+        2,
+        "party id"
+      ],
+      [
+        2,
+        "host id"
+      ],
+      [
+        2,
+        "is main in charge"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Party_ID"
+      ],
+      [
+        0,
+        "Party_Theme"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "First_year"
+      ],
+      [
+        0,
+        "Last_year"
+      ],
+      [
+        0,
+        "Number_of_hosts"
+      ],
+      [
+        1,
+        "Host_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Nationality"
+      ],
+      [
+        1,
+        "Age"
+      ],
+      [
+        2,
+        "Party_ID"
+      ],
+      [
+        2,
+        "Host_ID"
+      ],
+      [
+        2,
+        "Is_Main_in_Charge"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "others"
+    ],
+    "db_id": "party_host",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      11
+    ],
+    "table_names": [
+      "party",
+      "host",
+      "party host"
+    ],
+    "table_names_original": [
+      "party",
+      "host",
+      "party_host"
+    ]
+  }
+}

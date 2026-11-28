@@ -1,0 +1,350 @@
+{
+  "db_id": "inn_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Rooms",
+      "label": "rooms",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Reservations",
+      "label": "reservations",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Rooms",
+      "column": "RoomId",
+      "label": "room id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Rooms",
+      "column": "roomName",
+      "label": "room name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Rooms",
+      "column": "beds",
+      "label": "beds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Rooms",
+      "column": "bedType",
+      "label": "bed type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Rooms",
+      "column": "maxOccupancy",
+      "label": "max occupancy",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Rooms",
+      "column": "basePrice",
+      "label": "base price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Rooms",
+      "column": "decor",
+      "label": "decor",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Reservations",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Reservations",
+      "column": "Room",
+      "label": "room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Reservations",
+      "column": "CheckIn",
+      "label": "check in",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Reservations",
+      "column": "CheckOut",
+      "label": "check out",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Reservations",
+      "column": "Rate",
+      "label": "rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Reservations",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Reservations",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Reservations",
+      "column": "Adults",
+      "label": "adults",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Reservations",
+      "column": "Kids",
+      "label": "kids",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Reservations.Room",
+      "to": "Rooms.RoomId"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "room id"
+      ],
+      [
+        0,
+        "room name"
+      ],
+      [
+        0,
+        "beds"
+      ],
+      [
+        0,
+        "bed type"
+      ],
+      [
+        0,
+        "max occupancy"
+      ],
+      [
+        0,
+        "base price"
+      ],
+      [
+        0,
+        "decor"
+      ],
+      [
+        1,
+        "code"
+      ],
+      [
+        1,
+        "room"
+      ],
+      [
+        1,
+        "check in"
+      ],
+      [
+        1,
+        "check out"
+      ],
+      [
+        1,
+        "rate"
+      ],
+      [
+        1,
+        "last name"
+      ],
+      [
+        1,
+        "first name"
+      ],
+      [
+        1,
+        "adults"
+      ],
+      [
+        1,
+        "kids"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "RoomId"
+      ],
+      [
+        0,
+        "roomName"
+      ],
+      [
+        0,
+        "beds"
+      ],
+      [
+        0,
+        "bedType"
+      ],
+      [
+        0,
+        "maxOccupancy"
+      ],
+      [
+        0,
+        "basePrice"
+      ],
+      [
+        0,
+        "decor"
+      ],
+      [
+        1,
+        "Code"
+      ],
+      [
+        1,
+        "Room"
+      ],
+      [
+        1,
+        "CheckIn"
+      ],
+      [
+        1,
+        "CheckOut"
+      ],
+      [
+        1,
+        "Rate"
+      ],
+      [
+        1,
+        "LastName"
+      ],
+      [
+        1,
+        "FirstName"
+      ],
+      [
+        1,
+        "Adults"
+      ],
+      [
+        1,
+        "Kids"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "inn_1",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "rooms",
+      "reservations"
+    ],
+    "table_names_original": [
+      "Rooms",
+      "Reservations"
+    ]
+  }
+}

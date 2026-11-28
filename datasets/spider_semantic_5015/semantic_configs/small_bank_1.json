@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "dataset_id": "small_bank_1",
+  "dialect": "sqlite",
+  "domain_id": "banking_and_investment",
+  "domain_label_zh": "银行金融与证券投资",
+  "topic_label_zh": "银行账户储蓄与支票余额",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "ACCOUNTS",
+      "label": "accounts",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "SAVINGS",
+      "label": "savings",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "CHECKING",
+      "label": "checking",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "ACCOUNTS",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "ACCOUNTS",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "SAVINGS",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "SAVINGS",
+      "column": "balance",
+      "label": "balance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "CHECKING",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "CHECKING",
+      "column": "balance",
+      "label": "balance",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "SAVINGS.custid",
+      "to": "ACCOUNTS.custid"
+    },
+    {
+      "from": "CHECKING.custid",
+      "to": "ACCOUNTS.custid"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

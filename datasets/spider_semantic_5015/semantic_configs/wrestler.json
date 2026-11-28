@@ -1,0 +1,155 @@
+{
+  "version": "1.0",
+  "dataset_id": "wrestler",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "摔跤选手与淘汰赛战绩",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "wrestler",
+      "label": "wrestler",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Elimination",
+      "label": "elimination",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "wrestler",
+      "column": "Wrestler_ID",
+      "label": "wrestler id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "wrestler",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "wrestler",
+      "column": "Reign",
+      "label": "reign",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "wrestler",
+      "column": "Days_held",
+      "label": "days held",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "wrestler",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "wrestler",
+      "column": "Event",
+      "label": "event",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Elimination",
+      "column": "Elimination_ID",
+      "label": "elimination id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Elimination",
+      "column": "Wrestler_ID",
+      "label": "wrestler id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Elimination",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Elimination",
+      "column": "Eliminated_By",
+      "label": "eliminated by",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Elimination",
+      "column": "Elimination_Move",
+      "label": "elimination move",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Elimination",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Elimination.Wrestler_ID",
+      "to": "wrestler.Wrestler_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

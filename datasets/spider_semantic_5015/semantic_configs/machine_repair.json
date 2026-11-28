@@ -1,0 +1,238 @@
+{
+  "version": "1.0",
+  "dataset_id": "machine_repair",
+  "dialect": "sqlite",
+  "domain_id": "industrial_assets_and_maintenance",
+  "domain_label_zh": "工业制造与设备维护",
+  "topic_label_zh": "机器维修任务与技师派工",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "repair",
+      "label": "repair",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "machine",
+      "label": "machine",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "technician",
+      "label": "technician",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "repair_assignment",
+      "label": "repair assignment",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "repair",
+      "column": "repair_ID",
+      "label": "repair id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "repair",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "repair",
+      "column": "Launch_Date",
+      "label": "launch date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "repair",
+      "column": "Notes",
+      "label": "notes",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "machine",
+      "column": "Machine_ID",
+      "label": "machine id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "machine",
+      "column": "Making_Year",
+      "label": "making year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "machine",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "machine",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "machine",
+      "column": "Machine_series",
+      "label": "machine series",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "machine",
+      "column": "value_points",
+      "label": "value points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "machine",
+      "column": "quality_rank",
+      "label": "quality rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "technician",
+      "column": "technician_id",
+      "label": "technician id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "technician",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "technician",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "technician",
+      "column": "Starting_Year",
+      "label": "starting year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "technician",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "repair_assignment",
+      "column": "technician_id",
+      "label": "technician id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "repair_assignment",
+      "column": "repair_ID",
+      "label": "repair id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "repair_assignment",
+      "column": "Machine_ID",
+      "label": "machine id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "repair_assignment.Machine_ID",
+      "to": "machine.Machine_ID"
+    },
+    {
+      "from": "repair_assignment.repair_ID",
+      "to": "repair.repair_ID"
+    },
+    {
+      "from": "repair_assignment.technician_id",
+      "to": "technician.technician_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

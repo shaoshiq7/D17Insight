@@ -1,0 +1,543 @@
+{
+  "db_id": "cre_Docs_and_Epenses",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Ref_Document_Types",
+      "label": "reference document types",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Ref_Budget_Codes",
+      "label": "reference budget codes",
+      "field_ids": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Projects",
+      "label": "projects",
+      "field_ids": [
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Documents",
+      "label": "documents",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Statements",
+      "label": "statements",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Documents_with_Expenses",
+      "label": "documents with expenses",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Accounts",
+      "label": "accounts",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Name",
+      "label": "document type name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Description",
+      "label": "document type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Ref_Budget_Codes",
+      "column": "Budget_Type_Code",
+      "label": "budget type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Ref_Budget_Codes",
+      "column": "Budget_Type_Description",
+      "label": "budget type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Projects",
+      "column": "Project_ID",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Projects",
+      "column": "Project_Details",
+      "label": "project details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Documents",
+      "column": "Document_ID",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Documents",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Documents",
+      "column": "Project_ID",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Documents",
+      "column": "Document_Date",
+      "label": "document date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Documents",
+      "column": "Document_Name",
+      "label": "document name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Documents",
+      "column": "Document_Description",
+      "label": "document description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Documents",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Statements",
+      "column": "Statement_ID",
+      "label": "statement id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Statements",
+      "column": "Statement_Details",
+      "label": "statement details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Documents_with_Expenses",
+      "column": "Document_ID",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Documents_with_Expenses",
+      "column": "Budget_Type_Code",
+      "label": "budget type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Documents_with_Expenses",
+      "column": "Document_Details",
+      "label": "document details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Accounts",
+      "column": "Account_ID",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Accounts",
+      "column": "Statement_ID",
+      "label": "statement id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Accounts",
+      "column": "Account_Details",
+      "label": "account details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Documents.Project_ID",
+      "to": "Projects.Project_ID"
+    },
+    {
+      "from": "Documents.Document_Type_Code",
+      "to": "Ref_Document_Types.Document_Type_Code"
+    },
+    {
+      "from": "Statements.Statement_ID",
+      "to": "Documents.Document_ID"
+    },
+    {
+      "from": "Documents_with_Expenses.Document_ID",
+      "to": "Documents.Document_ID"
+    },
+    {
+      "from": "Documents_with_Expenses.Budget_Type_Code",
+      "to": "Ref_Budget_Codes.Budget_Type_Code"
+    },
+    {
+      "from": "Accounts.Statement_ID",
+      "to": "Statements.Statement_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "document type code"
+      ],
+      [
+        0,
+        "document type name"
+      ],
+      [
+        0,
+        "document type description"
+      ],
+      [
+        1,
+        "budget type code"
+      ],
+      [
+        1,
+        "budget type description"
+      ],
+      [
+        2,
+        "project id"
+      ],
+      [
+        2,
+        "project details"
+      ],
+      [
+        3,
+        "document id"
+      ],
+      [
+        3,
+        "document type code"
+      ],
+      [
+        3,
+        "project id"
+      ],
+      [
+        3,
+        "document date"
+      ],
+      [
+        3,
+        "document name"
+      ],
+      [
+        3,
+        "document description"
+      ],
+      [
+        3,
+        "other details"
+      ],
+      [
+        4,
+        "statement id"
+      ],
+      [
+        4,
+        "statement details"
+      ],
+      [
+        5,
+        "document id"
+      ],
+      [
+        5,
+        "budget type code"
+      ],
+      [
+        5,
+        "document details"
+      ],
+      [
+        6,
+        "account id"
+      ],
+      [
+        6,
+        "statement id"
+      ],
+      [
+        6,
+        "account details"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Document_Type_Code"
+      ],
+      [
+        0,
+        "Document_Type_Name"
+      ],
+      [
+        0,
+        "Document_Type_Description"
+      ],
+      [
+        1,
+        "Budget_Type_Code"
+      ],
+      [
+        1,
+        "Budget_Type_Description"
+      ],
+      [
+        2,
+        "Project_ID"
+      ],
+      [
+        2,
+        "Project_Details"
+      ],
+      [
+        3,
+        "Document_ID"
+      ],
+      [
+        3,
+        "Document_Type_Code"
+      ],
+      [
+        3,
+        "Project_ID"
+      ],
+      [
+        3,
+        "Document_Date"
+      ],
+      [
+        3,
+        "Document_Name"
+      ],
+      [
+        3,
+        "Document_Description"
+      ],
+      [
+        3,
+        "Other_Details"
+      ],
+      [
+        4,
+        "Statement_ID"
+      ],
+      [
+        4,
+        "Statement_Details"
+      ],
+      [
+        5,
+        "Document_ID"
+      ],
+      [
+        5,
+        "Budget_Type_Code"
+      ],
+      [
+        5,
+        "Document_Details"
+      ],
+      [
+        6,
+        "Account_ID"
+      ],
+      [
+        6,
+        "Statement_ID"
+      ],
+      [
+        6,
+        "Account_Details"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "time",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "cre_Docs_and_Epenses",
+    "foreign_keys": [
+      [
+        10,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        17,
+        8
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        21,
+        15
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      6,
+      8,
+      15,
+      17,
+      20
+    ],
+    "table_names": [
+      "reference document types",
+      "reference budget codes",
+      "projects",
+      "documents",
+      "statements",
+      "documents with expenses",
+      "accounts"
+    ],
+    "table_names_original": [
+      "Ref_Document_Types",
+      "Ref_Budget_Codes",
+      "Projects",
+      "Documents",
+      "Statements",
+      "Documents_with_Expenses",
+      "Accounts"
+    ]
+  }
+}

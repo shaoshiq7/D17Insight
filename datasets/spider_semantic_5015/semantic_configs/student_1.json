@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "dataset_id": "student_1",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学校班级学生与任课教师名单",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "list",
+      "label": "list",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "teachers",
+      "label": "teachers",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "list",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "list",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "list",
+      "column": "Grade",
+      "label": "grade",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "list",
+      "column": "Classroom",
+      "label": "class room",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "teachers",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "teachers",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "teachers",
+      "column": "Classroom",
+      "label": "class room",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

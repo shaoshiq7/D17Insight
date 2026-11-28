@@ -1,0 +1,1020 @@
+{
+  "version": "1.0",
+  "dataset_id": "sakila_1",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "影视租赁门店库存与付款业务",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "actor",
+      "label": "actor",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "address",
+      "label": "address",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "category",
+      "label": "category",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "city",
+      "label": "city",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "country",
+      "label": "country",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "customer",
+      "label": "customer",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "film",
+      "label": "film",
+      "field_ids": [
+        "c32",
+        "c33",
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44"
+      ]
+    },
+    {
+      "id": "film_actor",
+      "label": "film actor",
+      "field_ids": [
+        "c45",
+        "c46",
+        "c47"
+      ]
+    },
+    {
+      "id": "film_category",
+      "label": "film category",
+      "field_ids": [
+        "c48",
+        "c49",
+        "c50"
+      ]
+    },
+    {
+      "id": "film_text",
+      "label": "film text",
+      "field_ids": [
+        "c51",
+        "c52",
+        "c53"
+      ]
+    },
+    {
+      "id": "inventory",
+      "label": "inventory",
+      "field_ids": [
+        "c54",
+        "c55",
+        "c56",
+        "c57"
+      ]
+    },
+    {
+      "id": "language",
+      "label": "language",
+      "field_ids": [
+        "c58",
+        "c59",
+        "c60"
+      ]
+    },
+    {
+      "id": "payment",
+      "label": "payment",
+      "field_ids": [
+        "c61",
+        "c62",
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c67"
+      ]
+    },
+    {
+      "id": "rental",
+      "label": "rental",
+      "field_ids": [
+        "c68",
+        "c69",
+        "c70",
+        "c71",
+        "c72",
+        "c73",
+        "c74"
+      ]
+    },
+    {
+      "id": "staff",
+      "label": "staff",
+      "field_ids": [
+        "c75",
+        "c76",
+        "c77",
+        "c78",
+        "c79",
+        "c80",
+        "c81",
+        "c82",
+        "c83",
+        "c84",
+        "c85"
+      ]
+    },
+    {
+      "id": "store",
+      "label": "store",
+      "field_ids": [
+        "c86",
+        "c87",
+        "c88",
+        "c89"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "actor",
+      "column": "actor_id",
+      "label": "actor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "actor",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "actor",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "actor",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "address",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "address",
+      "column": "address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "address",
+      "column": "address2",
+      "label": "address2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "address",
+      "column": "district",
+      "label": "district",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "address",
+      "column": "city_id",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "address",
+      "column": "postal_code",
+      "label": "postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "address",
+      "column": "phone",
+      "label": "phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "address",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "category",
+      "column": "category_id",
+      "label": "category id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "category",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "category",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "city",
+      "column": "city_id",
+      "label": "city id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "city",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "city",
+      "column": "country_id",
+      "label": "country id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "city",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "country",
+      "column": "country_id",
+      "label": "country id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "country",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "country",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "customer",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c24",
+      "table": "customer",
+      "column": "store_id",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "customer",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "customer",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "customer",
+      "column": "email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "customer",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "customer",
+      "column": "active",
+      "label": "active",
+      "type": "boolean",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "customer",
+      "column": "create_date",
+      "label": "create date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "customer",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "film",
+      "column": "film_id",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c33",
+      "table": "film",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "film",
+      "column": "description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "film",
+      "column": "release_year",
+      "label": "release year",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "film",
+      "column": "language_id",
+      "label": "language id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "film",
+      "column": "original_language_id",
+      "label": "original language id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "film",
+      "column": "rental_duration",
+      "label": "rental duration",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "film",
+      "column": "rental_rate",
+      "label": "rental rate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "film",
+      "column": "length",
+      "label": "length",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "film",
+      "column": "replacement_cost",
+      "label": "replacement cost",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "film",
+      "column": "rating",
+      "label": "rating",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "film",
+      "column": "special_features",
+      "label": "special features",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "film",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "film_actor",
+      "column": "actor_id",
+      "label": "actor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c46",
+      "table": "film_actor",
+      "column": "film_id",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "film_actor",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "film_category",
+      "column": "film_id",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c49",
+      "table": "film_category",
+      "column": "category_id",
+      "label": "category id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "film_category",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "film_text",
+      "column": "film_id",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c52",
+      "table": "film_text",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "film_text",
+      "column": "description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "inventory",
+      "column": "inventory_id",
+      "label": "inventory id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c55",
+      "table": "inventory",
+      "column": "film_id",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "inventory",
+      "column": "store_id",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "inventory",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "language",
+      "column": "language_id",
+      "label": "language id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c59",
+      "table": "language",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "language",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "payment",
+      "column": "payment_id",
+      "label": "payment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c62",
+      "table": "payment",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "payment",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "payment",
+      "column": "rental_id",
+      "label": "rental id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c65",
+      "table": "payment",
+      "column": "amount",
+      "label": "amount",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c66",
+      "table": "payment",
+      "column": "payment_date",
+      "label": "payment date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c67",
+      "table": "payment",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c68",
+      "table": "rental",
+      "column": "rental_id",
+      "label": "rental id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c69",
+      "table": "rental",
+      "column": "rental_date",
+      "label": "rental date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c70",
+      "table": "rental",
+      "column": "inventory_id",
+      "label": "inventory id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c71",
+      "table": "rental",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c72",
+      "table": "rental",
+      "column": "return_date",
+      "label": "return date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c73",
+      "table": "rental",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c74",
+      "table": "rental",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c75",
+      "table": "staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c76",
+      "table": "staff",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c77",
+      "table": "staff",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c78",
+      "table": "staff",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c79",
+      "table": "staff",
+      "column": "picture",
+      "label": "picture",
+      "type": "others",
+      "is_primary_key": false
+    },
+    {
+      "id": "c80",
+      "table": "staff",
+      "column": "email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c81",
+      "table": "staff",
+      "column": "store_id",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c82",
+      "table": "staff",
+      "column": "active",
+      "label": "active",
+      "type": "boolean",
+      "is_primary_key": false
+    },
+    {
+      "id": "c83",
+      "table": "staff",
+      "column": "username",
+      "label": "username",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c84",
+      "table": "staff",
+      "column": "password",
+      "label": "password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c85",
+      "table": "staff",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c86",
+      "table": "store",
+      "column": "store_id",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c87",
+      "table": "store",
+      "column": "manager_staff_id",
+      "label": "manager staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c88",
+      "table": "store",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c89",
+      "table": "store",
+      "column": "last_update",
+      "label": "last update",
+      "type": "time",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "address.city_id",
+      "to": "city.city_id"
+    },
+    {
+      "from": "city.country_id",
+      "to": "country.country_id"
+    },
+    {
+      "from": "customer.store_id",
+      "to": "store.store_id"
+    },
+    {
+      "from": "customer.address_id",
+      "to": "address.address_id"
+    },
+    {
+      "from": "film.original_language_id",
+      "to": "language.language_id"
+    },
+    {
+      "from": "film.language_id",
+      "to": "language.language_id"
+    },
+    {
+      "from": "film_actor.film_id",
+      "to": "film.film_id"
+    },
+    {
+      "from": "film_actor.actor_id",
+      "to": "actor.actor_id"
+    },
+    {
+      "from": "film_category.category_id",
+      "to": "category.category_id"
+    },
+    {
+      "from": "film_category.film_id",
+      "to": "film.film_id"
+    },
+    {
+      "from": "inventory.film_id",
+      "to": "film.film_id"
+    },
+    {
+      "from": "inventory.store_id",
+      "to": "store.store_id"
+    },
+    {
+      "from": "payment.staff_id",
+      "to": "staff.staff_id"
+    },
+    {
+      "from": "payment.customer_id",
+      "to": "customer.customer_id"
+    },
+    {
+      "from": "payment.rental_id",
+      "to": "rental.rental_id"
+    },
+    {
+      "from": "rental.customer_id",
+      "to": "customer.customer_id"
+    },
+    {
+      "from": "rental.inventory_id",
+      "to": "inventory.inventory_id"
+    },
+    {
+      "from": "rental.staff_id",
+      "to": "staff.staff_id"
+    },
+    {
+      "from": "staff.address_id",
+      "to": "address.address_id"
+    },
+    {
+      "from": "store.address_id",
+      "to": "address.address_id"
+    },
+    {
+      "from": "store.manager_staff_id",
+      "to": "staff.staff_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "version": "1.0",
+  "dataset_id": "device",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "设备门店库存管理",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "device",
+      "label": "device",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "shop",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "stock",
+      "label": "stock",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "device",
+      "column": "Device_ID",
+      "label": "device id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "device",
+      "column": "Device",
+      "label": "device",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "device",
+      "column": "Carrier",
+      "label": "carrier",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "device",
+      "column": "Package_Version",
+      "label": "package version",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "device",
+      "column": "Applications",
+      "label": "applications",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "device",
+      "column": "Software_Platform",
+      "label": "software platform",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "shop",
+      "column": "Shop_ID",
+      "label": "shop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "shop",
+      "column": "Shop_Name",
+      "label": "shop name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "shop",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "shop",
+      "column": "Open_Date",
+      "label": "open date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "shop",
+      "column": "Open_Year",
+      "label": "open year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "stock",
+      "column": "Shop_ID",
+      "label": "shop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "stock",
+      "column": "Device_ID",
+      "label": "device id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "stock",
+      "column": "Quantity",
+      "label": "quantity",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "stock.Device_ID",
+      "to": "device.Device_ID"
+    },
+    {
+      "from": "stock.Shop_ID",
+      "to": "shop.Shop_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

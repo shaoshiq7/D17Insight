@@ -1,0 +1,318 @@
+{
+  "version": "1.0",
+  "dataset_id": "csu_1",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "州立大学校区收费学位与招生",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Campuses",
+      "label": "campuses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "csu_fees",
+      "label": "csu fees",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "degrees",
+      "label": "degrees",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "discipline_enrollments",
+      "label": "discipline enrollments",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "enrollments",
+      "label": "enrollments",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "faculty",
+      "label": "faculty",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Campuses",
+      "column": "Id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Campuses",
+      "column": "Campus",
+      "label": "campus",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Campuses",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Campuses",
+      "column": "County",
+      "label": "county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Campuses",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "csu_fees",
+      "column": "Campus",
+      "label": "campus",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "csu_fees",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "csu_fees",
+      "column": "CampusFee",
+      "label": "campus fee",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "degrees",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "degrees",
+      "column": "Campus",
+      "label": "campus",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "degrees",
+      "column": "Degrees",
+      "label": "degrees",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "discipline_enrollments",
+      "column": "Campus",
+      "label": "campus",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "discipline_enrollments",
+      "column": "Discipline",
+      "label": "discipline",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "discipline_enrollments",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "discipline_enrollments",
+      "column": "Undergraduate",
+      "label": "undergraduate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "discipline_enrollments",
+      "column": "Graduate",
+      "label": "graduate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "enrollments",
+      "column": "Campus",
+      "label": "campus",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "enrollments",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "enrollments",
+      "column": "TotalEnrollment_AY",
+      "label": "totalenrollment ay",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "enrollments",
+      "column": "FTE_AY",
+      "label": "fte ay",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "faculty",
+      "column": "Campus",
+      "label": "campus",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "faculty",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "faculty",
+      "column": "Faculty",
+      "label": "faculty",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "csu_fees.Campus",
+      "to": "Campuses.Id"
+    },
+    {
+      "from": "degrees.Campus",
+      "to": "Campuses.Id"
+    },
+    {
+      "from": "discipline_enrollments.Campus",
+      "to": "Campuses.Id"
+    },
+    {
+      "from": "enrollments.Campus",
+      "to": "Campuses.Id"
+    },
+    {
+      "from": "faculty.Campus",
+      "to": "Campuses.Id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

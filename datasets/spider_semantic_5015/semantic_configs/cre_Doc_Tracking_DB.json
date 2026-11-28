@@ -1,0 +1,424 @@
+{
+  "version": "1.0",
+  "dataset_id": "cre_Doc_Tracking_DB",
+  "dialect": "sqlite",
+  "domain_id": "document_and_records_management",
+  "domain_label_zh": "文档档案与流转管理",
+  "topic_label_zh": "文档位置流转与销毁跟踪",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Ref_Document_Types",
+      "label": "reference document types",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Ref_Calendar",
+      "label": "reference calendar",
+      "field_ids": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Ref_Locations",
+      "label": "reference locations",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Roles",
+      "label": "roles",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "All_Documents",
+      "label": "all documents",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Employees",
+      "label": "employees",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ]
+    },
+    {
+      "id": "Document_Locations",
+      "label": "document locations",
+      "field_ids": [
+        "c24",
+        "c25",
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "Documents_to_be_Destroyed",
+      "label": "documents to be destroyed",
+      "field_ids": [
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Name",
+      "label": "document type name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Ref_Document_Types",
+      "column": "Document_Type_Description",
+      "label": "document type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Ref_Calendar",
+      "column": "Calendar_Date",
+      "label": "calendar date",
+      "type": "time",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Ref_Calendar",
+      "column": "Day_Number",
+      "label": "day number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Ref_Locations",
+      "column": "Location_Code",
+      "label": "location code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Locations",
+      "column": "Location_Name",
+      "label": "location name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Ref_Locations",
+      "column": "Location_Description",
+      "label": "location description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Roles",
+      "column": "Role_Code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Roles",
+      "column": "Role_Name",
+      "label": "role name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Roles",
+      "column": "Role_Description",
+      "label": "role description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "All_Documents",
+      "column": "Document_ID",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "All_Documents",
+      "column": "Date_Stored",
+      "label": "date stored",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "All_Documents",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "All_Documents",
+      "column": "Document_Name",
+      "label": "document name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "All_Documents",
+      "column": "Document_Description",
+      "label": "document description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "All_Documents",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Employees",
+      "column": "Employee_ID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Employees",
+      "column": "Role_Code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Employees",
+      "column": "Employee_Name",
+      "label": "employee name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Employees",
+      "column": "Gender_MFU",
+      "label": "gender mfu",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Employees",
+      "column": "Date_of_Birth",
+      "label": "date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Employees",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Document_Locations",
+      "column": "Document_ID",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c25",
+      "table": "Document_Locations",
+      "column": "Location_Code",
+      "label": "location code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Document_Locations",
+      "column": "Date_in_Location_From",
+      "label": "date in location from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Document_Locations",
+      "column": "Date_in_Locaton_To",
+      "label": "date in locaton to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Document_ID",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c29",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Destruction_Authorised_by_Employee_ID",
+      "label": "destruction authorised by employee id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Destroyed_by_Employee_ID",
+      "label": "destroyed by employee id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Planned_Destruction_Date",
+      "label": "planned destruction date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Actual_Destruction_Date",
+      "label": "actual destruction date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Documents_to_be_Destroyed",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "All_Documents.Date_Stored",
+      "to": "Ref_Calendar.Calendar_Date"
+    },
+    {
+      "from": "All_Documents.Document_Type_Code",
+      "to": "Ref_Document_Types.Document_Type_Code"
+    },
+    {
+      "from": "Employees.Role_Code",
+      "to": "Roles.Role_Code"
+    },
+    {
+      "from": "Document_Locations.Document_ID",
+      "to": "All_Documents.Document_ID"
+    },
+    {
+      "from": "Document_Locations.Date_in_Locaton_To",
+      "to": "Ref_Calendar.Calendar_Date"
+    },
+    {
+      "from": "Document_Locations.Date_in_Location_From",
+      "to": "Ref_Calendar.Calendar_Date"
+    },
+    {
+      "from": "Document_Locations.Location_Code",
+      "to": "Ref_Locations.Location_Code"
+    },
+    {
+      "from": "Documents_to_be_Destroyed.Document_ID",
+      "to": "All_Documents.Document_ID"
+    },
+    {
+      "from": "Documents_to_be_Destroyed.Actual_Destruction_Date",
+      "to": "Ref_Calendar.Calendar_Date"
+    },
+    {
+      "from": "Documents_to_be_Destroyed.Planned_Destruction_Date",
+      "to": "Ref_Calendar.Calendar_Date"
+    },
+    {
+      "from": "Documents_to_be_Destroyed.Destruction_Authorised_by_Employee_ID",
+      "to": "Employees.Employee_ID"
+    },
+    {
+      "from": "Documents_to_be_Destroyed.Destroyed_by_Employee_ID",
+      "to": "Employees.Employee_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

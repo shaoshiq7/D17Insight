@@ -1,0 +1,347 @@
+{
+  "version": "1.0",
+  "dataset_id": "sports_competition",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "体育俱乐部排名与竞赛成绩",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "club",
+      "label": "club",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "club_rank",
+      "label": "club rank",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "competition",
+      "label": "competition",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "competition_result",
+      "label": "competition result",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "club",
+      "column": "Club_ID",
+      "label": "club id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "club",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "club",
+      "column": "Region",
+      "label": "region",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "club",
+      "column": "Start_year",
+      "label": "start year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "club_rank",
+      "column": "Rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "club_rank",
+      "column": "Club_ID",
+      "label": "club id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "club_rank",
+      "column": "Gold",
+      "label": "gold",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "club_rank",
+      "column": "Silver",
+      "label": "silver",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "club_rank",
+      "column": "Bronze",
+      "label": "bronze",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "club_rank",
+      "column": "Total",
+      "label": "total",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "player",
+      "column": "Player_ID",
+      "label": "player id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "player",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "player",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "player",
+      "column": "Club_ID",
+      "label": "club id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "player",
+      "column": "Apps",
+      "label": "apps",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "player",
+      "column": "Tries",
+      "label": "tries",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "player",
+      "column": "Goals",
+      "label": "goals",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "player",
+      "column": "Points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "competition",
+      "column": "Competition_ID",
+      "label": "competition id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "competition",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "competition",
+      "column": "Competition_type",
+      "label": "competition type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "competition",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "competition_result",
+      "column": "Competition_ID",
+      "label": "competition id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c24",
+      "table": "competition_result",
+      "column": "Club_ID_1",
+      "label": "club id 1",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "competition_result",
+      "column": "Club_ID_2",
+      "label": "club id 2",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "competition_result",
+      "column": "Score",
+      "label": "score",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "club_rank.Club_ID",
+      "to": "club.Club_ID"
+    },
+    {
+      "from": "player.Club_ID",
+      "to": "club.Club_ID"
+    },
+    {
+      "from": "competition_result.Competition_ID",
+      "to": "competition.Competition_ID"
+    },
+    {
+      "from": "competition_result.Club_ID_2",
+      "to": "club.Club_ID"
+    },
+    {
+      "from": "competition_result.Club_ID_1",
+      "to": "club.Club_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

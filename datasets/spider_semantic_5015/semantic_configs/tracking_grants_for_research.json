@@ -1,0 +1,533 @@
+{
+  "version": "1.0",
+  "dataset_id": "tracking_grants_for_research",
+  "dialect": "sqlite",
+  "domain_id": "scientific_research",
+  "domain_label_zh": "科研组织与学术成果",
+  "topic_label_zh": "科研资助项目任务人员与成果跟踪",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Document_Types",
+      "label": "document types",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Documents",
+      "label": "documents",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Grants",
+      "label": "grants",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Organisation_Types",
+      "label": "organisation types",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Organisations",
+      "label": "organisations",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Project_Outcomes",
+      "label": "project outcomes",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Project_Staff",
+      "label": "project staff",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "id": "Projects",
+      "label": "projects",
+      "field_ids": [
+        "c29",
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "Research_Outcomes",
+      "label": "research outcomes",
+      "field_ids": [
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "id": "Research_Staff",
+      "label": "research staff",
+      "field_ids": [
+        "c34",
+        "c35",
+        "c36"
+      ]
+    },
+    {
+      "id": "Staff_Roles",
+      "label": "staff roles",
+      "field_ids": [
+        "c37",
+        "c38"
+      ]
+    },
+    {
+      "id": "Tasks",
+      "label": "tasks",
+      "field_ids": [
+        "c39",
+        "c40",
+        "c41",
+        "c42"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Document_Types",
+      "column": "document_type_code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Document_Types",
+      "column": "document_description",
+      "label": "document description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Documents",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Documents",
+      "column": "document_type_code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Documents",
+      "column": "grant_id",
+      "label": "grant id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Documents",
+      "column": "sent_date",
+      "label": "sent date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Documents",
+      "column": "response_received_date",
+      "label": "response received date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Documents",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Grants",
+      "column": "grant_id",
+      "label": "grant id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Grants",
+      "column": "organisation_id",
+      "label": "organisation id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Grants",
+      "column": "grant_amount",
+      "label": "grant amount",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Grants",
+      "column": "grant_start_date",
+      "label": "grant start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Grants",
+      "column": "grant_end_date",
+      "label": "grant end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Grants",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Organisation_Types",
+      "column": "organisation_type",
+      "label": "organisation type",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Organisation_Types",
+      "column": "organisation_type_description",
+      "label": "organisation type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Organisations",
+      "column": "organisation_id",
+      "label": "organisation id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Organisations",
+      "column": "organisation_type",
+      "label": "organisation type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Organisations",
+      "column": "organisation_details",
+      "label": "organisation details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Project_Outcomes",
+      "column": "project_id",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Project_Outcomes",
+      "column": "outcome_code",
+      "label": "outcome code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Project_Outcomes",
+      "column": "outcome_details",
+      "label": "outcome details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Project_Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c24",
+      "table": "Project_Staff",
+      "column": "project_id",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Project_Staff",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Project_Staff",
+      "column": "date_from",
+      "label": "date from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Project_Staff",
+      "column": "date_to",
+      "label": "date to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Project_Staff",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Projects",
+      "column": "project_id",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c30",
+      "table": "Projects",
+      "column": "organisation_id",
+      "label": "organisation id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Projects",
+      "column": "project_details",
+      "label": "project details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Research_Outcomes",
+      "column": "outcome_code",
+      "label": "outcome code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c33",
+      "table": "Research_Outcomes",
+      "column": "outcome_description",
+      "label": "outcome description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Research_Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c35",
+      "table": "Research_Staff",
+      "column": "employer_organisation_id",
+      "label": "employer organisation id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Research_Staff",
+      "column": "staff_details",
+      "label": "staff details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Staff_Roles",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c38",
+      "table": "Staff_Roles",
+      "column": "role_description",
+      "label": "role description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Tasks",
+      "column": "task_id",
+      "label": "task id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c40",
+      "table": "Tasks",
+      "column": "project_id",
+      "label": "project id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Tasks",
+      "column": "task_details",
+      "label": "task details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "Tasks",
+      "column": "eg Agree Objectives",
+      "label": "eg agree objectives",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Documents.grant_id",
+      "to": "Grants.grant_id"
+    },
+    {
+      "from": "Documents.document_type_code",
+      "to": "Document_Types.document_type_code"
+    },
+    {
+      "from": "Grants.organisation_id",
+      "to": "Organisations.organisation_id"
+    },
+    {
+      "from": "Organisations.organisation_type",
+      "to": "Organisation_Types.organisation_type"
+    },
+    {
+      "from": "Project_Outcomes.outcome_code",
+      "to": "Research_Outcomes.outcome_code"
+    },
+    {
+      "from": "Project_Outcomes.project_id",
+      "to": "Projects.project_id"
+    },
+    {
+      "from": "Project_Staff.role_code",
+      "to": "Staff_Roles.role_code"
+    },
+    {
+      "from": "Project_Staff.project_id",
+      "to": "Projects.project_id"
+    },
+    {
+      "from": "Projects.organisation_id",
+      "to": "Organisations.organisation_id"
+    },
+    {
+      "from": "Research_Staff.employer_organisation_id",
+      "to": "Organisations.organisation_id"
+    },
+    {
+      "from": "Tasks.project_id",
+      "to": "Projects.project_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

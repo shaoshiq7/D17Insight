@@ -1,0 +1,705 @@
+{
+  "db_id": "e_learning",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Course_Authors_and_Tutors",
+      "label": "course authors and tutors",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "Students",
+      "label": "students",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Subjects",
+      "label": "subjects",
+      "field_ids": [
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Courses",
+      "label": "courses",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "Student_Course_Enrolment",
+      "label": "student course enrolment",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Student_Tests_Taken",
+      "label": "student tests taken",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Course_Authors_and_Tutors",
+      "column": "author_id",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Course_Authors_and_Tutors",
+      "column": "author_tutor_ATB",
+      "label": "author tutor atb",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Course_Authors_and_Tutors",
+      "column": "login_name",
+      "label": "login name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Course_Authors_and_Tutors",
+      "column": "password",
+      "label": "password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Course_Authors_and_Tutors",
+      "column": "personal_name",
+      "label": "personal name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Course_Authors_and_Tutors",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Course_Authors_and_Tutors",
+      "column": "family_name",
+      "label": "family name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Course_Authors_and_Tutors",
+      "column": "gender_mf",
+      "label": "gender mf",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Course_Authors_and_Tutors",
+      "column": "address_line_1",
+      "label": "address line 1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Students",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "Students",
+      "column": "date_of_registration",
+      "label": "date of registration",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Students",
+      "column": "date_of_latest_logon",
+      "label": "date of latest logon",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Students",
+      "column": "login_name",
+      "label": "login name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Students",
+      "column": "password",
+      "label": "password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Students",
+      "column": "personal_name",
+      "label": "personal name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Students",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Students",
+      "column": "family_name",
+      "label": "family name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Subjects",
+      "column": "subject_id",
+      "label": "subject id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Subjects",
+      "column": "subject_name",
+      "label": "subject name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Courses",
+      "column": "course_id",
+      "label": "course id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Courses",
+      "column": "author_id",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Courses",
+      "column": "subject_id",
+      "label": "subject id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Courses",
+      "column": "course_name",
+      "label": "course name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Courses",
+      "column": "course_description",
+      "label": "course description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Student_Course_Enrolment",
+      "column": "registration_id",
+      "label": "registration id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "Student_Course_Enrolment",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Student_Course_Enrolment",
+      "column": "course_id",
+      "label": "course id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Student_Course_Enrolment",
+      "column": "date_of_enrolment",
+      "label": "date of enrolment",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Student_Course_Enrolment",
+      "column": "date_of_completion",
+      "label": "date of completion",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Student_Tests_Taken",
+      "column": "registration_id",
+      "label": "registration id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Student_Tests_Taken",
+      "column": "date_test_taken",
+      "label": "date test taken",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Student_Tests_Taken",
+      "column": "test_result",
+      "label": "test result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Courses.subject_id",
+      "to": "Subjects.subject_id"
+    },
+    {
+      "from": "Courses.author_id",
+      "to": "Course_Authors_and_Tutors.author_id"
+    },
+    {
+      "from": "Student_Course_Enrolment.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Student_Course_Enrolment.course_id",
+      "to": "Courses.course_id"
+    },
+    {
+      "from": "Student_Tests_Taken.registration_id",
+      "to": "Student_Course_Enrolment.registration_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "author id"
+      ],
+      [
+        0,
+        "author tutor atb"
+      ],
+      [
+        0,
+        "login name"
+      ],
+      [
+        0,
+        "password"
+      ],
+      [
+        0,
+        "personal name"
+      ],
+      [
+        0,
+        "middle name"
+      ],
+      [
+        0,
+        "family name"
+      ],
+      [
+        0,
+        "gender mf"
+      ],
+      [
+        0,
+        "address line 1"
+      ],
+      [
+        1,
+        "student id"
+      ],
+      [
+        1,
+        "date of registration"
+      ],
+      [
+        1,
+        "date of latest logon"
+      ],
+      [
+        1,
+        "login name"
+      ],
+      [
+        1,
+        "password"
+      ],
+      [
+        1,
+        "personal name"
+      ],
+      [
+        1,
+        "middle name"
+      ],
+      [
+        1,
+        "family name"
+      ],
+      [
+        2,
+        "subject id"
+      ],
+      [
+        2,
+        "subject name"
+      ],
+      [
+        3,
+        "course id"
+      ],
+      [
+        3,
+        "author id"
+      ],
+      [
+        3,
+        "subject id"
+      ],
+      [
+        3,
+        "course name"
+      ],
+      [
+        3,
+        "course description"
+      ],
+      [
+        4,
+        "registration id"
+      ],
+      [
+        4,
+        "student id"
+      ],
+      [
+        4,
+        "course id"
+      ],
+      [
+        4,
+        "date of enrolment"
+      ],
+      [
+        4,
+        "date of completion"
+      ],
+      [
+        5,
+        "registration id"
+      ],
+      [
+        5,
+        "date test taken"
+      ],
+      [
+        5,
+        "test result"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "author_id"
+      ],
+      [
+        0,
+        "author_tutor_ATB"
+      ],
+      [
+        0,
+        "login_name"
+      ],
+      [
+        0,
+        "password"
+      ],
+      [
+        0,
+        "personal_name"
+      ],
+      [
+        0,
+        "middle_name"
+      ],
+      [
+        0,
+        "family_name"
+      ],
+      [
+        0,
+        "gender_mf"
+      ],
+      [
+        0,
+        "address_line_1"
+      ],
+      [
+        1,
+        "student_id"
+      ],
+      [
+        1,
+        "date_of_registration"
+      ],
+      [
+        1,
+        "date_of_latest_logon"
+      ],
+      [
+        1,
+        "login_name"
+      ],
+      [
+        1,
+        "password"
+      ],
+      [
+        1,
+        "personal_name"
+      ],
+      [
+        1,
+        "middle_name"
+      ],
+      [
+        1,
+        "family_name"
+      ],
+      [
+        2,
+        "subject_id"
+      ],
+      [
+        2,
+        "subject_name"
+      ],
+      [
+        3,
+        "course_id"
+      ],
+      [
+        3,
+        "author_id"
+      ],
+      [
+        3,
+        "subject_id"
+      ],
+      [
+        3,
+        "course_name"
+      ],
+      [
+        3,
+        "course_description"
+      ],
+      [
+        4,
+        "registration_id"
+      ],
+      [
+        4,
+        "student_id"
+      ],
+      [
+        4,
+        "course_id"
+      ],
+      [
+        4,
+        "date_of_enrolment"
+      ],
+      [
+        4,
+        "date_of_completion"
+      ],
+      [
+        5,
+        "registration_id"
+      ],
+      [
+        5,
+        "date_test_taken"
+      ],
+      [
+        5,
+        "test_result"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "time",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "time",
+      "time",
+      "number",
+      "time",
+      "text"
+    ],
+    "db_id": "e_learning",
+    "foreign_keys": [
+      [
+        22,
+        18
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        26,
+        10
+      ],
+      [
+        27,
+        20
+      ],
+      [
+        30,
+        25
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      18,
+      20,
+      25
+    ],
+    "table_names": [
+      "course authors and tutors",
+      "students",
+      "subjects",
+      "courses",
+      "student course enrolment",
+      "student tests taken"
+    ],
+    "table_names_original": [
+      "Course_Authors_and_Tutors",
+      "Students",
+      "Subjects",
+      "Courses",
+      "Student_Course_Enrolment",
+      "Student_Tests_Taken"
+    ]
+  }
+}

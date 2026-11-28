@@ -1,0 +1,326 @@
+{
+  "version": "1.0",
+  "dataset_id": "insurance_policies",
+  "dialect": "sqlite",
+  "domain_id": "insurance",
+  "domain_label_zh": "保险承保与理赔",
+  "topic_label_zh": "客户保单索赔结算与支付",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Customer_Policies",
+      "label": "customer policies",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Claims",
+      "label": "claims",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Settlements",
+      "label": "settlements",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "Payments",
+      "label": "payments",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "Customer_Details",
+      "label": "customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Customer_Policies",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Customer_Policies",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Customer_Policies",
+      "column": "Policy_Type_Code",
+      "label": "policy type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Customer_Policies",
+      "column": "Start_Date",
+      "label": "start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Customer_Policies",
+      "column": "End_Date",
+      "label": "end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Claims",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Claims",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Claims",
+      "column": "Date_Claim_Made",
+      "label": "date claim made",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Claims",
+      "column": "Date_Claim_Settled",
+      "label": "date claim settled",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Claims",
+      "column": "Amount_Claimed",
+      "label": "amount claimed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Claims",
+      "column": "Amount_Settled",
+      "label": "amount settled",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Settlements",
+      "column": "Settlement_ID",
+      "label": "settlement id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Settlements",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Settlements",
+      "column": "Date_Claim_Made",
+      "label": "date claim made",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Settlements",
+      "column": "Date_Claim_Settled",
+      "label": "date claim settled",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Settlements",
+      "column": "Amount_Claimed",
+      "label": "amount claimed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Settlements",
+      "column": "Amount_Settled",
+      "label": "amount settled",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Settlements",
+      "column": "Customer_Policy_ID",
+      "label": "customer policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Payments",
+      "column": "Payment_ID",
+      "label": "payment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "Payments",
+      "column": "Settlement_ID",
+      "label": "settlement id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Payments",
+      "column": "Payment_Method_Code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Payments",
+      "column": "Date_Payment_Made",
+      "label": "date payment made",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Payments",
+      "column": "Amount_Payment",
+      "label": "amount payment",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Customer_Policies.Customer_ID",
+      "to": "Customers.Customer_ID"
+    },
+    {
+      "from": "Claims.Policy_ID",
+      "to": "Customer_Policies.Policy_ID"
+    },
+    {
+      "from": "Settlements.Claim_ID",
+      "to": "Claims.Claim_ID"
+    },
+    {
+      "from": "Payments.Settlement_ID",
+      "to": "Settlements.Settlement_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

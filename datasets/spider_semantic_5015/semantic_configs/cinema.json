@@ -1,0 +1,218 @@
+{
+  "version": "1.0",
+  "dataset_id": "cinema",
+  "dialect": "sqlite",
+  "domain_id": "film_and_television",
+  "domain_label_zh": "电影电视内容与播出",
+  "topic_label_zh": "电影院影片排片",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "film",
+      "label": "film",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "cinema",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "schedule",
+      "label": "schedule",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "film",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "film",
+      "column": "Rank_in_series",
+      "label": "rank in series",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "film",
+      "column": "Number_in_season",
+      "label": "number in season",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "film",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "film",
+      "column": "Directed_by",
+      "label": "directed by",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "film",
+      "column": "Original_air_date",
+      "label": "original air date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "film",
+      "column": "Production_code",
+      "label": "production code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "cinema",
+      "column": "Cinema_ID",
+      "label": "cinema id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "cinema",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "cinema",
+      "column": "Openning_year",
+      "label": "openning year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "cinema",
+      "column": "Capacity",
+      "label": "capacity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "cinema",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "schedule",
+      "column": "Cinema_ID",
+      "label": "cinema id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "schedule",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "schedule",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "schedule",
+      "column": "Show_times_per_day",
+      "label": "show times per day",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "schedule",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "schedule.Cinema_ID",
+      "to": "cinema.Cinema_ID"
+    },
+    {
+      "from": "schedule.Film_ID",
+      "to": "film.Film_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "db_id": "loan_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "bank",
+      "label": "bank",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "customer",
+      "label": "customer",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "loan",
+      "label": "loan",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "bank",
+      "column": "branch_ID",
+      "label": "branch id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "bank",
+      "column": "bname",
+      "label": "bname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "bank",
+      "column": "no_of_customers",
+      "label": "no of customers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "bank",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "bank",
+      "column": "state",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "customer",
+      "column": "cust_ID",
+      "label": "customer id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "customer",
+      "column": "cust_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "customer",
+      "column": "acc_type",
+      "label": "account type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "customer",
+      "column": "acc_bal",
+      "label": "account balance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "customer",
+      "column": "no_of_loans",
+      "label": "number of loans",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "customer",
+      "column": "credit_score",
+      "label": "credit score",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "customer",
+      "column": "branch_ID",
+      "label": "branch id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "customer",
+      "column": "state",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "loan",
+      "column": "loan_ID",
+      "label": "loan id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "loan",
+      "column": "loan_type",
+      "label": "loan type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "loan",
+      "column": "cust_ID",
+      "label": "customer id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "loan",
+      "column": "branch_ID",
+      "label": "branch id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "loan",
+      "column": "amount",
+      "label": "amount",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "customer.branch_ID",
+      "to": "bank.branch_ID"
+    },
+    {
+      "from": "loan.branch_ID",
+      "to": "bank.branch_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "branch id"
+      ],
+      [
+        0,
+        "bname"
+      ],
+      [
+        0,
+        "no of customers"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "state"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "customer name"
+      ],
+      [
+        1,
+        "account type"
+      ],
+      [
+        1,
+        "account balance"
+      ],
+      [
+        1,
+        "number of loans"
+      ],
+      [
+        1,
+        "credit score"
+      ],
+      [
+        1,
+        "branch id"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        2,
+        "loan id"
+      ],
+      [
+        2,
+        "loan type"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "branch id"
+      ],
+      [
+        2,
+        "amount"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "branch_ID"
+      ],
+      [
+        0,
+        "bname"
+      ],
+      [
+        0,
+        "no_of_customers"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "state"
+      ],
+      [
+        1,
+        "cust_ID"
+      ],
+      [
+        1,
+        "cust_name"
+      ],
+      [
+        1,
+        "acc_type"
+      ],
+      [
+        1,
+        "acc_bal"
+      ],
+      [
+        1,
+        "no_of_loans"
+      ],
+      [
+        1,
+        "credit_score"
+      ],
+      [
+        1,
+        "branch_ID"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        2,
+        "loan_ID"
+      ],
+      [
+        2,
+        "loan_type"
+      ],
+      [
+        2,
+        "cust_ID"
+      ],
+      [
+        2,
+        "branch_ID"
+      ],
+      [
+        2,
+        "amount"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "loan_1",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      14
+    ],
+    "table_names": [
+      "bank",
+      "customer",
+      "loan"
+    ],
+    "table_names_original": [
+      "bank",
+      "customer",
+      "loan"
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "version": "1.0",
+  "dataset_id": "driving_school",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "驾校教练车辆课程与学费",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "Vehicles",
+      "label": "vehicles",
+      "field_ids": [
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "id": "Customer_Payments",
+      "label": "customer payments",
+      "field_ids": [
+        "c29",
+        "c30",
+        "c31",
+        "c32"
+      ]
+    },
+    {
+      "id": "Lessons",
+      "label": "lessons",
+      "field_ids": [
+        "c33",
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "line_1_number_building",
+      "label": "line 1 number building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Addresses",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Staff",
+      "column": "staff_address_id",
+      "label": "staff address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Staff",
+      "column": "nickname",
+      "label": "nickname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Staff",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Staff",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Staff",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Staff",
+      "column": "date_of_birth",
+      "label": "date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Staff",
+      "column": "date_joined_staff",
+      "label": "date joined staff",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Staff",
+      "column": "date_left_staff",
+      "label": "date left staff",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Vehicles",
+      "column": "vehicle_id",
+      "label": "vehicle id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "Vehicles",
+      "column": "vehicle_details",
+      "label": "vehicle details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Customers",
+      "column": "customer_address_id",
+      "label": "customer address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Customers",
+      "column": "customer_status_code",
+      "label": "customer status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Customers",
+      "column": "date_became_customer",
+      "label": "date became customer",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Customers",
+      "column": "date_of_birth",
+      "label": "date of birth",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Customers",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Customers",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Customers",
+      "column": "amount_outstanding",
+      "label": "amount outstanding",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Customers",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Customers",
+      "column": "phone_number",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Customers",
+      "column": "cell_mobile_phone_number",
+      "label": "cell mobile phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Customer_Payments",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c30",
+      "table": "Customer_Payments",
+      "column": "datetime_payment",
+      "label": "datetime payment",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Customer_Payments",
+      "column": "payment_method_code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Customer_Payments",
+      "column": "amount_payment",
+      "label": "amount payment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Lessons",
+      "column": "lesson_id",
+      "label": "lesson id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c34",
+      "table": "Lessons",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Lessons",
+      "column": "lesson_status_code",
+      "label": "lesson status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Lessons",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Lessons",
+      "column": "vehicle_id",
+      "label": "vehicle id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Lessons",
+      "column": "lesson_date",
+      "label": "lesson date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Lessons",
+      "column": "lesson_time",
+      "label": "lesson time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Lessons",
+      "column": "price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Staff.staff_address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customers.customer_address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customer_Payments.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Lessons.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Lessons.staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Lessons.vehicle_id",
+      "to": "Vehicles.vehicle_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "db_id": "restaurant_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Student",
+      "label": "student",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Restaurant",
+      "label": "restaurant",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "Type_Of_Restaurant",
+      "label": "type of restaurant",
+      "field_ids": [
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Restaurant_Type",
+      "label": "restaurant type",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Visits_Restaurant",
+      "label": "visits restaurant",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Student",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Student",
+      "column": "LName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Student",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Student",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Student",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Student",
+      "column": "Major",
+      "label": "major",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Student",
+      "column": "Advisor",
+      "label": "advisor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Student",
+      "column": "city_code",
+      "label": "city code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Restaurant",
+      "column": "ResID",
+      "label": "restaurant id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Restaurant",
+      "column": "ResName",
+      "label": "restaurant name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Restaurant",
+      "column": "Address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Restaurant",
+      "column": "Rating",
+      "label": "rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Type_Of_Restaurant",
+      "column": "ResID",
+      "label": "restaurant id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Type_Of_Restaurant",
+      "column": "ResTypeID",
+      "label": "restaurant type id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Restaurant_Type",
+      "column": "ResTypeID",
+      "label": "restaurant type id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Restaurant_Type",
+      "column": "ResTypeName",
+      "label": "restaurant type name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Restaurant_Type",
+      "column": "ResTypeDescription",
+      "label": "restaurant type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Visits_Restaurant",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Visits_Restaurant",
+      "column": "ResID",
+      "label": "restaurant id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Visits_Restaurant",
+      "column": "Time",
+      "label": "time",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Visits_Restaurant",
+      "column": "Spent",
+      "label": "spent",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Type_Of_Restaurant.ResTypeID",
+      "to": "Restaurant_Type.ResTypeID"
+    },
+    {
+      "from": "Type_Of_Restaurant.ResID",
+      "to": "Restaurant.ResID"
+    },
+    {
+      "from": "Visits_Restaurant.ResID",
+      "to": "Restaurant.ResID"
+    },
+    {
+      "from": "Visits_Restaurant.StuID",
+      "to": "Student.StuID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "student id"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "sex"
+      ],
+      [
+        0,
+        "major"
+      ],
+      [
+        0,
+        "advisor"
+      ],
+      [
+        0,
+        "city code"
+      ],
+      [
+        1,
+        "restaurant id"
+      ],
+      [
+        1,
+        "restaurant name"
+      ],
+      [
+        1,
+        "address"
+      ],
+      [
+        1,
+        "rating"
+      ],
+      [
+        2,
+        "restaurant id"
+      ],
+      [
+        2,
+        "restaurant type id"
+      ],
+      [
+        3,
+        "restaurant type id"
+      ],
+      [
+        3,
+        "restaurant type name"
+      ],
+      [
+        3,
+        "restaurant type description"
+      ],
+      [
+        4,
+        "student id"
+      ],
+      [
+        4,
+        "restaurant id"
+      ],
+      [
+        4,
+        "time"
+      ],
+      [
+        4,
+        "spent"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "StuID"
+      ],
+      [
+        0,
+        "LName"
+      ],
+      [
+        0,
+        "Fname"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        0,
+        "Sex"
+      ],
+      [
+        0,
+        "Major"
+      ],
+      [
+        0,
+        "Advisor"
+      ],
+      [
+        0,
+        "city_code"
+      ],
+      [
+        1,
+        "ResID"
+      ],
+      [
+        1,
+        "ResName"
+      ],
+      [
+        1,
+        "Address"
+      ],
+      [
+        1,
+        "Rating"
+      ],
+      [
+        2,
+        "ResID"
+      ],
+      [
+        2,
+        "ResTypeID"
+      ],
+      [
+        3,
+        "ResTypeID"
+      ],
+      [
+        3,
+        "ResTypeName"
+      ],
+      [
+        3,
+        "ResTypeDescription"
+      ],
+      [
+        4,
+        "StuID"
+      ],
+      [
+        4,
+        "ResID"
+      ],
+      [
+        4,
+        "Time"
+      ],
+      [
+        4,
+        "Spent"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number"
+    ],
+    "db_id": "restaurant_1",
+    "foreign_keys": [
+      [
+        14,
+        15
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        18,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9,
+      15
+    ],
+    "table_names": [
+      "student",
+      "restaurant",
+      "type of restaurant",
+      "restaurant type",
+      "visits restaurant"
+    ],
+    "table_names_original": [
+      "Student",
+      "Restaurant",
+      "Type_Of_Restaurant",
+      "Restaurant_Type",
+      "Visits_Restaurant"
+    ]
+  }
+}

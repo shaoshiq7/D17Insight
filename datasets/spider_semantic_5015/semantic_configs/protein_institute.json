@@ -1,0 +1,255 @@
+{
+  "version": "1.0",
+  "dataset_id": "protein_institute",
+  "dialect": "sqlite",
+  "domain_id": "scientific_research",
+  "domain_label_zh": "科研组织与学术成果",
+  "topic_label_zh": "蛋白质研究机构与实验楼档案",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "building",
+      "label": "building",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Institution",
+      "label": "institution",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "protein",
+      "label": "protein",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "building",
+      "column": "building_id",
+      "label": "building id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "building",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "building",
+      "column": "Street_address",
+      "label": "street address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "building",
+      "column": "Years_as_tallest",
+      "label": "years as tallest",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "building",
+      "column": "Height_feet",
+      "label": "height feet",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "building",
+      "column": "Floors",
+      "label": "floors",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Institution",
+      "column": "Institution_id",
+      "label": "institution id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Institution",
+      "column": "Institution",
+      "label": "institution",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Institution",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Institution",
+      "column": "Founded",
+      "label": "founded",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Institution",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Institution",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Institution",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Institution",
+      "column": "Primary_Conference",
+      "label": "primary conference",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Institution",
+      "column": "building_id",
+      "label": "building id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "protein",
+      "column": "common_name",
+      "label": "common name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "protein",
+      "column": "protein_name",
+      "label": "protein name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "protein",
+      "column": "divergence_from_human_lineage",
+      "label": "divergence from human lineage",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "protein",
+      "column": "accession_number",
+      "label": "accession number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "protein",
+      "column": "sequence_length",
+      "label": "sequence length",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "protein",
+      "column": "sequence_identity_to_human_protein",
+      "label": "sequence identity to human protein",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "protein",
+      "column": "Institution_id",
+      "label": "institution id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Institution.building_id",
+      "to": "building.building_id"
+    },
+    {
+      "from": "protein.Institution_id",
+      "to": "Institution.Institution_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

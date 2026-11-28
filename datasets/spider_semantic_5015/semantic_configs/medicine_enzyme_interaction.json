@@ -1,0 +1,191 @@
+{
+  "version": "1.0",
+  "dataset_id": "medicine_enzyme_interaction",
+  "dialect": "sqlite",
+  "domain_id": "healthcare_and_medicine",
+  "domain_label_zh": "医疗健康与药物作用",
+  "topic_label_zh": "药物酶相互作用",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "medicine",
+      "label": "medicine",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "enzyme",
+      "label": "enzyme",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "medicine_enzyme_interaction",
+      "label": "medicine enzyme interaction",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "medicine",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "medicine",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "medicine",
+      "column": "Trade_Name",
+      "label": "trade name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "medicine",
+      "column": "FDA_approved",
+      "label": "fda approved",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "enzyme",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "enzyme",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "enzyme",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "enzyme",
+      "column": "Product",
+      "label": "product",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "enzyme",
+      "column": "Chromosome",
+      "label": "chromosome",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "enzyme",
+      "column": "OMIM",
+      "label": "omim",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "enzyme",
+      "column": "Porphyria",
+      "label": "porphyria",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "medicine_enzyme_interaction",
+      "column": "enzyme_id",
+      "label": "enzyme id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "medicine_enzyme_interaction",
+      "column": "medicine_id",
+      "label": "medicine id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "medicine_enzyme_interaction",
+      "column": "interaction_type",
+      "label": "interaction type",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "medicine_enzyme_interaction.medicine_id",
+      "to": "medicine.id"
+    },
+    {
+      "from": "medicine_enzyme_interaction.enzyme_id",
+      "to": "enzyme.id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

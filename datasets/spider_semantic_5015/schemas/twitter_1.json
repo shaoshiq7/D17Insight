@@ -1,0 +1,285 @@
+{
+  "db_id": "twitter_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "follows",
+      "label": "follows",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "tweets",
+      "label": "tweets",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "user_profiles",
+      "label": "user profiles",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "follows",
+      "column": "f1",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "follows",
+      "column": "f2",
+      "label": "follower id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "tweets",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "tweets",
+      "column": "uid",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "tweets",
+      "column": "text",
+      "label": "text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "tweets",
+      "column": "createdate",
+      "label": "create date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "user_profiles",
+      "column": "uid",
+      "label": "uid",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "user_profiles",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "user_profiles",
+      "column": "email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "user_profiles",
+      "column": "partitionid",
+      "label": "partition id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "user_profiles",
+      "column": "followers",
+      "label": "followers",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "follows.f2",
+      "to": "user_profiles.uid"
+    },
+    {
+      "from": "follows.f1",
+      "to": "user_profiles.uid"
+    },
+    {
+      "from": "tweets.uid",
+      "to": "user_profiles.uid"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "user id"
+      ],
+      [
+        0,
+        "follower id"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "user id"
+      ],
+      [
+        1,
+        "text"
+      ],
+      [
+        1,
+        "create date"
+      ],
+      [
+        2,
+        "uid"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "email"
+      ],
+      [
+        2,
+        "partition id"
+      ],
+      [
+        2,
+        "followers"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "f1"
+      ],
+      [
+        0,
+        "f2"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "uid"
+      ],
+      [
+        1,
+        "text"
+      ],
+      [
+        1,
+        "createdate"
+      ],
+      [
+        2,
+        "uid"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "email"
+      ],
+      [
+        2,
+        "partitionid"
+      ],
+      [
+        2,
+        "followers"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "twitter_1",
+    "foreign_keys": [
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      7
+    ],
+    "table_names": [
+      "follows",
+      "tweets",
+      "user profiles"
+    ],
+    "table_names_original": [
+      "follows",
+      "tweets",
+      "user_profiles"
+    ]
+  }
+}

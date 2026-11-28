@@ -1,0 +1,287 @@
+{
+  "version": "1.0",
+  "dataset_id": "store_product",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "商店商品与区域覆盖",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "product",
+      "label": "product",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "store",
+      "label": "store",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "district",
+      "label": "district",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "store_product",
+      "label": "store product",
+      "field_ids": [
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "store_district",
+      "label": "store district",
+      "field_ids": [
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "product",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "product",
+      "column": "product",
+      "label": "product",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "product",
+      "column": "dimensions",
+      "label": "dimensions",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "product",
+      "column": "dpi",
+      "label": "dpi",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "product",
+      "column": "pages_per_minute_color",
+      "label": "pages per minute color",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "product",
+      "column": "max_page_size",
+      "label": "max page size",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "product",
+      "column": "interface",
+      "label": "interface",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "store",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "store",
+      "column": "Store_Name",
+      "label": "store name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "store",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "store",
+      "column": "Area_size",
+      "label": "area size",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "store",
+      "column": "Number_of_product_category",
+      "label": "number of product category",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "store",
+      "column": "Ranking",
+      "label": "ranking",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "district",
+      "column": "District_ID",
+      "label": "district id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "district",
+      "column": "District_name",
+      "label": "district name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "district",
+      "column": "Headquartered_City",
+      "label": "headquartered city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "district",
+      "column": "City_Population",
+      "label": "city population",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "district",
+      "column": "City_Area",
+      "label": "city area",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "store_product",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "store_product",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "store_district",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "store_district",
+      "column": "District_ID",
+      "label": "district id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "store_product.Store_ID",
+      "to": "store.Store_ID"
+    },
+    {
+      "from": "store_district.District_ID",
+      "to": "district.District_ID"
+    },
+    {
+      "from": "store_district.Store_ID",
+      "to": "store.Store_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

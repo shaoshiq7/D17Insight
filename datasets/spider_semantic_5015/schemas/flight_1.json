@@ -1,0 +1,384 @@
+{
+  "db_id": "flight_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "flight",
+      "label": "flight",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "aircraft",
+      "label": "aircraft",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "employee",
+      "label": "employee",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "certificate",
+      "label": "certificate",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "flight",
+      "column": "flno",
+      "label": "flight number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "flight",
+      "column": "origin",
+      "label": "origin",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "flight",
+      "column": "destination",
+      "label": "destination",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "flight",
+      "column": "distance",
+      "label": "distance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "flight",
+      "column": "departure_date",
+      "label": "departure date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "flight",
+      "column": "arrival_date",
+      "label": "arrival date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "flight",
+      "column": "price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "flight",
+      "column": "aid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "aircraft",
+      "column": "aid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "aircraft",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "aircraft",
+      "column": "distance",
+      "label": "distance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "employee",
+      "column": "eid",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "employee",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "employee",
+      "column": "salary",
+      "label": "salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "certificate",
+      "column": "eid",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "certificate",
+      "column": "aid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "flight.aid",
+      "to": "aircraft.aid"
+    },
+    {
+      "from": "certificate.aid",
+      "to": "aircraft.aid"
+    },
+    {
+      "from": "certificate.eid",
+      "to": "employee.eid"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "flight number"
+      ],
+      [
+        0,
+        "origin"
+      ],
+      [
+        0,
+        "destination"
+      ],
+      [
+        0,
+        "distance"
+      ],
+      [
+        0,
+        "departure date"
+      ],
+      [
+        0,
+        "arrival date"
+      ],
+      [
+        0,
+        "price"
+      ],
+      [
+        0,
+        "airline id"
+      ],
+      [
+        1,
+        "airline id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "distance"
+      ],
+      [
+        2,
+        "employee id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "salary"
+      ],
+      [
+        3,
+        "employee id"
+      ],
+      [
+        3,
+        "airline id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "flno"
+      ],
+      [
+        0,
+        "origin"
+      ],
+      [
+        0,
+        "destination"
+      ],
+      [
+        0,
+        "distance"
+      ],
+      [
+        0,
+        "departure_date"
+      ],
+      [
+        0,
+        "arrival_date"
+      ],
+      [
+        0,
+        "price"
+      ],
+      [
+        0,
+        "aid"
+      ],
+      [
+        1,
+        "aid"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "distance"
+      ],
+      [
+        2,
+        "eid"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "salary"
+      ],
+      [
+        3,
+        "eid"
+      ],
+      [
+        3,
+        "aid"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "flight_1",
+    "foreign_keys": [
+      [
+        8,
+        9
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        15,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9,
+      12,
+      15
+    ],
+    "table_names": [
+      "flight",
+      "aircraft",
+      "employee",
+      "certificate"
+    ],
+    "table_names_original": [
+      "flight",
+      "aircraft",
+      "employee",
+      "certificate"
+    ]
+  }
+}

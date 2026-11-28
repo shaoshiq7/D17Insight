@@ -1,0 +1,331 @@
+{
+  "db_id": "device",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "device",
+      "label": "device",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "shop",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "stock",
+      "label": "stock",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "device",
+      "column": "Device_ID",
+      "label": "device id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "device",
+      "column": "Device",
+      "label": "device",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "device",
+      "column": "Carrier",
+      "label": "carrier",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "device",
+      "column": "Package_Version",
+      "label": "package version",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "device",
+      "column": "Applications",
+      "label": "applications",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "device",
+      "column": "Software_Platform",
+      "label": "software platform",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "shop",
+      "column": "Shop_ID",
+      "label": "shop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "shop",
+      "column": "Shop_Name",
+      "label": "shop name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "shop",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "shop",
+      "column": "Open_Date",
+      "label": "open date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "shop",
+      "column": "Open_Year",
+      "label": "open year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "stock",
+      "column": "Shop_ID",
+      "label": "shop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "stock",
+      "column": "Device_ID",
+      "label": "device id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "stock",
+      "column": "Quantity",
+      "label": "quantity",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "stock.Device_ID",
+      "to": "device.Device_ID"
+    },
+    {
+      "from": "stock.Shop_ID",
+      "to": "shop.Shop_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "device id"
+      ],
+      [
+        0,
+        "device"
+      ],
+      [
+        0,
+        "carrier"
+      ],
+      [
+        0,
+        "package version"
+      ],
+      [
+        0,
+        "applications"
+      ],
+      [
+        0,
+        "software platform"
+      ],
+      [
+        1,
+        "shop id"
+      ],
+      [
+        1,
+        "shop name"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "open date"
+      ],
+      [
+        1,
+        "open year"
+      ],
+      [
+        2,
+        "shop id"
+      ],
+      [
+        2,
+        "device id"
+      ],
+      [
+        2,
+        "quantity"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Device_ID"
+      ],
+      [
+        0,
+        "Device"
+      ],
+      [
+        0,
+        "Carrier"
+      ],
+      [
+        0,
+        "Package_Version"
+      ],
+      [
+        0,
+        "Applications"
+      ],
+      [
+        0,
+        "Software_Platform"
+      ],
+      [
+        1,
+        "Shop_ID"
+      ],
+      [
+        1,
+        "Shop_Name"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Open_Date"
+      ],
+      [
+        1,
+        "Open_Year"
+      ],
+      [
+        2,
+        "Shop_ID"
+      ],
+      [
+        2,
+        "Device_ID"
+      ],
+      [
+        2,
+        "Quantity"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "device",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      12
+    ],
+    "table_names": [
+      "device",
+      "shop",
+      "stock"
+    ],
+    "table_names_original": [
+      "device",
+      "shop",
+      "stock"
+    ]
+  }
+}

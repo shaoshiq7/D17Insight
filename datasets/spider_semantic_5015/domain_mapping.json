@@ -1,0 +1,296 @@
+[
+  {
+    "domain_id": "education_and_campus",
+    "label_zh": "教育教学与校园管理",
+    "definition_zh": "学校课程、师生、学业评估和校园活动管理；以体育竞赛或选举为核心的校园数据库另行归类。",
+    "db_ids": [
+      "activity_1",
+      "behavior_monitoring",
+      "club_1",
+      "college_1",
+      "college_2",
+      "college_3",
+      "csu_1",
+      "dorm_1",
+      "driving_school",
+      "e_learning",
+      "game_1",
+      "school_finance",
+      "student_1",
+      "student_assessment"
+    ]
+  },
+  {
+    "domain_id": "scientific_research",
+    "label_zh": "科研组织与学术成果",
+    "definition_zh": "科研人员机构、项目资助、论文投稿和学术会议成果，不含临床诊疗或药物作用。",
+    "db_ids": [
+      "icfp_1",
+      "protein_institute",
+      "scientist_1",
+      "tracking_grants_for_research",
+      "workshop_paper"
+    ]
+  },
+  {
+    "domain_id": "healthcare_and_medicine",
+    "label_zh": "医疗健康与药物作用",
+    "definition_zh": "医院诊疗、个人过敏信息和药物酶相互作用，不含体育赛事事故管理。",
+    "db_ids": [
+      "allergy_1",
+      "hospital_1",
+      "medicine_enzyme_interaction"
+    ]
+  },
+  {
+    "domain_id": "banking_and_investment",
+    "label_zh": "银行金融与证券投资",
+    "definition_zh": "储蓄支票账户、贷款、银行卡交易及投资者证券买卖，不含保险承保和理赔。",
+    "db_ids": [
+      "customers_card_transactions",
+      "loan_1",
+      "small_bank_1",
+      "tracking_share_transactions"
+    ]
+  },
+  {
+    "domain_id": "insurance",
+    "label_zh": "保险承保与理赔",
+    "definition_zh": "客户保单、首次报损、理赔材料、处理阶段及赔付结算。",
+    "db_ids": [
+      "insurance_and_eClaims",
+      "insurance_fnol",
+      "insurance_policies"
+    ]
+  },
+  {
+    "domain_id": "commerce_and_customer_operations",
+    "label_zh": "商品流通与客户经营",
+    "definition_zh": "商品目录库存、零售门店会员、客户联系投诉、销售订单发票与履约跟踪，含媒体商店的销售租赁经营。",
+    "db_ids": [
+      "chinook_1",
+      "customer_complaints",
+      "customers_and_addresses",
+      "customers_and_invoices",
+      "department_store",
+      "device",
+      "product_catalog",
+      "products_gen_characteristics",
+      "sakila_1",
+      "shop_membership",
+      "store_product",
+      "tracking_orders"
+    ]
+  },
+  {
+    "domain_id": "industrial_assets_and_maintenance",
+    "label_zh": "工业制造与设备维护",
+    "definition_zh": "制造商产品供给、工业资产维修合同、故障记录与技师派工。",
+    "db_ids": [
+      "assets_maintenance",
+      "machine_repair",
+      "manufactory_1"
+    ]
+  },
+  {
+    "domain_id": "software_and_electronics",
+    "label_zh": "软件与电子产品技术",
+    "definition_zh": "浏览器兼容性、软件缺陷处理及手机芯片屏幕等技术配置，不含电子商品门店销售库存。",
+    "db_ids": [
+      "browser_web",
+      "phone_1",
+      "tracking_software_problems"
+    ]
+  },
+  {
+    "domain_id": "aviation",
+    "label_zh": "航空运输与飞行运营",
+    "definition_zh": "航班航线、机场、航空公司、航空器和飞行员资质运营。",
+    "db_ids": [
+      "aircraft",
+      "flight_1",
+      "flight_4",
+      "flight_company"
+    ]
+  },
+  {
+    "domain_id": "ground_transport",
+    "label_zh": "铁路与城市地面出行",
+    "definition_zh": "铁路线路、列车停靠、车站运营及公共自行车站点行程，不含航空或船舶。",
+    "db_ids": [
+      "bike_1",
+      "railway",
+      "train_station"
+    ]
+  },
+  {
+    "domain_id": "maritime_operations",
+    "label_zh": "船舶与海上任务",
+    "definition_zh": "船舶、船长任职及舰船任务执行记录，不含航空或铁路运输。",
+    "db_ids": [
+      "ship_1",
+      "ship_mission"
+    ]
+  },
+  {
+    "domain_id": "hospitality_and_tourism",
+    "label_zh": "住宿预订与旅游景区",
+    "definition_zh": "旅馆客房、公寓短租、景点主题公园及游客游览服务，不含校园宿舍。",
+    "db_ids": [
+      "apartment_rentals",
+      "cre_Theme_park",
+      "inn_1"
+    ]
+  },
+  {
+    "domain_id": "agriculture_food_and_dining",
+    "label_zh": "农业食品与餐饮",
+    "definition_zh": "农场生产竞赛、葡萄酒产区品种及餐馆访问等食品生产消费场景。",
+    "db_ids": [
+      "farm",
+      "restaurant_1",
+      "wine_1"
+    ]
+  },
+  {
+    "domain_id": "energy_distribution",
+    "label_zh": "能源站点运营",
+    "definition_zh": "燃气公司、加气站及站点运营归属关系。",
+    "db_ids": [
+      "gas_company"
+    ]
+  },
+  {
+    "domain_id": "sports_and_competitions",
+    "label_zh": "体育赛事与运动员",
+    "definition_zh": "运动员、球队俱乐部、赛事赛季、成绩、场馆及比赛伤病事故，含高校体育选拔。",
+    "db_ids": [
+      "baseball_1",
+      "body_builder",
+      "city_record",
+      "climbing",
+      "formula_1",
+      "game_injury",
+      "gymnast",
+      "match_season",
+      "race_track",
+      "school_player",
+      "soccer_2",
+      "sports_competition",
+      "swimming",
+      "university_basketball",
+      "wrestler"
+    ]
+  },
+  {
+    "domain_id": "film_and_television",
+    "label_zh": "电影电视内容与播出",
+    "definition_zh": "影视作品评价、电影市场估值、影院排片和电视节目播出收视，不含影视租赁门店结算。",
+    "db_ids": [
+      "cinema",
+      "film_rank",
+      "movie_1",
+      "program_share"
+    ]
+  },
+  {
+    "domain_id": "music_and_performing_arts",
+    "label_zh": "音乐与舞台演出",
+    "definition_zh": "歌曲乐队专辑、音乐节、音乐剧演员和戏剧工作坊表演服务，不含媒体商店库存销售。",
+    "db_ids": [
+      "cre_Drama_Workshop_Groups",
+      "music_1",
+      "music_2",
+      "music_4",
+      "musical"
+    ]
+  },
+  {
+    "domain_id": "arts_exhibitions_and_publishing",
+    "label_zh": "文化出版与艺术展览",
+    "definition_zh": "图书出版物、文化公司业务、艺术展览及艺术节作品奖项，不含舞台演出执行或影视排播。",
+    "db_ids": [
+      "book_2",
+      "culture_company",
+      "entertainment_awards",
+      "theme_gallery"
+    ]
+  },
+  {
+    "domain_id": "public_administration",
+    "label_zh": "公共行政服务",
+    "definition_zh": "政府服务、表单申请及个人组织与政务服务关系，不含选举政党或刑事案件。",
+    "db_ids": [
+      "e_government"
+    ]
+  },
+  {
+    "domain_id": "politics_and_elections",
+    "label_zh": "政治组织与选举投票",
+    "definition_zh": "政党成员、候选人民调、选举代表和投票记录，含校园投票场景。",
+    "db_ids": [
+      "candidate_poll",
+      "election",
+      "election_representative",
+      "party_people",
+      "voter_2"
+    ]
+  },
+  {
+    "domain_id": "justice_and_public_safety",
+    "label_zh": "司法与公共安全",
+    "definition_zh": "作案人员案件信息及县市公共安全统计，不含政务申请或学校纪律管理。",
+    "db_ids": [
+      "county_public_safety",
+      "perpetrator"
+    ]
+  },
+  {
+    "domain_id": "social_networks_and_reviews",
+    "label_zh": "社交关系与用户评价",
+    "definition_zh": "个人好友、用户关注推文和商品评价信任网络，不含商家交易结算。",
+    "db_ids": [
+      "epinions_1",
+      "network_2",
+      "twitter_1"
+    ]
+  },
+  {
+    "domain_id": "personal_events_and_ceremonies",
+    "label_zh": "个人社交活动与仪式",
+    "definition_zh": "聚会主办关系、婚礼人员教堂及仪式安排，不含政党活动或专业演出。",
+    "db_ids": [
+      "party_host",
+      "wedding"
+    ]
+  },
+  {
+    "domain_id": "enterprise_organization_and_hr",
+    "label_zh": "企业组织与人力资源",
+    "definition_zh": "公司办公地点、创业者信息、部门岗位和员工任职历史，不含专业行业运营流程。",
+    "db_ids": [
+      "company_office",
+      "entrepreneur",
+      "hr_1"
+    ]
+  },
+  {
+    "domain_id": "document_and_records_management",
+    "label_zh": "文档档案与流转管理",
+    "definition_zh": "文档结构权限、草稿传阅、位置销毁跟踪及文档关联费用账户，不含客户销售订单发票。",
+    "db_ids": [
+      "cre_Doc_Control_Systems",
+      "cre_Doc_Tracking_DB",
+      "cre_Docs_and_Epenses",
+      "document_management"
+    ]
+  },
+  {
+    "domain_id": "weather_and_disasters",
+    "label_zh": "气象灾害与区域影响",
+    "definition_zh": "风暴事件、区域及其受灾影响，不含仅作为其他业务辅助属性的天气信息。",
+    "db_ids": [
+      "storm_record"
+    ]
+  }
+]

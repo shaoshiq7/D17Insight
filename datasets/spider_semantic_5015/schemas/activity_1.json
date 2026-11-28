@@ -1,0 +1,507 @@
+{
+  "db_id": "activity_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Activity",
+      "label": "activity",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Participates_in",
+      "label": "participates in",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Faculty_Participates_in",
+      "label": "faculty participates in",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Student",
+      "label": "student",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Faculty",
+      "label": "faculty",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Activity",
+      "column": "actid",
+      "label": "activity id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Activity",
+      "column": "activity_name",
+      "label": "activity name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Participates_in",
+      "column": "stuid",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Participates_in",
+      "column": "actid",
+      "label": "activity id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Faculty_Participates_in",
+      "column": "FacID",
+      "label": "faculty id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Faculty_Participates_in",
+      "column": "actid",
+      "label": "activity id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Student",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Student",
+      "column": "LName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Student",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Student",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Student",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Student",
+      "column": "Major",
+      "label": "major",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Student",
+      "column": "Advisor",
+      "label": "advisor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Student",
+      "column": "city_code",
+      "label": "city code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Faculty",
+      "column": "FacID",
+      "label": "faculty id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Faculty",
+      "column": "Lname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Faculty",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Faculty",
+      "column": "Rank",
+      "label": "rank",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Faculty",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Faculty",
+      "column": "Phone",
+      "label": "phone",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Faculty",
+      "column": "Room",
+      "label": "room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Faculty",
+      "column": "Building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Participates_in.actid",
+      "to": "Activity.actid"
+    },
+    {
+      "from": "Participates_in.stuid",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Faculty_Participates_in.actid",
+      "to": "Activity.actid"
+    },
+    {
+      "from": "Faculty_Participates_in.FacID",
+      "to": "Faculty.FacID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "activity id"
+      ],
+      [
+        0,
+        "activity name"
+      ],
+      [
+        1,
+        "student id"
+      ],
+      [
+        1,
+        "activity id"
+      ],
+      [
+        2,
+        "faculty id"
+      ],
+      [
+        2,
+        "activity id"
+      ],
+      [
+        3,
+        "student id"
+      ],
+      [
+        3,
+        "last name"
+      ],
+      [
+        3,
+        "first name"
+      ],
+      [
+        3,
+        "age"
+      ],
+      [
+        3,
+        "sex"
+      ],
+      [
+        3,
+        "major"
+      ],
+      [
+        3,
+        "advisor"
+      ],
+      [
+        3,
+        "city code"
+      ],
+      [
+        4,
+        "faculty id"
+      ],
+      [
+        4,
+        "last name"
+      ],
+      [
+        4,
+        "first name"
+      ],
+      [
+        4,
+        "rank"
+      ],
+      [
+        4,
+        "sex"
+      ],
+      [
+        4,
+        "phone"
+      ],
+      [
+        4,
+        "room"
+      ],
+      [
+        4,
+        "building"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "actid"
+      ],
+      [
+        0,
+        "activity_name"
+      ],
+      [
+        1,
+        "stuid"
+      ],
+      [
+        1,
+        "actid"
+      ],
+      [
+        2,
+        "FacID"
+      ],
+      [
+        2,
+        "actid"
+      ],
+      [
+        3,
+        "StuID"
+      ],
+      [
+        3,
+        "LName"
+      ],
+      [
+        3,
+        "Fname"
+      ],
+      [
+        3,
+        "Age"
+      ],
+      [
+        3,
+        "Sex"
+      ],
+      [
+        3,
+        "Major"
+      ],
+      [
+        3,
+        "Advisor"
+      ],
+      [
+        3,
+        "city_code"
+      ],
+      [
+        4,
+        "FacID"
+      ],
+      [
+        4,
+        "Lname"
+      ],
+      [
+        4,
+        "Fname"
+      ],
+      [
+        4,
+        "Rank"
+      ],
+      [
+        4,
+        "Sex"
+      ],
+      [
+        4,
+        "Phone"
+      ],
+      [
+        4,
+        "Room"
+      ],
+      [
+        4,
+        "Building"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "activity_1",
+    "foreign_keys": [
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        5,
+        15
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      15
+    ],
+    "table_names": [
+      "activity",
+      "participates in",
+      "faculty participates in",
+      "student",
+      "faculty"
+    ],
+    "table_names_original": [
+      "Activity",
+      "Participates_in",
+      "Faculty_Participates_in",
+      "Student",
+      "Faculty"
+    ]
+  }
+}

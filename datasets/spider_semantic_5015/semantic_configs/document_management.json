@@ -1,0 +1,408 @@
+{
+  "version": "1.0",
+  "dataset_id": "document_management",
+  "dialect": "sqlite",
+  "domain_id": "document_and_records_management",
+  "domain_label_zh": "文档档案与流转管理",
+  "topic_label_zh": "文档权限结构章节与图片管理",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Roles",
+      "label": "roles",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Users",
+      "label": "users",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Document_Structures",
+      "label": "document structures",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Functional_Areas",
+      "label": "functional areas",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Images",
+      "label": "images",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Documents",
+      "label": "documents",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Document_Functional_Areas",
+      "label": "document functional areas",
+      "field_ids": [
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "Document_Sections",
+      "label": "document sections",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Document_Sections_Images",
+      "label": "document sections images",
+      "field_ids": [
+        "c30",
+        "c31"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Roles",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Roles",
+      "column": "role_description",
+      "label": "role description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Users",
+      "column": "user_id",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Users",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Users",
+      "column": "user_name",
+      "label": "user name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Users",
+      "column": "user_login",
+      "label": "user login",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Users",
+      "column": "password",
+      "label": "password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Document_Structures",
+      "column": "document_structure_code",
+      "label": "document structure code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Document_Structures",
+      "column": "parent_document_structure_code",
+      "label": "parent document structure code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Document_Structures",
+      "column": "document_structure_description",
+      "label": "document structure description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Functional_Areas",
+      "column": "functional_area_code",
+      "label": "functional area code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Functional_Areas",
+      "column": "parent_functional_area_code",
+      "label": "parent functional area code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Functional_Areas",
+      "column": "functional_area_description",
+      "label": "functional area description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Images",
+      "column": "image_id",
+      "label": "image id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Images",
+      "column": "image_alt_text",
+      "label": "image alt text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Images",
+      "column": "image_name",
+      "label": "image name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Images",
+      "column": "image_url",
+      "label": "image url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Documents",
+      "column": "document_code",
+      "label": "document code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Documents",
+      "column": "document_structure_code",
+      "label": "document structure code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Documents",
+      "column": "document_type_code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Documents",
+      "column": "access_count",
+      "label": "access count",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Documents",
+      "column": "document_name",
+      "label": "document name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Document_Functional_Areas",
+      "column": "document_code",
+      "label": "document code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Document_Functional_Areas",
+      "column": "functional_area_code",
+      "label": "functional area code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Document_Sections",
+      "column": "section_id",
+      "label": "section id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "Document_Sections",
+      "column": "document_code",
+      "label": "document code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Document_Sections",
+      "column": "section_sequence",
+      "label": "section sequence",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Document_Sections",
+      "column": "section_code",
+      "label": "section code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Document_Sections",
+      "column": "section_title",
+      "label": "section title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Document_Sections_Images",
+      "column": "section_id",
+      "label": "section id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "Document_Sections_Images",
+      "column": "image_id",
+      "label": "image id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Users.role_code",
+      "to": "Roles.role_code"
+    },
+    {
+      "from": "Documents.document_structure_code",
+      "to": "Document_Structures.document_structure_code"
+    },
+    {
+      "from": "Document_Functional_Areas.functional_area_code",
+      "to": "Functional_Areas.functional_area_code"
+    },
+    {
+      "from": "Document_Functional_Areas.document_code",
+      "to": "Documents.document_code"
+    },
+    {
+      "from": "Document_Sections.document_code",
+      "to": "Documents.document_code"
+    },
+    {
+      "from": "Document_Sections_Images.image_id",
+      "to": "Images.image_id"
+    },
+    {
+      "from": "Document_Sections_Images.section_id",
+      "to": "Document_Sections.section_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

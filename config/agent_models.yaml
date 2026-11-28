@@ -1,0 +1,9 @@
+# Copy .env.example and supply OPENAI_API_KEY; no model API is called by demo.
+# DATAGEN_MODEL selects an account-accessible model; do not assume model availability.
+default:
+  provider: openai
+  model_config:
+    model: ${DATAGEN_MODEL}
+    timeout: 60
+    max_retries: 0
+agents: {}

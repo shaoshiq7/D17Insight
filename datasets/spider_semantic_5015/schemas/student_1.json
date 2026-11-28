@@ -1,0 +1,178 @@
+{
+  "db_id": "student_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "list",
+      "label": "list",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "teachers",
+      "label": "teachers",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "list",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "list",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "list",
+      "column": "Grade",
+      "label": "grade",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "list",
+      "column": "Classroom",
+      "label": "class room",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "teachers",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "teachers",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "teachers",
+      "column": "Classroom",
+      "label": "class room",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "grade"
+      ],
+      [
+        0,
+        "class room"
+      ],
+      [
+        1,
+        "last name"
+      ],
+      [
+        1,
+        "first name"
+      ],
+      [
+        1,
+        "class room"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "LastName"
+      ],
+      [
+        0,
+        "FirstName"
+      ],
+      [
+        0,
+        "Grade"
+      ],
+      [
+        0,
+        "Classroom"
+      ],
+      [
+        1,
+        "LastName"
+      ],
+      [
+        1,
+        "FirstName"
+      ],
+      [
+        1,
+        "Classroom"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "student_1",
+    "foreign_keys": [],
+    "primary_keys": [
+      1,
+      5
+    ],
+    "table_names": [
+      "list",
+      "teachers"
+    ],
+    "table_names_original": [
+      "list",
+      "teachers"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+order_id,paid_at,region_id,channel_id,paid_amount,status
+O1,2026-08-01,east,C1,600,PAID
+O2,2026-08-02,east,C1,400,PAID
+O3,2026-08-03,east,C2,600,PAID
+O4,2026-08-04,east,C2,400,PAID
+O5,2026-09-01,east,C1,400,PAID
+O6,2026-09-02,east,C1,300,PAID
+O7,2026-09-03,east,C2,500,PAID
+O8,2026-09-04,east,C2,400,PAID
+O9,2026-09-05,east,C1,999,PENDING

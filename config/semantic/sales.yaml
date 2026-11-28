@@ -1,0 +1,76 @@
+# Trusted preparation configuration. Never generated or executed by an agent.
+catalog_id: sales
+tables:
+  orders: ../../examples/orders.csv
+  channels: ../../examples/channels.csv
+relationships:
+  - target_table: channels
+    target_key: channel_id
+    source_table: orders
+    source_key: channel_id
+datasets:
+  - id: sales_orders
+    version: '1'
+    description: Paid order revenue by month, region and channel. 支付成交额订单经营数据。
+    aliases: [sales, revenue, 成交额, 销售额, 渠道]
+    grain: one_row_per_order
+    primary_key: order_id
+    time_field: paid_at
+    dimensions: [payment_month, channel_name, region_id]
+    filter_fields: [region_id, status, channel_name]
+    field_descriptions:
+      order_id: 订单唯一编号，一行对应一笔订单
+      paid_at: 支付日期，用于支付口径的时间筛选
+      payment_month: 支付月份，格式为 YYYY-MM
+      region_id: 经营地区编码，east 表示华东，west 表示华西
+      channel_name: 成交渠道名称，Search 为搜索渠道，Live 为直播渠道
+      paid_amount: 实际支付金额，单位人民币元
+      status: 订单状态，PAID 为已支付，PENDING 为未支付
+    field_constraints:
+      region_id: {type: string, allowed_values: [east, west]}
+      status: {type: string, allowed_values: [PAID, PENDING]}
+    required_filters: {status: PAID}
+    metrics:
+      payment_gmv:
+        description: Sum of paid amounts, in CNY. 支付成交额。
+        sql: SUM(paid_amount)
+      paid_order_count:
+        description: Distinct paid orders. 支付订单数。
+        sql: COUNT(DISTINCT order_id)
+      average_order_value:
+        description: Revenue divided by distinct paid orders. 客单价。
+        sql: SUM(paid_amount) / NULLIF(COUNT(DISTINCT order_id), 0)
+    view_sql: >-
+      SELECT o.order_id, CAST(o.paid_at AS DATE) AS paid_at,
+      to_char(CAST(o.paid_at AS DATE), 'YYYY-MM') AS payment_month,
+      o.region_id, c.channel_name, CAST(o.paid_amount AS DECIMAL(18,2)) AS paid_amount,
+      o.status FROM orders o JOIN channels c ON o.channel_id = c.channel_id
+
+business_documents:
+  - id: sales_business_guide
+    title: 支付成交额与渠道分析业务说明
+    dataset_ids: [sales_orders]
+    text: >-
+      分析销售额、支付成交额和渠道变化时，使用 sales_orders 数据集。
+      地区可按 region_id 筛选，渠道可按 channel_name 分组。
+      月度经营分析按支付月份 payment_month 比较，不能使用下单时间替代支付时间。
+      准确指标公式和强制过滤条件必须从语义配置读取。
+
+verified_queries:
+  - id: east_monthly_gmv
+    question: 按支付月份统计华东地区八月和九月的已支付成交额
+    reviewed_by: sample_fixture_maintainer
+    spec:
+      dataset_id: sales_orders
+      semantic_version: '1'
+      metrics: [payment_gmv]
+      dimensions: [payment_month]
+      filters: {region_id: east}
+      start: '2026-08-01'
+      end: '2026-10-01'
+      time_field: paid_at
+    sql: >-
+      SELECT payment_month, SUM(paid_amount) AS payment_gmv FROM sales_orders
+      WHERE paid_at >= '2026-08-01' AND paid_at < '2026-10-01'
+      AND region_id = 'east' AND status = 'PAID'
+      GROUP BY payment_month ORDER BY payment_month

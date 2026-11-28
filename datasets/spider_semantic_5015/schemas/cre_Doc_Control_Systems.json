@@ -1,0 +1,869 @@
+{
+  "db_id": "cre_Doc_Control_Systems",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Ref_Document_Types",
+      "label": "reference document types",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Roles",
+      "label": "roles",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Ref_Document_Status",
+      "label": "reference document status",
+      "field_ids": [
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Ref_Shipping_Agents",
+      "label": "reference shipping agents",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Documents",
+      "label": "documents",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Employees",
+      "label": "employees",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Document_Drafts",
+      "label": "document drafts",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Draft_Copies",
+      "label": "draft copies",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "id": "Circulation_History",
+      "label": "circulation history",
+      "field_ids": [
+        "c29",
+        "c30",
+        "c31",
+        "c32"
+      ]
+    },
+    {
+      "id": "Documents_Mailed",
+      "label": "documents mailed",
+      "field_ids": [
+        "c33",
+        "c34",
+        "c35"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Document_Types",
+      "column": "document_type_code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Document_Types",
+      "column": "document_type_description",
+      "label": "document type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Roles",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Roles",
+      "column": "role_description",
+      "label": "role description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "address_details",
+      "label": "address details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Document_Status",
+      "column": "document_status_code",
+      "label": "document status code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Ref_Document_Status",
+      "column": "document_status_description",
+      "label": "document status description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Ref_Shipping_Agents",
+      "column": "shipping_agent_code",
+      "label": "shipping agent code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Ref_Shipping_Agents",
+      "column": "shipping_agent_name",
+      "label": "shipping agent name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Ref_Shipping_Agents",
+      "column": "shipping_agent_description",
+      "label": "shipping agent description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Documents",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Documents",
+      "column": "document_status_code",
+      "label": "document status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Documents",
+      "column": "document_type_code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Documents",
+      "column": "shipping_agent_code",
+      "label": "shipping agent code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Documents",
+      "column": "receipt_date",
+      "label": "receipt date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Documents",
+      "column": "receipt_number",
+      "label": "receipt number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Documents",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Employees",
+      "column": "employee_id",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "Employees",
+      "column": "role_code",
+      "label": "role code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Employees",
+      "column": "employee_name",
+      "label": "employee name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Employees",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Document_Drafts",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c24",
+      "table": "Document_Drafts",
+      "column": "draft_number",
+      "label": "draft number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Document_Drafts",
+      "column": "draft_details",
+      "label": "draft details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Draft_Copies",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Draft_Copies",
+      "column": "draft_number",
+      "label": "draft number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Draft_Copies",
+      "column": "copy_number",
+      "label": "copy number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Circulation_History",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c30",
+      "table": "Circulation_History",
+      "column": "draft_number",
+      "label": "draft number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Circulation_History",
+      "column": "copy_number",
+      "label": "copy number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Circulation_History",
+      "column": "employee_id",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Documents_Mailed",
+      "column": "document_id",
+      "label": "document id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c34",
+      "table": "Documents_Mailed",
+      "column": "mailed_to_address_id",
+      "label": "mailed to address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Documents_Mailed",
+      "column": "mailing_date",
+      "label": "mailing date",
+      "type": "time",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Documents.shipping_agent_code",
+      "to": "Ref_Shipping_Agents.shipping_agent_code"
+    },
+    {
+      "from": "Documents.document_status_code",
+      "to": "Ref_Document_Status.document_status_code"
+    },
+    {
+      "from": "Documents.document_type_code",
+      "to": "Ref_Document_Types.document_type_code"
+    },
+    {
+      "from": "Employees.role_code",
+      "to": "Roles.role_code"
+    },
+    {
+      "from": "Document_Drafts.document_id",
+      "to": "Documents.document_id"
+    },
+    {
+      "from": "Draft_Copies.document_id",
+      "to": "Document_Drafts.document_id"
+    },
+    {
+      "from": "Draft_Copies.draft_number",
+      "to": "Document_Drafts.draft_number"
+    },
+    {
+      "from": "Circulation_History.employee_id",
+      "to": "Employees.employee_id"
+    },
+    {
+      "from": "Circulation_History.document_id",
+      "to": "Draft_Copies.document_id"
+    },
+    {
+      "from": "Circulation_History.draft_number",
+      "to": "Draft_Copies.draft_number"
+    },
+    {
+      "from": "Circulation_History.copy_number",
+      "to": "Draft_Copies.copy_number"
+    },
+    {
+      "from": "Documents_Mailed.mailed_to_address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Documents_Mailed.document_id",
+      "to": "Documents.document_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "document type code"
+      ],
+      [
+        0,
+        "document type description"
+      ],
+      [
+        1,
+        "role code"
+      ],
+      [
+        1,
+        "role description"
+      ],
+      [
+        2,
+        "address id"
+      ],
+      [
+        2,
+        "address details"
+      ],
+      [
+        3,
+        "document status code"
+      ],
+      [
+        3,
+        "document status description"
+      ],
+      [
+        4,
+        "shipping agent code"
+      ],
+      [
+        4,
+        "shipping agent name"
+      ],
+      [
+        4,
+        "shipping agent description"
+      ],
+      [
+        5,
+        "document id"
+      ],
+      [
+        5,
+        "document status code"
+      ],
+      [
+        5,
+        "document type code"
+      ],
+      [
+        5,
+        "shipping agent code"
+      ],
+      [
+        5,
+        "receipt date"
+      ],
+      [
+        5,
+        "receipt number"
+      ],
+      [
+        5,
+        "other details"
+      ],
+      [
+        6,
+        "employee id"
+      ],
+      [
+        6,
+        "role code"
+      ],
+      [
+        6,
+        "employee name"
+      ],
+      [
+        6,
+        "other details"
+      ],
+      [
+        7,
+        "document id"
+      ],
+      [
+        7,
+        "draft number"
+      ],
+      [
+        7,
+        "draft details"
+      ],
+      [
+        8,
+        "document id"
+      ],
+      [
+        8,
+        "draft number"
+      ],
+      [
+        8,
+        "copy number"
+      ],
+      [
+        9,
+        "document id"
+      ],
+      [
+        9,
+        "draft number"
+      ],
+      [
+        9,
+        "copy number"
+      ],
+      [
+        9,
+        "employee id"
+      ],
+      [
+        10,
+        "document id"
+      ],
+      [
+        10,
+        "mailed to address id"
+      ],
+      [
+        10,
+        "mailing date"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "document_type_code"
+      ],
+      [
+        0,
+        "document_type_description"
+      ],
+      [
+        1,
+        "role_code"
+      ],
+      [
+        1,
+        "role_description"
+      ],
+      [
+        2,
+        "address_id"
+      ],
+      [
+        2,
+        "address_details"
+      ],
+      [
+        3,
+        "document_status_code"
+      ],
+      [
+        3,
+        "document_status_description"
+      ],
+      [
+        4,
+        "shipping_agent_code"
+      ],
+      [
+        4,
+        "shipping_agent_name"
+      ],
+      [
+        4,
+        "shipping_agent_description"
+      ],
+      [
+        5,
+        "document_id"
+      ],
+      [
+        5,
+        "document_status_code"
+      ],
+      [
+        5,
+        "document_type_code"
+      ],
+      [
+        5,
+        "shipping_agent_code"
+      ],
+      [
+        5,
+        "receipt_date"
+      ],
+      [
+        5,
+        "receipt_number"
+      ],
+      [
+        5,
+        "other_details"
+      ],
+      [
+        6,
+        "employee_id"
+      ],
+      [
+        6,
+        "role_code"
+      ],
+      [
+        6,
+        "employee_name"
+      ],
+      [
+        6,
+        "other_details"
+      ],
+      [
+        7,
+        "document_id"
+      ],
+      [
+        7,
+        "draft_number"
+      ],
+      [
+        7,
+        "draft_details"
+      ],
+      [
+        8,
+        "document_id"
+      ],
+      [
+        8,
+        "draft_number"
+      ],
+      [
+        8,
+        "copy_number"
+      ],
+      [
+        9,
+        "document_id"
+      ],
+      [
+        9,
+        "draft_number"
+      ],
+      [
+        9,
+        "copy_number"
+      ],
+      [
+        9,
+        "employee_id"
+      ],
+      [
+        10,
+        "document_id"
+      ],
+      [
+        10,
+        "mailed_to_address_id"
+      ],
+      [
+        10,
+        "mailing_date"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time"
+    ],
+    "db_id": "cre_Doc_Control_Systems",
+    "foreign_keys": [
+      [
+        15,
+        9
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        23,
+        12
+      ],
+      [
+        26,
+        23
+      ],
+      [
+        27,
+        24
+      ],
+      [
+        32,
+        19
+      ],
+      [
+        29,
+        26
+      ],
+      [
+        30,
+        27
+      ],
+      [
+        31,
+        28
+      ],
+      [
+        34,
+        5
+      ],
+      [
+        33,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      12,
+      19,
+      23,
+      26,
+      29,
+      33
+    ],
+    "table_names": [
+      "reference document types",
+      "roles",
+      "addresses",
+      "reference document status",
+      "reference shipping agents",
+      "documents",
+      "employees",
+      "document drafts",
+      "draft copies",
+      "circulation history",
+      "documents mailed"
+    ],
+    "table_names_original": [
+      "Ref_Document_Types",
+      "Roles",
+      "Addresses",
+      "Ref_Document_Status",
+      "Ref_Shipping_Agents",
+      "Documents",
+      "Employees",
+      "Document_Drafts",
+      "Draft_Copies",
+      "Circulation_History",
+      "Documents_Mailed"
+    ]
+  }
+}

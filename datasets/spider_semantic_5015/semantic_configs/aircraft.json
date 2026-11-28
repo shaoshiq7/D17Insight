@@ -1,0 +1,361 @@
+{
+  "version": "1.0",
+  "dataset_id": "aircraft",
+  "dialect": "sqlite",
+  "domain_id": "aviation",
+  "domain_label_zh": "航空运输与飞行运营",
+  "topic_label_zh": "航空器机场配置与飞行员比赛",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "pilot",
+      "label": "pilot",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "aircraft",
+      "label": "aircraft",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "match",
+      "label": "match",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "airport",
+      "label": "airport",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "airport_aircraft",
+      "label": "airport aircraft",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "pilot",
+      "column": "Pilot_Id",
+      "label": "pilot id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "pilot",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "pilot",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "aircraft",
+      "column": "Aircraft_ID",
+      "label": "aircraft id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "aircraft",
+      "column": "Aircraft",
+      "label": "aircraft",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "aircraft",
+      "column": "Description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "aircraft",
+      "column": "Max_Gross_Weight",
+      "label": "max gross weight",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "aircraft",
+      "column": "Total_disk_area",
+      "label": "total disk area",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "aircraft",
+      "column": "Max_disk_Loading",
+      "label": "max disk loading",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match",
+      "column": "Round",
+      "label": "round",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "match",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "match",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "match",
+      "column": "Fastest_Qualifying",
+      "label": "fastest qualifying",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "match",
+      "column": "Winning_Pilot",
+      "label": "winning pilot",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "match",
+      "column": "Winning_Aircraft",
+      "label": "winning aircraft",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "airport",
+      "column": "Airport_ID",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "airport",
+      "column": "Airport_Name",
+      "label": "airport name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "airport",
+      "column": "Total_Passengers",
+      "label": "total passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "airport",
+      "column": "%_Change_2007",
+      "label": "% change 2007",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "airport",
+      "column": "International_Passengers",
+      "label": "international passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "airport",
+      "column": "Domestic_Passengers",
+      "label": "domestic passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "airport",
+      "column": "Transit_Passengers",
+      "label": "transit passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "airport",
+      "column": "Aircraft_Movements",
+      "label": "aircraft movements",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "airport",
+      "column": "Freight_Metric_Tonnes",
+      "label": "freight metric tonnes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "airport_aircraft",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "airport_aircraft",
+      "column": "Airport_ID",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "airport_aircraft",
+      "column": "Aircraft_ID",
+      "label": "aircraft id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "match.Winning_Pilot",
+      "to": "pilot.Pilot_Id"
+    },
+    {
+      "from": "match.Winning_Aircraft",
+      "to": "aircraft.Aircraft_ID"
+    },
+    {
+      "from": "airport_aircraft.Aircraft_ID",
+      "to": "aircraft.Aircraft_ID"
+    },
+    {
+      "from": "airport_aircraft.Airport_ID",
+      "to": "airport.Airport_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "db_id": "music_4",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "artist",
+      "label": "artist",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "volume",
+      "label": "volume",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "music_festival",
+      "label": "music festival",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "artist",
+      "column": "Artist_ID",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "artist",
+      "column": "Artist",
+      "label": "artist",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "artist",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "artist",
+      "column": "Famous_Title",
+      "label": "famous title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "artist",
+      "column": "Famous_Release_date",
+      "label": "famous release date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "volume",
+      "column": "Volume_ID",
+      "label": "volume id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "volume",
+      "column": "Volume_Issue",
+      "label": "volume issue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "volume",
+      "column": "Issue_Date",
+      "label": "issue date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "volume",
+      "column": "Weeks_on_Top",
+      "label": "weeks on top",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "volume",
+      "column": "Song",
+      "label": "song",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "volume",
+      "column": "Artist_ID",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "music_festival",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "music_festival",
+      "column": "Music_Festival",
+      "label": "music festival",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "music_festival",
+      "column": "Date_of_ceremony",
+      "label": "date of ceremony",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "music_festival",
+      "column": "Category",
+      "label": "category",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "music_festival",
+      "column": "Volume",
+      "label": "volume",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "music_festival",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "volume.Artist_ID",
+      "to": "artist.Artist_ID"
+    },
+    {
+      "from": "music_festival.Volume",
+      "to": "volume.Volume_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "artist id"
+      ],
+      [
+        0,
+        "artist"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "famous title"
+      ],
+      [
+        0,
+        "famous release date"
+      ],
+      [
+        1,
+        "volume id"
+      ],
+      [
+        1,
+        "volume issue"
+      ],
+      [
+        1,
+        "issue date"
+      ],
+      [
+        1,
+        "weeks on top"
+      ],
+      [
+        1,
+        "song"
+      ],
+      [
+        1,
+        "artist id"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "music festival"
+      ],
+      [
+        2,
+        "date of ceremony"
+      ],
+      [
+        2,
+        "category"
+      ],
+      [
+        2,
+        "volume"
+      ],
+      [
+        2,
+        "result"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Artist_ID"
+      ],
+      [
+        0,
+        "Artist"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        0,
+        "Famous_Title"
+      ],
+      [
+        0,
+        "Famous_Release_date"
+      ],
+      [
+        1,
+        "Volume_ID"
+      ],
+      [
+        1,
+        "Volume_Issue"
+      ],
+      [
+        1,
+        "Issue_Date"
+      ],
+      [
+        1,
+        "Weeks_on_Top"
+      ],
+      [
+        1,
+        "Song"
+      ],
+      [
+        1,
+        "Artist_ID"
+      ],
+      [
+        2,
+        "ID"
+      ],
+      [
+        2,
+        "Music_Festival"
+      ],
+      [
+        2,
+        "Date_of_ceremony"
+      ],
+      [
+        2,
+        "Category"
+      ],
+      [
+        2,
+        "Volume"
+      ],
+      [
+        2,
+        "Result"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text"
+    ],
+    "db_id": "music_4",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ],
+      [
+        16,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      12
+    ],
+    "table_names": [
+      "artist",
+      "volume",
+      "music festival"
+    ],
+    "table_names_original": [
+      "artist",
+      "volume",
+      "music_festival"
+    ]
+  }
+}

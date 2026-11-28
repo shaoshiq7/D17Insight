@@ -1,0 +1,519 @@
+{
+  "db_id": "flight_4",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "routes",
+      "label": "routes",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "airports",
+      "label": "airports",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "airlines",
+      "label": "airlines",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "routes",
+      "column": "rid",
+      "label": "route id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "routes",
+      "column": "dst_apid",
+      "label": "destination airport id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "routes",
+      "column": "dst_ap",
+      "label": "destination airport",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "routes",
+      "column": "src_apid",
+      "label": "source airport id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "routes",
+      "column": "src_ap",
+      "label": "source airport",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "routes",
+      "column": "alid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "routes",
+      "column": "airline",
+      "label": "airline",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "routes",
+      "column": "codeshare",
+      "label": "code share",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "airports",
+      "column": "apid",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "airports",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "airports",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "airports",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "airports",
+      "column": "x",
+      "label": "x",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "airports",
+      "column": "y",
+      "label": "y",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "airports",
+      "column": "elevation",
+      "label": "elevation",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "airports",
+      "column": "iata",
+      "label": "iata",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "airports",
+      "column": "icao",
+      "label": "icao",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "airlines",
+      "column": "alid",
+      "label": "airline id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "airlines",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "airlines",
+      "column": "iata",
+      "label": "iata",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "airlines",
+      "column": "icao",
+      "label": "icao",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "airlines",
+      "column": "callsign",
+      "label": "call sign",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "airlines",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "airlines",
+      "column": "active",
+      "label": "active",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "routes.alid",
+      "to": "airlines.alid"
+    },
+    {
+      "from": "routes.src_apid",
+      "to": "airports.apid"
+    },
+    {
+      "from": "routes.dst_apid",
+      "to": "airports.apid"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "route id"
+      ],
+      [
+        0,
+        "destination airport id"
+      ],
+      [
+        0,
+        "destination airport"
+      ],
+      [
+        0,
+        "source airport id"
+      ],
+      [
+        0,
+        "source airport"
+      ],
+      [
+        0,
+        "airline id"
+      ],
+      [
+        0,
+        "airline"
+      ],
+      [
+        0,
+        "code share"
+      ],
+      [
+        1,
+        "airport id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "city"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "x"
+      ],
+      [
+        1,
+        "y"
+      ],
+      [
+        1,
+        "elevation"
+      ],
+      [
+        1,
+        "iata"
+      ],
+      [
+        1,
+        "icao"
+      ],
+      [
+        2,
+        "airline id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "iata"
+      ],
+      [
+        2,
+        "icao"
+      ],
+      [
+        2,
+        "call sign"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "active"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "rid"
+      ],
+      [
+        0,
+        "dst_apid"
+      ],
+      [
+        0,
+        "dst_ap"
+      ],
+      [
+        0,
+        "src_apid"
+      ],
+      [
+        0,
+        "src_ap"
+      ],
+      [
+        0,
+        "alid"
+      ],
+      [
+        0,
+        "airline"
+      ],
+      [
+        0,
+        "codeshare"
+      ],
+      [
+        1,
+        "apid"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "city"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "x"
+      ],
+      [
+        1,
+        "y"
+      ],
+      [
+        1,
+        "elevation"
+      ],
+      [
+        1,
+        "iata"
+      ],
+      [
+        1,
+        "icao"
+      ],
+      [
+        2,
+        "alid"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "iata"
+      ],
+      [
+        2,
+        "icao"
+      ],
+      [
+        2,
+        "callsign"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "active"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "flight_4",
+    "foreign_keys": [
+      [
+        6,
+        18
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        2,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9,
+      18
+    ],
+    "table_names": [
+      "routes",
+      "airports",
+      "airlines"
+    ],
+    "table_names_original": [
+      "routes",
+      "airports",
+      "airlines"
+    ]
+  }
+}

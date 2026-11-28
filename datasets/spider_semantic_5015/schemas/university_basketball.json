@@ -1,0 +1,422 @@
+{
+  "db_id": "university_basketball",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "basketball_match",
+      "label": "basketball match",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "university",
+      "label": "university",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "basketball_match",
+      "column": "Team_ID",
+      "label": "team id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "basketball_match",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "basketball_match",
+      "column": "Team_Name",
+      "label": "team name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "basketball_match",
+      "column": "ACC_Regular_Season",
+      "label": "acc regular season",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "basketball_match",
+      "column": "ACC_Percent",
+      "label": "acc percent",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "basketball_match",
+      "column": "ACC_Home",
+      "label": "acc home",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "basketball_match",
+      "column": "ACC_Road",
+      "label": "acc road",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "basketball_match",
+      "column": "All_Games",
+      "label": "all games",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "basketball_match",
+      "column": "All_Games_Percent",
+      "label": "all games percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "basketball_match",
+      "column": "All_Home",
+      "label": "all home",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "basketball_match",
+      "column": "All_Road",
+      "label": "all road",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "basketball_match",
+      "column": "All_Neutral",
+      "label": "all neutral",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "university",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "university",
+      "column": "School",
+      "label": "school",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "university",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "university",
+      "column": "Founded",
+      "label": "founded",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "university",
+      "column": "Affiliation",
+      "label": "affiliation",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "university",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "university",
+      "column": "Nickname",
+      "label": "nickname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "university",
+      "column": "Primary_conference",
+      "label": "primary conference",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "basketball_match.School_ID",
+      "to": "university.School_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "team id"
+      ],
+      [
+        0,
+        "school id"
+      ],
+      [
+        0,
+        "team name"
+      ],
+      [
+        0,
+        "acc regular season"
+      ],
+      [
+        0,
+        "acc percent"
+      ],
+      [
+        0,
+        "acc home"
+      ],
+      [
+        0,
+        "acc road"
+      ],
+      [
+        0,
+        "all games"
+      ],
+      [
+        0,
+        "all games percent"
+      ],
+      [
+        0,
+        "all home"
+      ],
+      [
+        0,
+        "all road"
+      ],
+      [
+        0,
+        "all neutral"
+      ],
+      [
+        1,
+        "school id"
+      ],
+      [
+        1,
+        "school"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "founded"
+      ],
+      [
+        1,
+        "affiliation"
+      ],
+      [
+        1,
+        "enrollment"
+      ],
+      [
+        1,
+        "nickname"
+      ],
+      [
+        1,
+        "primary conference"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Team_ID"
+      ],
+      [
+        0,
+        "School_ID"
+      ],
+      [
+        0,
+        "Team_Name"
+      ],
+      [
+        0,
+        "ACC_Regular_Season"
+      ],
+      [
+        0,
+        "ACC_Percent"
+      ],
+      [
+        0,
+        "ACC_Home"
+      ],
+      [
+        0,
+        "ACC_Road"
+      ],
+      [
+        0,
+        "All_Games"
+      ],
+      [
+        0,
+        "All_Games_Percent"
+      ],
+      [
+        0,
+        "All_Home"
+      ],
+      [
+        0,
+        "All_Road"
+      ],
+      [
+        0,
+        "All_Neutral"
+      ],
+      [
+        1,
+        "School_ID"
+      ],
+      [
+        1,
+        "School"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Founded"
+      ],
+      [
+        1,
+        "Affiliation"
+      ],
+      [
+        1,
+        "Enrollment"
+      ],
+      [
+        1,
+        "Nickname"
+      ],
+      [
+        1,
+        "Primary_conference"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "university_basketball",
+    "foreign_keys": [
+      [
+        2,
+        13
+      ]
+    ],
+    "primary_keys": [
+      1,
+      13
+    ],
+    "table_names": [
+      "basketball match",
+      "university"
+    ],
+    "table_names_original": [
+      "basketball_match",
+      "university"
+    ]
+  }
+}

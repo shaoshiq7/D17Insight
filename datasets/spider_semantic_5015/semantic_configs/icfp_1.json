@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "dataset_id": "icfp_1",
+  "dialect": "sqlite",
+  "domain_id": "scientific_research",
+  "domain_label_zh": "科研组织与学术成果",
+  "topic_label_zh": "程序设计会议论文与作者机构",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Inst",
+      "label": "institution",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Authors",
+      "label": "authors",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Papers",
+      "label": "papers",
+      "field_ids": [
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Authorship",
+      "label": "authorship count",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Inst",
+      "column": "instID",
+      "label": "institution id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Inst",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Inst",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Authors",
+      "column": "authID",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Authors",
+      "column": "lname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Authors",
+      "column": "fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Papers",
+      "column": "paperID",
+      "label": "paper id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Papers",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Authorship",
+      "column": "authID",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Authorship",
+      "column": "instID",
+      "label": "institution id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Authorship",
+      "column": "paperID",
+      "label": "paper id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Authorship",
+      "column": "authOrder",
+      "label": "author count",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Authorship.paperID",
+      "to": "Papers.paperID"
+    },
+    {
+      "from": "Authorship.instID",
+      "to": "Inst.instID"
+    },
+    {
+      "from": "Authorship.authID",
+      "to": "Authors.authID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "db_id": "storm_record",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "storm",
+      "label": "storm",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "region",
+      "label": "region",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "affected_region",
+      "label": "affected region",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "storm",
+      "column": "Storm_ID",
+      "label": "storm id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "storm",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "storm",
+      "column": "Dates_active",
+      "label": "dates active",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "storm",
+      "column": "Max_speed",
+      "label": "max speed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "storm",
+      "column": "Damage_millions_USD",
+      "label": "damage millions usd",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "storm",
+      "column": "Number_Deaths",
+      "label": "number deaths",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "region",
+      "column": "Region_id",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "region",
+      "column": "Region_code",
+      "label": "region code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "region",
+      "column": "Region_name",
+      "label": "region name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "affected_region",
+      "column": "Region_id",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "affected_region",
+      "column": "Storm_ID",
+      "label": "storm id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "affected_region",
+      "column": "Number_city_affected",
+      "label": "number city affected",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "affected_region.Storm_ID",
+      "to": "storm.Storm_ID"
+    },
+    {
+      "from": "affected_region.Region_id",
+      "to": "region.Region_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "storm id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "dates active"
+      ],
+      [
+        0,
+        "max speed"
+      ],
+      [
+        0,
+        "damage millions usd"
+      ],
+      [
+        0,
+        "number deaths"
+      ],
+      [
+        1,
+        "region id"
+      ],
+      [
+        1,
+        "region code"
+      ],
+      [
+        1,
+        "region name"
+      ],
+      [
+        2,
+        "region id"
+      ],
+      [
+        2,
+        "storm id"
+      ],
+      [
+        2,
+        "number city affected"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Storm_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Dates_active"
+      ],
+      [
+        0,
+        "Max_speed"
+      ],
+      [
+        0,
+        "Damage_millions_USD"
+      ],
+      [
+        0,
+        "Number_Deaths"
+      ],
+      [
+        1,
+        "Region_id"
+      ],
+      [
+        1,
+        "Region_code"
+      ],
+      [
+        1,
+        "Region_name"
+      ],
+      [
+        2,
+        "Region_id"
+      ],
+      [
+        2,
+        "Storm_ID"
+      ],
+      [
+        2,
+        "Number_city_affected"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "storm_record",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ],
+      [
+        10,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      10
+    ],
+    "table_names": [
+      "storm",
+      "region",
+      "affected region"
+    ],
+    "table_names_original": [
+      "storm",
+      "region",
+      "affected_region"
+    ]
+  }
+}

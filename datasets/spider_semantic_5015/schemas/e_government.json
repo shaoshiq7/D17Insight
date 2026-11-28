@@ -1,0 +1,1097 @@
+{
+  "db_id": "e_government",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Services",
+      "label": "services",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Forms",
+      "label": "forms",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Individuals",
+      "label": "individuals",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ]
+    },
+    {
+      "id": "Organizations",
+      "label": "organizations",
+      "field_ids": [
+        "c24",
+        "c25",
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "Parties",
+      "label": "parties",
+      "field_ids": [
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "Organization_Contact_Individuals",
+      "label": "organization contact individuals",
+      "field_ids": [
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "Party_Addresses",
+      "label": "party addresses",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "id": "Party_Forms",
+      "label": "party forms",
+      "field_ids": [
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ]
+    },
+    {
+      "id": "Party_Services",
+      "label": "party services",
+      "field_ids": [
+        "c46",
+        "c47",
+        "c48",
+        "c49",
+        "c50"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "line_1_number_building",
+      "label": "line 1 number building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Addresses",
+      "column": "town_city",
+      "label": "town city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Services",
+      "column": "service_id",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Services",
+      "column": "service_type_code",
+      "label": "service type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Services",
+      "column": "service_name",
+      "label": "service name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Services",
+      "column": "service_descriptio",
+      "label": "service descriptio",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Forms",
+      "column": "form_id",
+      "label": "form id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Forms",
+      "column": "form_type_code",
+      "label": "form type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Forms",
+      "column": "service_id",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Forms",
+      "column": "form_number",
+      "label": "form number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Forms",
+      "column": "form_name",
+      "label": "form name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Forms",
+      "column": "form_description",
+      "label": "form description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Individuals",
+      "column": "individual_id",
+      "label": "individual id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Individuals",
+      "column": "individual_first_name",
+      "label": "individual first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Individuals",
+      "column": "individual_middle_name",
+      "label": "individual middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Individuals",
+      "column": "inidividual_phone",
+      "label": "inidividual phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Individuals",
+      "column": "individual_email",
+      "label": "individual email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Individuals",
+      "column": "individual_address",
+      "label": "individual address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Individuals",
+      "column": "individual_last_name",
+      "label": "individual last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Organizations",
+      "column": "organization_id",
+      "label": "organization id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c25",
+      "table": "Organizations",
+      "column": "date_formed",
+      "label": "date formed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Organizations",
+      "column": "organization_name",
+      "label": "organization name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Organizations",
+      "column": "uk_vat_number",
+      "label": "uk vat number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Parties",
+      "column": "party_id",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c29",
+      "table": "Parties",
+      "column": "payment_method_code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Parties",
+      "column": "party_phone",
+      "label": "party phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Parties",
+      "column": "party_email",
+      "label": "party email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Organization_Contact_Individuals",
+      "column": "individual_id",
+      "label": "individual id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c33",
+      "table": "Organization_Contact_Individuals",
+      "column": "organization_id",
+      "label": "organization id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Organization_Contact_Individuals",
+      "column": "date_contact_from",
+      "label": "date contact from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Organization_Contact_Individuals",
+      "column": "date_contact_to",
+      "label": "date contact to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Party_Addresses",
+      "column": "party_id",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c37",
+      "table": "Party_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Party_Addresses",
+      "column": "date_address_from",
+      "label": "date address from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Party_Addresses",
+      "column": "address_type_code",
+      "label": "address type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Party_Addresses",
+      "column": "date_address_to",
+      "label": "date address to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Party_Forms",
+      "column": "party_id",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c42",
+      "table": "Party_Forms",
+      "column": "form_id",
+      "label": "form id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Party_Forms",
+      "column": "date_completion_started",
+      "label": "date completion started",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Party_Forms",
+      "column": "form_status_code",
+      "label": "form status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Party_Forms",
+      "column": "date_fully_completed",
+      "label": "date fully completed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Party_Services",
+      "column": "booking_id",
+      "label": "booking id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Party_Services",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "Party_Services",
+      "column": "service_id",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Party_Services",
+      "column": "service_datetime",
+      "label": "service datetime",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Party_Services",
+      "column": "booking_made_date",
+      "label": "booking made date",
+      "type": "time",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Forms.service_id",
+      "to": "Services.service_id"
+    },
+    {
+      "from": "Organization_Contact_Individuals.individual_id",
+      "to": "Individuals.individual_id"
+    },
+    {
+      "from": "Organization_Contact_Individuals.organization_id",
+      "to": "Organizations.organization_id"
+    },
+    {
+      "from": "Party_Addresses.party_id",
+      "to": "Parties.party_id"
+    },
+    {
+      "from": "Party_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Party_Forms.form_id",
+      "to": "Forms.form_id"
+    },
+    {
+      "from": "Party_Forms.party_id",
+      "to": "Parties.party_id"
+    },
+    {
+      "from": "Party_Services.customer_id",
+      "to": "Parties.party_id"
+    },
+    {
+      "from": "Party_Services.service_id",
+      "to": "Services.service_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address id"
+      ],
+      [
+        0,
+        "line 1 number building"
+      ],
+      [
+        0,
+        "town city"
+      ],
+      [
+        0,
+        "zip postcode"
+      ],
+      [
+        0,
+        "state province county"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "service id"
+      ],
+      [
+        1,
+        "service type code"
+      ],
+      [
+        1,
+        "service name"
+      ],
+      [
+        1,
+        "service descriptio"
+      ],
+      [
+        2,
+        "form id"
+      ],
+      [
+        2,
+        "form type code"
+      ],
+      [
+        2,
+        "service id"
+      ],
+      [
+        2,
+        "form number"
+      ],
+      [
+        2,
+        "form name"
+      ],
+      [
+        2,
+        "form description"
+      ],
+      [
+        3,
+        "individual id"
+      ],
+      [
+        3,
+        "individual first name"
+      ],
+      [
+        3,
+        "individual middle name"
+      ],
+      [
+        3,
+        "inidividual phone"
+      ],
+      [
+        3,
+        "individual email"
+      ],
+      [
+        3,
+        "individual address"
+      ],
+      [
+        3,
+        "individual last name"
+      ],
+      [
+        4,
+        "organization id"
+      ],
+      [
+        4,
+        "date formed"
+      ],
+      [
+        4,
+        "organization name"
+      ],
+      [
+        4,
+        "uk vat number"
+      ],
+      [
+        5,
+        "party id"
+      ],
+      [
+        5,
+        "payment method code"
+      ],
+      [
+        5,
+        "party phone"
+      ],
+      [
+        5,
+        "party email"
+      ],
+      [
+        6,
+        "individual id"
+      ],
+      [
+        6,
+        "organization id"
+      ],
+      [
+        6,
+        "date contact from"
+      ],
+      [
+        6,
+        "date contact to"
+      ],
+      [
+        7,
+        "party id"
+      ],
+      [
+        7,
+        "address id"
+      ],
+      [
+        7,
+        "date address from"
+      ],
+      [
+        7,
+        "address type code"
+      ],
+      [
+        7,
+        "date address to"
+      ],
+      [
+        8,
+        "party id"
+      ],
+      [
+        8,
+        "form id"
+      ],
+      [
+        8,
+        "date completion started"
+      ],
+      [
+        8,
+        "form status code"
+      ],
+      [
+        8,
+        "date fully completed"
+      ],
+      [
+        9,
+        "booking id"
+      ],
+      [
+        9,
+        "customer id"
+      ],
+      [
+        9,
+        "service id"
+      ],
+      [
+        9,
+        "service datetime"
+      ],
+      [
+        9,
+        "booking made date"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address_id"
+      ],
+      [
+        0,
+        "line_1_number_building"
+      ],
+      [
+        0,
+        "town_city"
+      ],
+      [
+        0,
+        "zip_postcode"
+      ],
+      [
+        0,
+        "state_province_county"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "service_id"
+      ],
+      [
+        1,
+        "service_type_code"
+      ],
+      [
+        1,
+        "service_name"
+      ],
+      [
+        1,
+        "service_descriptio"
+      ],
+      [
+        2,
+        "form_id"
+      ],
+      [
+        2,
+        "form_type_code"
+      ],
+      [
+        2,
+        "service_id"
+      ],
+      [
+        2,
+        "form_number"
+      ],
+      [
+        2,
+        "form_name"
+      ],
+      [
+        2,
+        "form_description"
+      ],
+      [
+        3,
+        "individual_id"
+      ],
+      [
+        3,
+        "individual_first_name"
+      ],
+      [
+        3,
+        "individual_middle_name"
+      ],
+      [
+        3,
+        "inidividual_phone"
+      ],
+      [
+        3,
+        "individual_email"
+      ],
+      [
+        3,
+        "individual_address"
+      ],
+      [
+        3,
+        "individual_last_name"
+      ],
+      [
+        4,
+        "organization_id"
+      ],
+      [
+        4,
+        "date_formed"
+      ],
+      [
+        4,
+        "organization_name"
+      ],
+      [
+        4,
+        "uk_vat_number"
+      ],
+      [
+        5,
+        "party_id"
+      ],
+      [
+        5,
+        "payment_method_code"
+      ],
+      [
+        5,
+        "party_phone"
+      ],
+      [
+        5,
+        "party_email"
+      ],
+      [
+        6,
+        "individual_id"
+      ],
+      [
+        6,
+        "organization_id"
+      ],
+      [
+        6,
+        "date_contact_from"
+      ],
+      [
+        6,
+        "date_contact_to"
+      ],
+      [
+        7,
+        "party_id"
+      ],
+      [
+        7,
+        "address_id"
+      ],
+      [
+        7,
+        "date_address_from"
+      ],
+      [
+        7,
+        "address_type_code"
+      ],
+      [
+        7,
+        "date_address_to"
+      ],
+      [
+        8,
+        "party_id"
+      ],
+      [
+        8,
+        "form_id"
+      ],
+      [
+        8,
+        "date_completion_started"
+      ],
+      [
+        8,
+        "form_status_code"
+      ],
+      [
+        8,
+        "date_fully_completed"
+      ],
+      [
+        9,
+        "booking_id"
+      ],
+      [
+        9,
+        "customer_id"
+      ],
+      [
+        9,
+        "service_id"
+      ],
+      [
+        9,
+        "service_datetime"
+      ],
+      [
+        9,
+        "booking_made_date"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "time",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "time",
+      "text",
+      "time",
+      "number",
+      "number",
+      "time",
+      "text",
+      "time",
+      "number",
+      "number",
+      "number",
+      "time",
+      "time"
+    ],
+    "db_id": "e_government",
+    "foreign_keys": [
+      [
+        13,
+        7
+      ],
+      [
+        32,
+        17
+      ],
+      [
+        33,
+        24
+      ],
+      [
+        36,
+        28
+      ],
+      [
+        37,
+        1
+      ],
+      [
+        42,
+        11
+      ],
+      [
+        41,
+        28
+      ],
+      [
+        47,
+        28
+      ],
+      [
+        48,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      11,
+      17,
+      24,
+      28,
+      32,
+      36,
+      41
+    ],
+    "table_names": [
+      "addresses",
+      "services",
+      "forms",
+      "individuals",
+      "organizations",
+      "parties",
+      "organization contact individuals",
+      "party addresses",
+      "party forms",
+      "party services"
+    ],
+    "table_names_original": [
+      "Addresses",
+      "Services",
+      "Forms",
+      "Individuals",
+      "Organizations",
+      "Parties",
+      "Organization_Contact_Individuals",
+      "Party_Addresses",
+      "Party_Forms",
+      "Party_Services"
+    ]
+  }
+}

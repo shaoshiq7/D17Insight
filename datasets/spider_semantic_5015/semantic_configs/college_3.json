@@ -1,0 +1,490 @@
+{
+  "version": "1.0",
+  "dataset_id": "college_3",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "大学师生院系辅修与课程成绩",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Student",
+      "label": "student",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Faculty",
+      "label": "faculty",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Department",
+      "label": "department",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Member_of",
+      "label": "member of",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Course",
+      "label": "course",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32"
+      ]
+    },
+    {
+      "id": "Minor_in",
+      "label": "minor in",
+      "field_ids": [
+        "c33",
+        "c34"
+      ]
+    },
+    {
+      "id": "Enrolled_in",
+      "label": "enrolled in",
+      "field_ids": [
+        "c35",
+        "c36",
+        "c37"
+      ]
+    },
+    {
+      "id": "Gradeconversion",
+      "label": "grade conversion",
+      "field_ids": [
+        "c38",
+        "c39"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Student",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Student",
+      "column": "LName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Student",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Student",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Student",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Student",
+      "column": "Major",
+      "label": "major",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Student",
+      "column": "Advisor",
+      "label": "advisor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Student",
+      "column": "city_code",
+      "label": "city code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Faculty",
+      "column": "FacID",
+      "label": "faculty id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Faculty",
+      "column": "Lname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Faculty",
+      "column": "Fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Faculty",
+      "column": "Rank",
+      "label": "rank",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Faculty",
+      "column": "Sex",
+      "label": "sex",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Faculty",
+      "column": "Phone",
+      "label": "phone",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Faculty",
+      "column": "Room",
+      "label": "room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Faculty",
+      "column": "Building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Department",
+      "column": "DNO",
+      "label": "department number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Department",
+      "column": "Division",
+      "label": "division",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Department",
+      "column": "DName",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Department",
+      "column": "Room",
+      "label": "room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Department",
+      "column": "Building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Department",
+      "column": "DPhone",
+      "label": "department phone",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Member_of",
+      "column": "FacID",
+      "label": "faculty id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Member_of",
+      "column": "DNO",
+      "label": "department number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Member_of",
+      "column": "Appt_Type",
+      "label": "appt type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Course",
+      "column": "CID",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Course",
+      "column": "CName",
+      "label": "course name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Course",
+      "column": "Credits",
+      "label": "credits",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Course",
+      "column": "Instructor",
+      "label": "instructor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Course",
+      "column": "Days",
+      "label": "days",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Course",
+      "column": "Hours",
+      "label": "hours",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Course",
+      "column": "DNO",
+      "label": "department number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Minor_in",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Minor_in",
+      "column": "DNO",
+      "label": "department number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Enrolled_in",
+      "column": "StuID",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Enrolled_in",
+      "column": "CID",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Enrolled_in",
+      "column": "Grade",
+      "label": "grade",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Gradeconversion",
+      "column": "lettergrade",
+      "label": "letter grade",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c39",
+      "table": "Gradeconversion",
+      "column": "gradepoint",
+      "label": "grade point",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Member_of.DNO",
+      "to": "Department.DNO"
+    },
+    {
+      "from": "Member_of.FacID",
+      "to": "Faculty.FacID"
+    },
+    {
+      "from": "Course.DNO",
+      "to": "Department.DNO"
+    },
+    {
+      "from": "Course.Instructor",
+      "to": "Faculty.FacID"
+    },
+    {
+      "from": "Minor_in.DNO",
+      "to": "Department.DNO"
+    },
+    {
+      "from": "Minor_in.StuID",
+      "to": "Student.StuID"
+    },
+    {
+      "from": "Enrolled_in.Grade",
+      "to": "Gradeconversion.lettergrade"
+    },
+    {
+      "from": "Enrolled_in.CID",
+      "to": "Course.CID"
+    },
+    {
+      "from": "Enrolled_in.StuID",
+      "to": "Student.StuID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

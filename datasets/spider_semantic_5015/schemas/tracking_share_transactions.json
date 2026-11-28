@@ -1,0 +1,513 @@
+{
+  "db_id": "tracking_share_transactions",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Investors",
+      "label": "investors",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Lots",
+      "label": "lots",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Ref_Transaction_Types",
+      "label": "reference transaction types",
+      "field_ids": [
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Transactions",
+      "label": "transactions",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Sales",
+      "label": "sales",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Purchases",
+      "label": "purchases",
+      "field_ids": [
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Transactions_Lots",
+      "label": "transactions lots",
+      "field_ids": [
+        "c19",
+        "c20"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Investors",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Investors",
+      "column": "Investor_details",
+      "label": "investor details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Lots",
+      "column": "lot_id",
+      "label": "lot id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Lots",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Lots",
+      "column": "lot_details",
+      "label": "lot details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Ref_Transaction_Types",
+      "column": "transaction_type_code",
+      "label": "transaction type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Transaction_Types",
+      "column": "transaction_type_description",
+      "label": "transaction type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Transactions",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Transactions",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Transactions",
+      "column": "transaction_type_code",
+      "label": "transaction type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Transactions",
+      "column": "date_of_transaction",
+      "label": "date of transaction",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Transactions",
+      "column": "amount_of_transaction",
+      "label": "amount of transaction",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Transactions",
+      "column": "share_count",
+      "label": "share count",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Transactions",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Sales",
+      "column": "sales_transaction_id",
+      "label": "sales transaction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Sales",
+      "column": "sales_details",
+      "label": "sales details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Purchases",
+      "column": "purchase_transaction_id",
+      "label": "purchase transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Purchases",
+      "column": "purchase_details",
+      "label": "purchase details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Transactions_Lots",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Transactions_Lots",
+      "column": "lot_id",
+      "label": "lot id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Lots.investor_id",
+      "to": "Investors.investor_id"
+    },
+    {
+      "from": "Transactions.transaction_type_code",
+      "to": "Ref_Transaction_Types.transaction_type_code"
+    },
+    {
+      "from": "Transactions.investor_id",
+      "to": "Investors.investor_id"
+    },
+    {
+      "from": "Sales.sales_transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Purchases.purchase_transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Transactions_Lots.transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Transactions_Lots.lot_id",
+      "to": "Lots.lot_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "investor id"
+      ],
+      [
+        0,
+        "investor details"
+      ],
+      [
+        1,
+        "lot id"
+      ],
+      [
+        1,
+        "investor id"
+      ],
+      [
+        1,
+        "lot details"
+      ],
+      [
+        2,
+        "transaction type code"
+      ],
+      [
+        2,
+        "transaction type description"
+      ],
+      [
+        3,
+        "transaction id"
+      ],
+      [
+        3,
+        "investor id"
+      ],
+      [
+        3,
+        "transaction type code"
+      ],
+      [
+        3,
+        "date of transaction"
+      ],
+      [
+        3,
+        "amount of transaction"
+      ],
+      [
+        3,
+        "share count"
+      ],
+      [
+        3,
+        "other details"
+      ],
+      [
+        4,
+        "sales transaction id"
+      ],
+      [
+        4,
+        "sales details"
+      ],
+      [
+        5,
+        "purchase transaction id"
+      ],
+      [
+        5,
+        "purchase details"
+      ],
+      [
+        6,
+        "transaction id"
+      ],
+      [
+        6,
+        "lot id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "investor_id"
+      ],
+      [
+        0,
+        "Investor_details"
+      ],
+      [
+        1,
+        "lot_id"
+      ],
+      [
+        1,
+        "investor_id"
+      ],
+      [
+        1,
+        "lot_details"
+      ],
+      [
+        2,
+        "transaction_type_code"
+      ],
+      [
+        2,
+        "transaction_type_description"
+      ],
+      [
+        3,
+        "transaction_id"
+      ],
+      [
+        3,
+        "investor_id"
+      ],
+      [
+        3,
+        "transaction_type_code"
+      ],
+      [
+        3,
+        "date_of_transaction"
+      ],
+      [
+        3,
+        "amount_of_transaction"
+      ],
+      [
+        3,
+        "share_count"
+      ],
+      [
+        3,
+        "other_details"
+      ],
+      [
+        4,
+        "sales_transaction_id"
+      ],
+      [
+        4,
+        "sales_details"
+      ],
+      [
+        5,
+        "purchase_transaction_id"
+      ],
+      [
+        5,
+        "purchase_details"
+      ],
+      [
+        6,
+        "transaction_id"
+      ],
+      [
+        6,
+        "lot_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "tracking_share_transactions",
+    "foreign_keys": [
+      [
+        4,
+        1
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        17,
+        8
+      ],
+      [
+        19,
+        8
+      ],
+      [
+        20,
+        3
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      6,
+      8,
+      15
+    ],
+    "table_names": [
+      "investors",
+      "lots",
+      "reference transaction types",
+      "transactions",
+      "sales",
+      "purchases",
+      "transactions lots"
+    ],
+    "table_names_original": [
+      "Investors",
+      "Lots",
+      "Ref_Transaction_Types",
+      "Transactions",
+      "Sales",
+      "Purchases",
+      "Transactions_Lots"
+    ]
+  }
+}

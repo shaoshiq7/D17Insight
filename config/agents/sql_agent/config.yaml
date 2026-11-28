@@ -1,0 +1,5 @@
+mcp_servers: [data-analysis]
+tools: []
+skills: []
+rules: _shared/rules.md
+mcp_tools_allowlist: [execute_sql, load_artifact, validate_sql]

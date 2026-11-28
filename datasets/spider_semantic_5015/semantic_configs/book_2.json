@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "dataset_id": "book_2",
+  "dialect": "sqlite",
+  "domain_id": "arts_exhibitions_and_publishing",
+  "domain_label_zh": "文化出版与艺术展览",
+  "topic_label_zh": "图书出版物与版本资料",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "publication",
+      "label": "publication",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "book",
+      "label": "book",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "publication",
+      "column": "Publication_ID",
+      "label": "publication id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "publication",
+      "column": "Book_ID",
+      "label": "book id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "publication",
+      "column": "Publisher",
+      "label": "publisher",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "publication",
+      "column": "Publication_Date",
+      "label": "publication date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "publication",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "book",
+      "column": "Book_ID",
+      "label": "book id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "book",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "book",
+      "column": "Issues",
+      "label": "issues",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "book",
+      "column": "Writer",
+      "label": "writer",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "publication.Book_ID",
+      "to": "book.Book_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

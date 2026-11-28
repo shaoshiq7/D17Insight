@@ -1,0 +1,251 @@
+{
+  "version": "1.0",
+  "dataset_id": "party_people",
+  "dialect": "sqlite",
+  "domain_id": "politics_and_elections",
+  "domain_label_zh": "政治组织与选举投票",
+  "topic_label_zh": "地区政党成员与活动",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "region",
+      "label": "region",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "party",
+      "label": "party",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "member",
+      "label": "member",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "party_events",
+      "label": "party events",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "region",
+      "column": "Region_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "region",
+      "column": "Region_name",
+      "label": "region name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "region",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "region",
+      "column": "Label",
+      "label": "label",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "region",
+      "column": "Format",
+      "label": "format",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "region",
+      "column": "Catalogue",
+      "label": "catalogue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "party",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "party",
+      "column": "Minister",
+      "label": "minister",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "party",
+      "column": "Took_office",
+      "label": "took office",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "party",
+      "column": "Left_office",
+      "label": "left office",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "party",
+      "column": "Region_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "party",
+      "column": "Party_name",
+      "label": "party name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "member",
+      "column": "Member_ID",
+      "label": "member id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "member",
+      "column": "Member_Name",
+      "label": "member name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "member",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "member",
+      "column": "In_office",
+      "label": "in office",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "party_events",
+      "column": "Event_ID",
+      "label": "event id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "party_events",
+      "column": "Event_Name",
+      "label": "event name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "party_events",
+      "column": "Party_ID",
+      "label": "party id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "party_events",
+      "column": "Member_in_charge_ID",
+      "label": "member in charge id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "party.Region_ID",
+      "to": "region.Region_ID"
+    },
+    {
+      "from": "member.Party_ID",
+      "to": "party.Party_ID"
+    },
+    {
+      "from": "party_events.Member_in_charge_ID",
+      "to": "member.Member_ID"
+    },
+    {
+      "from": "party_events.Party_ID",
+      "to": "party.Party_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

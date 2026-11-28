@@ -1,0 +1,623 @@
+{
+  "version": "1.0",
+  "dataset_id": "college_2",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "高校课程排课与师生选课",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "classroom",
+      "label": "classroom",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "department",
+      "label": "department",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "course",
+      "label": "course",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "instructor",
+      "label": "instructor",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "section",
+      "label": "section",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "teaches",
+      "label": "teaches",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "id": "student",
+      "label": "student",
+      "field_ids": [
+        "c27",
+        "c28",
+        "c29",
+        "c30"
+      ]
+    },
+    {
+      "id": "takes",
+      "label": "takes classes",
+      "field_ids": [
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35",
+        "c36"
+      ]
+    },
+    {
+      "id": "advisor",
+      "label": "advisor",
+      "field_ids": [
+        "c37",
+        "c38"
+      ]
+    },
+    {
+      "id": "time_slot",
+      "label": "time slot",
+      "field_ids": [
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44"
+      ]
+    },
+    {
+      "id": "prereq",
+      "label": "prerequisite",
+      "field_ids": [
+        "c45",
+        "c46"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "classroom",
+      "column": "building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "classroom",
+      "column": "room_number",
+      "label": "room number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "classroom",
+      "column": "capacity",
+      "label": "capacity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "department",
+      "column": "dept_name",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "department",
+      "column": "building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "department",
+      "column": "budget",
+      "label": "budget",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "course",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "course",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "course",
+      "column": "dept_name",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "course",
+      "column": "credits",
+      "label": "credits",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "instructor",
+      "column": "ID",
+      "label": "id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "instructor",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "instructor",
+      "column": "dept_name",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "instructor",
+      "column": "salary",
+      "label": "salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "section",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "section",
+      "column": "sec_id",
+      "label": "section id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "section",
+      "column": "semester",
+      "label": "semester",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "section",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "section",
+      "column": "building",
+      "label": "building",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "section",
+      "column": "room_number",
+      "label": "room number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "section",
+      "column": "time_slot_id",
+      "label": "time slot id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "teaches",
+      "column": "ID",
+      "label": "id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "teaches",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "teaches",
+      "column": "sec_id",
+      "label": "section id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "teaches",
+      "column": "semester",
+      "label": "semester",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "teaches",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "student",
+      "column": "ID",
+      "label": "id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "student",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "student",
+      "column": "dept_name",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "student",
+      "column": "tot_cred",
+      "label": "total credits",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "takes",
+      "column": "ID",
+      "label": "id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c32",
+      "table": "takes",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "takes",
+      "column": "sec_id",
+      "label": "section id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "takes",
+      "column": "semester",
+      "label": "semester",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "takes",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "takes",
+      "column": "grade",
+      "label": "grade",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "advisor",
+      "column": "s_ID",
+      "label": "student id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c38",
+      "table": "advisor",
+      "column": "i_ID",
+      "label": "instructor id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "time_slot",
+      "column": "time_slot_id",
+      "label": "time slot id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c40",
+      "table": "time_slot",
+      "column": "day",
+      "label": "day",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "time_slot",
+      "column": "start_hr",
+      "label": "start hour",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "time_slot",
+      "column": "start_min",
+      "label": "start minute",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "time_slot",
+      "column": "end_hr",
+      "label": "end hour",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "time_slot",
+      "column": "end_min",
+      "label": "end minute",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "prereq",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c46",
+      "table": "prereq",
+      "column": "prereq_id",
+      "label": "prerequisite id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "course.dept_name",
+      "to": "department.dept_name"
+    },
+    {
+      "from": "instructor.dept_name",
+      "to": "department.dept_name"
+    },
+    {
+      "from": "section.building",
+      "to": "classroom.building"
+    },
+    {
+      "from": "section.room_number",
+      "to": "classroom.room_number"
+    },
+    {
+      "from": "section.course_id",
+      "to": "course.course_id"
+    },
+    {
+      "from": "teaches.ID",
+      "to": "instructor.ID"
+    },
+    {
+      "from": "teaches.course_id",
+      "to": "section.course_id"
+    },
+    {
+      "from": "teaches.sec_id",
+      "to": "section.sec_id"
+    },
+    {
+      "from": "teaches.semester",
+      "to": "section.semester"
+    },
+    {
+      "from": "teaches.year",
+      "to": "section.year"
+    },
+    {
+      "from": "student.dept_name",
+      "to": "department.dept_name"
+    },
+    {
+      "from": "takes.ID",
+      "to": "student.ID"
+    },
+    {
+      "from": "takes.course_id",
+      "to": "section.course_id"
+    },
+    {
+      "from": "takes.sec_id",
+      "to": "section.sec_id"
+    },
+    {
+      "from": "takes.semester",
+      "to": "section.semester"
+    },
+    {
+      "from": "takes.year",
+      "to": "section.year"
+    },
+    {
+      "from": "advisor.s_ID",
+      "to": "student.ID"
+    },
+    {
+      "from": "advisor.i_ID",
+      "to": "instructor.ID"
+    },
+    {
+      "from": "prereq.prereq_id",
+      "to": "course.course_id"
+    },
+    {
+      "from": "prereq.course_id",
+      "to": "course.course_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

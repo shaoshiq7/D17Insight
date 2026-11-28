@@ -1,0 +1,409 @@
+{
+  "version": "1.0",
+  "dataset_id": "customers_and_addresses",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "客户地址联系渠道与商品订单",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Customer_Addresses",
+      "label": "customer addresses",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Customer_Contact_Channels",
+      "label": "customer contact channels",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "Customer_Orders",
+      "label": "customer orders",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "address_content",
+      "label": "address content",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Addresses",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Addresses",
+      "column": "other_address_details",
+      "label": "other address details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Products",
+      "column": "product_details",
+      "label": "product details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "payment_method",
+      "label": "payment method",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers",
+      "column": "customer_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Customers",
+      "column": "date_became_customer",
+      "label": "date became customer",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers",
+      "column": "other_customer_details",
+      "label": "other customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customer_Addresses",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customer_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customer_Addresses",
+      "column": "date_address_from",
+      "label": "date address from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customer_Addresses",
+      "column": "address_type",
+      "label": "address type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Customer_Addresses",
+      "column": "date_address_to",
+      "label": "date address to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Customer_Contact_Channels",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Customer_Contact_Channels",
+      "column": "channel_code",
+      "label": "channel code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Customer_Contact_Channels",
+      "column": "active_from_date",
+      "label": "active from date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Customer_Contact_Channels",
+      "column": "active_to_date",
+      "label": "active to date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Customer_Contact_Channels",
+      "column": "contact_number",
+      "label": "contact number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Customer_Orders",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "Customer_Orders",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Customer_Orders",
+      "column": "order_status",
+      "label": "order status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Customer_Orders",
+      "column": "order_date",
+      "label": "order date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Customer_Orders",
+      "column": "order_details",
+      "label": "order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Order_Items",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Order_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Order_Items",
+      "column": "order_quantity",
+      "label": "order quantity",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Customer_Addresses.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Customer_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customer_Contact_Channels.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Customer_Orders.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Order_Items.order_id",
+      "to": "Customer_Orders.order_id"
+    },
+    {
+      "from": "Order_Items.product_id",
+      "to": "Products.product_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

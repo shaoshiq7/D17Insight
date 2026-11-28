@@ -1,0 +1,183 @@
+{
+  "version": "spider_semantic_v1",
+  "sqlglot_version": "30.30.0",
+  "description": "An extended, lossless logical QuerySpec prototype, derived from gold SQL. Not the narrow sales QuerySpec of the existing DATAGEN service.",
+  "operators": {
+    "star": {
+      "class": "Star",
+      "arguments": {}
+    },
+    "name": {
+      "class": "Identifier",
+      "arguments": {
+        "this": "text"
+      }
+    },
+    "entity": {
+      "class": "Table",
+      "arguments": {
+        "this": "name"
+      }
+    },
+    "from": {
+      "class": "From",
+      "arguments": {}
+    },
+    "query": {
+      "class": "Select",
+      "arguments": {
+        "expressions": "outputs",
+        "from_": "source",
+        "where": "filter",
+        "group": "group_by",
+        "having": "having",
+        "order": "sort",
+        "limit": "row_limit",
+        "joins": "joins",
+        "distinct": "distinct"
+      }
+    },
+    "field": {
+      "class": "Column",
+      "arguments": {
+        "this": "name",
+        "table": "relation"
+      }
+    },
+    "value": {
+      "class": "Literal",
+      "arguments": {
+        "this": "value",
+        "is_string": "is_text"
+      }
+    },
+    "neq": {
+      "class": "NEQ",
+      "arguments": {}
+    },
+    "where": {
+      "class": "Where",
+      "arguments": {}
+    },
+    "ordered": {
+      "class": "Ordered",
+      "arguments": {}
+    },
+    "order": {
+      "class": "Order",
+      "arguments": {}
+    },
+    "gt": {
+      "class": "GT",
+      "arguments": {}
+    },
+    "distinct": {
+      "class": "Distinct",
+      "arguments": {}
+    },
+    "limit": {
+      "class": "Limit",
+      "arguments": {}
+    },
+    "source_alias": {
+      "class": "TableAlias",
+      "arguments": {}
+    },
+    "eq": {
+      "class": "EQ",
+      "arguments": {}
+    },
+    "join": {
+      "class": "Join",
+      "arguments": {}
+    },
+    "group": {
+      "class": "Group",
+      "arguments": {}
+    },
+    "having": {
+      "class": "Having",
+      "arguments": {}
+    },
+    "subquery": {
+      "class": "Subquery",
+      "arguments": {}
+    },
+    "in": {
+      "class": "In",
+      "arguments": {}
+    },
+    "not": {
+      "class": "Not",
+      "arguments": {}
+    },
+    "lt": {
+      "class": "LT",
+      "arguments": {}
+    },
+    "intersect": {
+      "class": "Intersect",
+      "arguments": {}
+    },
+    "or": {
+      "class": "Or",
+      "arguments": {}
+    },
+    "union": {
+      "class": "Union",
+      "arguments": {}
+    },
+    "like": {
+      "class": "Like",
+      "arguments": {}
+    },
+    "and": {
+      "class": "And",
+      "arguments": {}
+    },
+    "gte": {
+      "class": "GTE",
+      "arguments": {}
+    },
+    "except": {
+      "class": "Except",
+      "arguments": {}
+    },
+    "between": {
+      "class": "Between",
+      "arguments": {}
+    },
+    "sub": {
+      "class": "Sub",
+      "arguments": {}
+    },
+    "boolean": {
+      "class": "Boolean",
+      "arguments": {}
+    },
+    "paren": {
+      "class": "Paren",
+      "arguments": {}
+    },
+    "lte": {
+      "class": "LTE",
+      "arguments": {}
+    },
+    "add": {
+      "class": "Add",
+      "arguments": {}
+    },
+    "neg": {
+      "class": "Neg",
+      "arguments": {}
+    }
+  },
+  "top_level_required": [
+    "version",
+    "dataset_id",
+    "semantic_version",
+    "request"
+  ],
+  "metric_resolution": "metric IDs resolve against semantic_configs/<db>.json metrics",
+  "node_grammar": "expression = {op: operator, ...arguments} | {metric: id, arguments: object}; arguments may contain nested expressions, arrays, and scalar values"
+}

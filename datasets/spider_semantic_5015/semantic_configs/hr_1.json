@@ -1,0 +1,448 @@
+{
+  "version": "1.0",
+  "dataset_id": "hr_1",
+  "dialect": "sqlite",
+  "domain_id": "enterprise_organization_and_hr",
+  "domain_label_zh": "企业组织与人力资源",
+  "topic_label_zh": "企业人力资源岗位部门与任职历史",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "regions",
+      "label": "regions",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "countries",
+      "label": "countries",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "departments",
+      "label": "departments",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "jobs",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "employees",
+      "label": "employees",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "job_history",
+      "label": "job history",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "locations",
+      "label": "locations",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "regions",
+      "column": "REGION_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "regions",
+      "column": "REGION_NAME",
+      "label": "region name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "countries",
+      "column": "COUNTRY_ID",
+      "label": "country id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "countries",
+      "column": "COUNTRY_NAME",
+      "label": "country name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "countries",
+      "column": "REGION_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "departments",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "departments",
+      "column": "DEPARTMENT_NAME",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "departments",
+      "column": "MANAGER_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "departments",
+      "column": "LOCATION_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "jobs",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "jobs",
+      "column": "JOB_TITLE",
+      "label": "job title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "jobs",
+      "column": "MIN_SALARY",
+      "label": "min salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "jobs",
+      "column": "MAX_SALARY",
+      "label": "max salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "employees",
+      "column": "EMPLOYEE_ID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "employees",
+      "column": "FIRST_NAME",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "employees",
+      "column": "LAST_NAME",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "employees",
+      "column": "EMAIL",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "employees",
+      "column": "PHONE_NUMBER",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "employees",
+      "column": "HIRE_DATE",
+      "label": "hire date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "employees",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "employees",
+      "column": "SALARY",
+      "label": "salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "employees",
+      "column": "COMMISSION_PCT",
+      "label": "commission pct",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "employees",
+      "column": "MANAGER_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "employees",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "job_history",
+      "column": "EMPLOYEE_ID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "job_history",
+      "column": "START_DATE",
+      "label": "start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "job_history",
+      "column": "END_DATE",
+      "label": "end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "job_history",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "job_history",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "locations",
+      "column": "LOCATION_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "locations",
+      "column": "STREET_ADDRESS",
+      "label": "street address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "locations",
+      "column": "POSTAL_CODE",
+      "label": "postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "locations",
+      "column": "CITY",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "locations",
+      "column": "STATE_PROVINCE",
+      "label": "state province",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "locations",
+      "column": "COUNTRY_ID",
+      "label": "country id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "countries.REGION_ID",
+      "to": "regions.REGION_ID"
+    },
+    {
+      "from": "employees.JOB_ID",
+      "to": "jobs.JOB_ID"
+    },
+    {
+      "from": "employees.DEPARTMENT_ID",
+      "to": "departments.DEPARTMENT_ID"
+    },
+    {
+      "from": "job_history.JOB_ID",
+      "to": "jobs.JOB_ID"
+    },
+    {
+      "from": "job_history.DEPARTMENT_ID",
+      "to": "departments.DEPARTMENT_ID"
+    },
+    {
+      "from": "job_history.EMPLOYEE_ID",
+      "to": "employees.EMPLOYEE_ID"
+    },
+    {
+      "from": "locations.COUNTRY_ID",
+      "to": "countries.COUNTRY_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

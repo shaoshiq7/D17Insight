@@ -1,0 +1,543 @@
+{
+  "db_id": "products_gen_characteristics",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Ref_Characteristic_Types",
+      "label": "reference characteristic types",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Ref_Colors",
+      "label": "reference colors",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Ref_Product_Categories",
+      "label": "reference product categories",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Characteristics",
+      "label": "characteristics",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "Product_Characteristics",
+      "label": "product characteristics",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Characteristic_Types",
+      "column": "characteristic_type_code",
+      "label": "characteristic type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Characteristic_Types",
+      "column": "characteristic_type_description",
+      "label": "characteristic type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Ref_Colors",
+      "column": "color_code",
+      "label": "color code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Ref_Colors",
+      "column": "color_description",
+      "label": "color description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Ref_Product_Categories",
+      "column": "product_category_code",
+      "label": "product category code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Ref_Product_Categories",
+      "column": "product_category_description",
+      "label": "product category description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Product_Categories",
+      "column": "unit_of_measure",
+      "label": "unit of measure",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Characteristics",
+      "column": "characteristic_id",
+      "label": "characteristic id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Characteristics",
+      "column": "characteristic_type_code",
+      "label": "characteristic type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Characteristics",
+      "column": "characteristic_data_type",
+      "label": "characteristic data type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Characteristics",
+      "column": "characteristic_name",
+      "label": "characteristic name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Characteristics",
+      "column": "other_characteristic_details",
+      "label": "other characteristic details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "Products",
+      "column": "color_code",
+      "label": "color code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Products",
+      "column": "product_category_code",
+      "label": "product category code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Products",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Products",
+      "column": "typical_buying_price",
+      "label": "typical buying price",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Products",
+      "column": "typical_selling_price",
+      "label": "typical selling price",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Products",
+      "column": "product_description",
+      "label": "product description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Products",
+      "column": "other_product_details",
+      "label": "other product details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Product_Characteristics",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Product_Characteristics",
+      "column": "characteristic_id",
+      "label": "characteristic id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Product_Characteristics",
+      "column": "product_characteristic_value",
+      "label": "product characteristic value",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Characteristics.characteristic_type_code",
+      "to": "Ref_Characteristic_Types.characteristic_type_code"
+    },
+    {
+      "from": "Products.color_code",
+      "to": "Ref_Colors.color_code"
+    },
+    {
+      "from": "Products.product_category_code",
+      "to": "Ref_Product_Categories.product_category_code"
+    },
+    {
+      "from": "Product_Characteristics.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Product_Characteristics.characteristic_id",
+      "to": "Characteristics.characteristic_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "characteristic type code"
+      ],
+      [
+        0,
+        "characteristic type description"
+      ],
+      [
+        1,
+        "color code"
+      ],
+      [
+        1,
+        "color description"
+      ],
+      [
+        2,
+        "product category code"
+      ],
+      [
+        2,
+        "product category description"
+      ],
+      [
+        2,
+        "unit of measure"
+      ],
+      [
+        3,
+        "characteristic id"
+      ],
+      [
+        3,
+        "characteristic type code"
+      ],
+      [
+        3,
+        "characteristic data type"
+      ],
+      [
+        3,
+        "characteristic name"
+      ],
+      [
+        3,
+        "other characteristic details"
+      ],
+      [
+        4,
+        "product id"
+      ],
+      [
+        4,
+        "color code"
+      ],
+      [
+        4,
+        "product category code"
+      ],
+      [
+        4,
+        "product name"
+      ],
+      [
+        4,
+        "typical buying price"
+      ],
+      [
+        4,
+        "typical selling price"
+      ],
+      [
+        4,
+        "product description"
+      ],
+      [
+        4,
+        "other product details"
+      ],
+      [
+        5,
+        "product id"
+      ],
+      [
+        5,
+        "characteristic id"
+      ],
+      [
+        5,
+        "product characteristic value"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "characteristic_type_code"
+      ],
+      [
+        0,
+        "characteristic_type_description"
+      ],
+      [
+        1,
+        "color_code"
+      ],
+      [
+        1,
+        "color_description"
+      ],
+      [
+        2,
+        "product_category_code"
+      ],
+      [
+        2,
+        "product_category_description"
+      ],
+      [
+        2,
+        "unit_of_measure"
+      ],
+      [
+        3,
+        "characteristic_id"
+      ],
+      [
+        3,
+        "characteristic_type_code"
+      ],
+      [
+        3,
+        "characteristic_data_type"
+      ],
+      [
+        3,
+        "characteristic_name"
+      ],
+      [
+        3,
+        "other_characteristic_details"
+      ],
+      [
+        4,
+        "product_id"
+      ],
+      [
+        4,
+        "color_code"
+      ],
+      [
+        4,
+        "product_category_code"
+      ],
+      [
+        4,
+        "product_name"
+      ],
+      [
+        4,
+        "typical_buying_price"
+      ],
+      [
+        4,
+        "typical_selling_price"
+      ],
+      [
+        4,
+        "product_description"
+      ],
+      [
+        4,
+        "other_product_details"
+      ],
+      [
+        5,
+        "product_id"
+      ],
+      [
+        5,
+        "characteristic_id"
+      ],
+      [
+        5,
+        "product_characteristic_value"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "products_gen_characteristics",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        15,
+        5
+      ],
+      [
+        21,
+        13
+      ],
+      [
+        22,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      8,
+      13
+    ],
+    "table_names": [
+      "reference characteristic types",
+      "reference colors",
+      "reference product categories",
+      "characteristics",
+      "products",
+      "product characteristics"
+    ],
+    "table_names_original": [
+      "Ref_Characteristic_Types",
+      "Ref_Colors",
+      "Ref_Product_Categories",
+      "Characteristics",
+      "Products",
+      "Product_Characteristics"
+    ]
+  }
+}

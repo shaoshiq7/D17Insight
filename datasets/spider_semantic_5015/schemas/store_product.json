@@ -1,0 +1,501 @@
+{
+  "db_id": "store_product",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "product",
+      "label": "product",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "store",
+      "label": "store",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "district",
+      "label": "district",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "store_product",
+      "label": "store product",
+      "field_ids": [
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "store_district",
+      "label": "store district",
+      "field_ids": [
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "product",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "product",
+      "column": "product",
+      "label": "product",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "product",
+      "column": "dimensions",
+      "label": "dimensions",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "product",
+      "column": "dpi",
+      "label": "dpi",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "product",
+      "column": "pages_per_minute_color",
+      "label": "pages per minute color",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "product",
+      "column": "max_page_size",
+      "label": "max page size",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "product",
+      "column": "interface",
+      "label": "interface",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "store",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "store",
+      "column": "Store_Name",
+      "label": "store name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "store",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "store",
+      "column": "Area_size",
+      "label": "area size",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "store",
+      "column": "Number_of_product_category",
+      "label": "number of product category",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "store",
+      "column": "Ranking",
+      "label": "ranking",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "district",
+      "column": "District_ID",
+      "label": "district id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "district",
+      "column": "District_name",
+      "label": "district name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "district",
+      "column": "Headquartered_City",
+      "label": "headquartered city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "district",
+      "column": "City_Population",
+      "label": "city population",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "district",
+      "column": "City_Area",
+      "label": "city area",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "store_product",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "store_product",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "store_district",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "store_district",
+      "column": "District_ID",
+      "label": "district id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "store_product.Store_ID",
+      "to": "store.Store_ID"
+    },
+    {
+      "from": "store_district.District_ID",
+      "to": "district.District_ID"
+    },
+    {
+      "from": "store_district.Store_ID",
+      "to": "store.Store_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product id"
+      ],
+      [
+        0,
+        "product"
+      ],
+      [
+        0,
+        "dimensions"
+      ],
+      [
+        0,
+        "dpi"
+      ],
+      [
+        0,
+        "pages per minute color"
+      ],
+      [
+        0,
+        "max page size"
+      ],
+      [
+        0,
+        "interface"
+      ],
+      [
+        1,
+        "store id"
+      ],
+      [
+        1,
+        "store name"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        1,
+        "area size"
+      ],
+      [
+        1,
+        "number of product category"
+      ],
+      [
+        1,
+        "ranking"
+      ],
+      [
+        2,
+        "district id"
+      ],
+      [
+        2,
+        "district name"
+      ],
+      [
+        2,
+        "headquartered city"
+      ],
+      [
+        2,
+        "city population"
+      ],
+      [
+        2,
+        "city area"
+      ],
+      [
+        3,
+        "store id"
+      ],
+      [
+        3,
+        "product id"
+      ],
+      [
+        4,
+        "store id"
+      ],
+      [
+        4,
+        "district id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product_id"
+      ],
+      [
+        0,
+        "product"
+      ],
+      [
+        0,
+        "dimensions"
+      ],
+      [
+        0,
+        "dpi"
+      ],
+      [
+        0,
+        "pages_per_minute_color"
+      ],
+      [
+        0,
+        "max_page_size"
+      ],
+      [
+        0,
+        "interface"
+      ],
+      [
+        1,
+        "Store_ID"
+      ],
+      [
+        1,
+        "Store_Name"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        1,
+        "Area_size"
+      ],
+      [
+        1,
+        "Number_of_product_category"
+      ],
+      [
+        1,
+        "Ranking"
+      ],
+      [
+        2,
+        "District_ID"
+      ],
+      [
+        2,
+        "District_name"
+      ],
+      [
+        2,
+        "Headquartered_City"
+      ],
+      [
+        2,
+        "City_Population"
+      ],
+      [
+        2,
+        "City_Area"
+      ],
+      [
+        3,
+        "Store_ID"
+      ],
+      [
+        3,
+        "Product_ID"
+      ],
+      [
+        4,
+        "Store_ID"
+      ],
+      [
+        4,
+        "District_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "store_product",
+    "foreign_keys": [
+      [
+        19,
+        8
+      ],
+      [
+        22,
+        14
+      ],
+      [
+        21,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      14,
+      19,
+      21
+    ],
+    "table_names": [
+      "product",
+      "store",
+      "district",
+      "store product",
+      "store district"
+    ],
+    "table_names_original": [
+      "product",
+      "store",
+      "district",
+      "store_product",
+      "store_district"
+    ]
+  }
+}

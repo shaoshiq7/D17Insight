@@ -1,0 +1,278 @@
+{
+  "db_id": "election_representative",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "election",
+      "label": "election",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "representative",
+      "label": "representative",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "election",
+      "column": "Election_ID",
+      "label": "election id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "election",
+      "column": "Representative_ID",
+      "label": "representative id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "election",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "election",
+      "column": "Votes",
+      "label": "votes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "election",
+      "column": "Vote_Percent",
+      "label": "vote percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "election",
+      "column": "Seats",
+      "label": "seats",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "election",
+      "column": "Place",
+      "label": "place",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "representative",
+      "column": "Representative_ID",
+      "label": "representative id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "representative",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "representative",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "representative",
+      "column": "Party",
+      "label": "party",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "representative",
+      "column": "Lifespan",
+      "label": "lifespan",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "election.Representative_ID",
+      "to": "representative.Representative_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "election id"
+      ],
+      [
+        0,
+        "representative id"
+      ],
+      [
+        0,
+        "date"
+      ],
+      [
+        0,
+        "votes"
+      ],
+      [
+        0,
+        "vote percent"
+      ],
+      [
+        0,
+        "seats"
+      ],
+      [
+        0,
+        "place"
+      ],
+      [
+        1,
+        "representative id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        1,
+        "party"
+      ],
+      [
+        1,
+        "lifespan"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Election_ID"
+      ],
+      [
+        0,
+        "Representative_ID"
+      ],
+      [
+        0,
+        "Date"
+      ],
+      [
+        0,
+        "Votes"
+      ],
+      [
+        0,
+        "Vote_Percent"
+      ],
+      [
+        0,
+        "Seats"
+      ],
+      [
+        0,
+        "Place"
+      ],
+      [
+        1,
+        "Representative_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "State"
+      ],
+      [
+        1,
+        "Party"
+      ],
+      [
+        1,
+        "Lifespan"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "election_representative",
+    "foreign_keys": [
+      [
+        2,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "election",
+      "representative"
+    ],
+    "table_names_original": [
+      "election",
+      "representative"
+    ]
+  }
+}

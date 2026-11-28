@@ -1,0 +1,505 @@
+{
+  "version": "1.0",
+  "dataset_id": "bike_1",
+  "dialect": "sqlite",
+  "domain_id": "ground_transport",
+  "domain_label_zh": "铁路与城市地面出行",
+  "topic_label_zh": "公共自行车站点行程与天气",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "station",
+      "label": "station",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "status",
+      "label": "status",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "trip",
+      "label": "trip",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "weather",
+      "label": "weather",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "station",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "station",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "station",
+      "column": "lat",
+      "label": "latitude",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "station",
+      "column": "long",
+      "label": "longitude",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "station",
+      "column": "dock_count",
+      "label": "dock count",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "station",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "station",
+      "column": "installation_date",
+      "label": "installation date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "status",
+      "column": "station_id",
+      "label": "station id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "status",
+      "column": "bikes_available",
+      "label": "bikes available",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "status",
+      "column": "docks_available",
+      "label": "docks available",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "status",
+      "column": "time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "trip",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "trip",
+      "column": "duration",
+      "label": "duration",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "trip",
+      "column": "start_date",
+      "label": "start date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "trip",
+      "column": "start_station_name",
+      "label": "start station name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "trip",
+      "column": "start_station_id",
+      "label": "start station id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "trip",
+      "column": "end_date",
+      "label": "end date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "trip",
+      "column": "end_station_name",
+      "label": "end station name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "trip",
+      "column": "end_station_id",
+      "label": "end station id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "trip",
+      "column": "bike_id",
+      "label": "bike id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "trip",
+      "column": "subscription_type",
+      "label": "subscription type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "trip",
+      "column": "zip_code",
+      "label": "zip code",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "weather",
+      "column": "date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "weather",
+      "column": "max_temperature_f",
+      "label": "max temperature f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "weather",
+      "column": "mean_temperature_f",
+      "label": "mean temperature f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "weather",
+      "column": "min_temperature_f",
+      "label": "min temperature f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "weather",
+      "column": "max_dew_point_f",
+      "label": "max dew point f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "weather",
+      "column": "mean_dew_point_f",
+      "label": "mean dew point f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "weather",
+      "column": "min_dew_point_f",
+      "label": "min dew point f",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "weather",
+      "column": "max_humidity",
+      "label": "max humidity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "weather",
+      "column": "mean_humidity",
+      "label": "mean humidity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "weather",
+      "column": "min_humidity",
+      "label": "min humidity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "weather",
+      "column": "max_sea_level_pressure_inches",
+      "label": "max sea level pressure inches",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "weather",
+      "column": "mean_sea_level_pressure_inches",
+      "label": "mean sea level pressure inches",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "weather",
+      "column": "min_sea_level_pressure_inches",
+      "label": "min sea level pressure inches",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "weather",
+      "column": "max_visibility_miles",
+      "label": "max visibility miles",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "weather",
+      "column": "mean_visibility_miles",
+      "label": "mean visibility miles",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "weather",
+      "column": "min_visibility_miles",
+      "label": "min visibility miles",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "weather",
+      "column": "max_wind_Speed_mph",
+      "label": "max wind speed mph",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "weather",
+      "column": "mean_wind_speed_mph",
+      "label": "mean wind speed mph",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "weather",
+      "column": "max_gust_speed_mph",
+      "label": "max gust speed mph",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "weather",
+      "column": "precipitation_inches",
+      "label": "precipitation inches",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "weather",
+      "column": "cloud_cover",
+      "label": "cloud cover",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "weather",
+      "column": "events",
+      "label": "events",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "weather",
+      "column": "wind_dir_degrees",
+      "label": "wind dir degrees",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "weather",
+      "column": "zip_code",
+      "label": "zip code",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "status.station_id",
+      "to": "station.id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

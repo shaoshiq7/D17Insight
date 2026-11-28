@@ -1,0 +1,277 @@
+{
+  "db_id": "browser_web",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Web_client_accelerator",
+      "label": "web client accelerator",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "browser",
+      "label": "browser",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "accelerator_compatible_browser",
+      "label": "accelerator compatible browser",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Web_client_accelerator",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Web_client_accelerator",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Web_client_accelerator",
+      "column": "Operating_system",
+      "label": "operating system",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Web_client_accelerator",
+      "column": "Client",
+      "label": "client",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Web_client_accelerator",
+      "column": "Connection",
+      "label": "connection",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "browser",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "browser",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "browser",
+      "column": "market_share",
+      "label": "market share",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "accelerator_compatible_browser",
+      "column": "accelerator_id",
+      "label": "accelerator id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "accelerator_compatible_browser",
+      "column": "browser_id",
+      "label": "browser id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "accelerator_compatible_browser",
+      "column": "compatible_since_year",
+      "label": "compatible since year",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "accelerator_compatible_browser.browser_id",
+      "to": "browser.id"
+    },
+    {
+      "from": "accelerator_compatible_browser.accelerator_id",
+      "to": "Web_client_accelerator.id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "operating system"
+      ],
+      [
+        0,
+        "client"
+      ],
+      [
+        0,
+        "connection"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "market share"
+      ],
+      [
+        2,
+        "accelerator id"
+      ],
+      [
+        2,
+        "browser id"
+      ],
+      [
+        2,
+        "compatible since year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "Operating_system"
+      ],
+      [
+        0,
+        "Client"
+      ],
+      [
+        0,
+        "Connection"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "market_share"
+      ],
+      [
+        2,
+        "accelerator_id"
+      ],
+      [
+        2,
+        "browser_id"
+      ],
+      [
+        2,
+        "compatible_since_year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "browser_web",
+    "foreign_keys": [
+      [
+        10,
+        6
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9
+    ],
+    "table_names": [
+      "web client accelerator",
+      "browser",
+      "accelerator compatible browser"
+    ],
+    "table_names_original": [
+      "Web_client_accelerator",
+      "browser",
+      "accelerator_compatible_browser"
+    ]
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "version": "1.0",
+  "dataset_id": "student_assessment",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学生课程出勤与资格考核",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "People",
+      "label": "people",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "Students",
+      "label": "students",
+      "field_ids": [
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Courses",
+      "label": "courses",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "People_Addresses",
+      "label": "people addresses",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "id": "Student_Course_Registrations",
+      "label": "student course registrations",
+      "field_ids": [
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Student_Course_Attendance",
+      "label": "student course attendance",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32"
+      ]
+    },
+    {
+      "id": "Candidates",
+      "label": "candidates",
+      "field_ids": [
+        "c33",
+        "c34"
+      ]
+    },
+    {
+      "id": "Candidate_Assessments",
+      "label": "candidate assessments",
+      "field_ids": [
+        "c35",
+        "c36",
+        "c37",
+        "c38"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "line_1",
+      "label": "line 1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Addresses",
+      "column": "line_2",
+      "label": "line 2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Addresses",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "People",
+      "column": "person_id",
+      "label": "person id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "People",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "People",
+      "column": "middle_name",
+      "label": "middle name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "People",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "People",
+      "column": "cell_mobile_number",
+      "label": "cell mobile number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "People",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "People",
+      "column": "login_name",
+      "label": "login name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "People",
+      "column": "password",
+      "label": "password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Students",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "Students",
+      "column": "student_details",
+      "label": "student details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Courses",
+      "column": "course_id",
+      "label": "course id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Courses",
+      "column": "course_name",
+      "label": "course name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Courses",
+      "column": "course_description",
+      "label": "course description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Courses",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "People_Addresses",
+      "column": "person_address_id",
+      "label": "person address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "People_Addresses",
+      "column": "person_id",
+      "label": "person id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "People_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "People_Addresses",
+      "column": "date_from",
+      "label": "date from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "People_Addresses",
+      "column": "date_to",
+      "label": "date to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Student_Course_Registrations",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "Student_Course_Registrations",
+      "column": "course_id",
+      "label": "course id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Student_Course_Registrations",
+      "column": "registration_date",
+      "label": "registration date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Student_Course_Attendance",
+      "column": "student_id",
+      "label": "student id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "Student_Course_Attendance",
+      "column": "course_id",
+      "label": "course id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Student_Course_Attendance",
+      "column": "date_of_attendance",
+      "label": "date of attendance",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Candidates",
+      "column": "candidate_id",
+      "label": "candidate id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c34",
+      "table": "Candidates",
+      "column": "candidate_details",
+      "label": "candidate details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Candidate_Assessments",
+      "column": "candidate_id",
+      "label": "candidate id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c36",
+      "table": "Candidate_Assessments",
+      "column": "qualification",
+      "label": "qualification",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Candidate_Assessments",
+      "column": "assessment_date",
+      "label": "assessment date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Candidate_Assessments",
+      "column": "asessment_outcome_code",
+      "label": "asessment outcome code",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Students.student_id",
+      "to": "People.person_id"
+    },
+    {
+      "from": "People_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "People_Addresses.person_id",
+      "to": "People.person_id"
+    },
+    {
+      "from": "Student_Course_Registrations.course_id",
+      "to": "Courses.course_id"
+    },
+    {
+      "from": "Student_Course_Registrations.student_id",
+      "to": "Students.student_id"
+    },
+    {
+      "from": "Student_Course_Attendance.student_id",
+      "to": "Student_Course_Registrations.student_id"
+    },
+    {
+      "from": "Student_Course_Attendance.course_id",
+      "to": "Student_Course_Registrations.course_id"
+    },
+    {
+      "from": "Candidates.candidate_id",
+      "to": "People.person_id"
+    },
+    {
+      "from": "Candidate_Assessments.candidate_id",
+      "to": "Candidates.candidate_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

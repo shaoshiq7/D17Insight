@@ -1,0 +1,546 @@
+{
+  "db_id": "swimming",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "swimmer",
+      "label": "swimmer",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "stadium",
+      "label": "stadium",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "event",
+      "label": "event",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "record",
+      "label": "record",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "swimmer",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "swimmer",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "swimmer",
+      "column": "Nationality",
+      "label": "nationality",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "swimmer",
+      "column": "meter_100",
+      "label": "meter 100",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "swimmer",
+      "column": "meter_200",
+      "label": "meter 200",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "swimmer",
+      "column": "meter_300",
+      "label": "meter 300",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "swimmer",
+      "column": "meter_400",
+      "label": "meter 400",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "swimmer",
+      "column": "meter_500",
+      "label": "meter 500",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "swimmer",
+      "column": "meter_600",
+      "label": "meter 600",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "swimmer",
+      "column": "meter_700",
+      "label": "meter 700",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "swimmer",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "stadium",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "stadium",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "stadium",
+      "column": "Capacity",
+      "label": "capacity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "stadium",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "stadium",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "stadium",
+      "column": "Opening_year",
+      "label": "opening year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "event",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "event",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "event",
+      "column": "Stadium_ID",
+      "label": "stadium id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "event",
+      "column": "Year",
+      "label": "year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "record",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "record",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "record",
+      "column": "Swimmer_ID",
+      "label": "swimmer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c25",
+      "table": "record",
+      "column": "Event_ID",
+      "label": "event id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "event.Stadium_ID",
+      "to": "stadium.ID"
+    },
+    {
+      "from": "record.Swimmer_ID",
+      "to": "swimmer.ID"
+    },
+    {
+      "from": "record.Event_ID",
+      "to": "event.ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "nationality"
+      ],
+      [
+        0,
+        "meter 100"
+      ],
+      [
+        0,
+        "meter 200"
+      ],
+      [
+        0,
+        "meter 300"
+      ],
+      [
+        0,
+        "meter 400"
+      ],
+      [
+        0,
+        "meter 500"
+      ],
+      [
+        0,
+        "meter 600"
+      ],
+      [
+        0,
+        "meter 700"
+      ],
+      [
+        0,
+        "time"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "capacity"
+      ],
+      [
+        1,
+        "city"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "opening year"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "stadium id"
+      ],
+      [
+        2,
+        "year"
+      ],
+      [
+        3,
+        "id"
+      ],
+      [
+        3,
+        "result"
+      ],
+      [
+        3,
+        "swimmer id"
+      ],
+      [
+        3,
+        "event id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "ID"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "Nationality"
+      ],
+      [
+        0,
+        "meter_100"
+      ],
+      [
+        0,
+        "meter_200"
+      ],
+      [
+        0,
+        "meter_300"
+      ],
+      [
+        0,
+        "meter_400"
+      ],
+      [
+        0,
+        "meter_500"
+      ],
+      [
+        0,
+        "meter_600"
+      ],
+      [
+        0,
+        "meter_700"
+      ],
+      [
+        0,
+        "Time"
+      ],
+      [
+        1,
+        "ID"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "Capacity"
+      ],
+      [
+        1,
+        "City"
+      ],
+      [
+        1,
+        "Country"
+      ],
+      [
+        1,
+        "Opening_year"
+      ],
+      [
+        2,
+        "ID"
+      ],
+      [
+        2,
+        "Name"
+      ],
+      [
+        2,
+        "Stadium_ID"
+      ],
+      [
+        2,
+        "Year"
+      ],
+      [
+        3,
+        "ID"
+      ],
+      [
+        3,
+        "Result"
+      ],
+      [
+        3,
+        "Swimmer_ID"
+      ],
+      [
+        3,
+        "Event_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "swimming",
+    "foreign_keys": [
+      [
+        20,
+        12
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        25,
+        18
+      ]
+    ],
+    "primary_keys": [
+      1,
+      12,
+      18,
+      24
+    ],
+    "table_names": [
+      "swimmer",
+      "stadium",
+      "event",
+      "record"
+    ],
+    "table_names_original": [
+      "swimmer",
+      "stadium",
+      "event",
+      "record"
+    ]
+  }
+}

@@ -1,0 +1,857 @@
+{
+  "version": "1.0",
+  "dataset_id": "hospital_1",
+  "dialect": "sqlite",
+  "domain_id": "healthcare_and_medicine",
+  "domain_label_zh": "医疗健康与药物作用",
+  "topic_label_zh": "医院医护排班患者诊疗与住院",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Physician",
+      "label": "physician",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Department",
+      "label": "department",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Affiliated_With",
+      "label": "affiliated with",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Procedures",
+      "label": "procedures",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Trained_In",
+      "label": "trained in",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Patient",
+      "label": "patient",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23"
+      ]
+    },
+    {
+      "id": "Nurse",
+      "label": "nurse",
+      "field_ids": [
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "id": "Appointment",
+      "label": "appointment",
+      "field_ids": [
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "Medication",
+      "label": "medication",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39"
+      ]
+    },
+    {
+      "id": "Prescribes",
+      "label": "prescribes",
+      "field_ids": [
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45"
+      ]
+    },
+    {
+      "id": "Block",
+      "label": "block",
+      "field_ids": [
+        "c46",
+        "c47"
+      ]
+    },
+    {
+      "id": "Room",
+      "label": "room",
+      "field_ids": [
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52"
+      ]
+    },
+    {
+      "id": "On_Call",
+      "label": "on call",
+      "field_ids": [
+        "c53",
+        "c54",
+        "c55",
+        "c56",
+        "c57"
+      ]
+    },
+    {
+      "id": "Stay",
+      "label": "stay",
+      "field_ids": [
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62"
+      ]
+    },
+    {
+      "id": "Undergoes",
+      "label": "undergoes",
+      "field_ids": [
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c67",
+        "c68"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Physician",
+      "column": "EmployeeID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Physician",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Physician",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Physician",
+      "column": "SSN",
+      "label": "ssn",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Department",
+      "column": "DepartmentID",
+      "label": "departmentid",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Department",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Department",
+      "column": "Head",
+      "label": "head",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Affiliated_With",
+      "column": "Physician",
+      "label": "physician",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Affiliated_With",
+      "column": "Department",
+      "label": "department",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Affiliated_With",
+      "column": "PrimaryAffiliation",
+      "label": "primary affiliation",
+      "type": "boolean",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Procedures",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Procedures",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Procedures",
+      "column": "Cost",
+      "label": "cost",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Trained_In",
+      "column": "Physician",
+      "label": "physician",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Trained_In",
+      "column": "Treatment",
+      "label": "treatment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Trained_In",
+      "column": "CertificationDate",
+      "label": "certification date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Trained_In",
+      "column": "CertificationExpires",
+      "label": "certification expires",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Patient",
+      "column": "SSN",
+      "label": "ssn",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Patient",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Patient",
+      "column": "Address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Patient",
+      "column": "Phone",
+      "label": "phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Patient",
+      "column": "InsuranceID",
+      "label": "insurance id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Patient",
+      "column": "PCP",
+      "label": "pcp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Nurse",
+      "column": "EmployeeID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c25",
+      "table": "Nurse",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Nurse",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Nurse",
+      "column": "Registered",
+      "label": "registered",
+      "type": "boolean",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Nurse",
+      "column": "SSN",
+      "label": "ssn",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Appointment",
+      "column": "AppointmentID",
+      "label": "appointment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c30",
+      "table": "Appointment",
+      "column": "Patient",
+      "label": "patient",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Appointment",
+      "column": "PrepNurse",
+      "label": "prep nurse",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Appointment",
+      "column": "Physician",
+      "label": "physician",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Appointment",
+      "column": "Start",
+      "label": "start",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Appointment",
+      "column": "End",
+      "label": "end",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Appointment",
+      "column": "ExaminationRoom",
+      "label": "examination room",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Medication",
+      "column": "Code",
+      "label": "code",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c37",
+      "table": "Medication",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Medication",
+      "column": "Brand",
+      "label": "brand",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Medication",
+      "column": "Description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Prescribes",
+      "column": "Physician",
+      "label": "physician",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c41",
+      "table": "Prescribes",
+      "column": "Patient",
+      "label": "patient",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "Prescribes",
+      "column": "Medication",
+      "label": "medication",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Prescribes",
+      "column": "Date",
+      "label": "date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Prescribes",
+      "column": "Appointment",
+      "label": "appointment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Prescribes",
+      "column": "Dose",
+      "label": "dose",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Block",
+      "column": "BlockFloor",
+      "label": "block floor",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c47",
+      "table": "Block",
+      "column": "BlockCode",
+      "label": "block code",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "Room",
+      "column": "RoomNumber",
+      "label": "roomnumber",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c49",
+      "table": "Room",
+      "column": "RoomType",
+      "label": "room type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Room",
+      "column": "BlockFloor",
+      "label": "block floor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Room",
+      "column": "BlockCode",
+      "label": "block code",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Room",
+      "column": "Unavailable",
+      "label": "unavailable",
+      "type": "boolean",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "On_Call",
+      "column": "Nurse",
+      "label": "nurse",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c54",
+      "table": "On_Call",
+      "column": "BlockFloor",
+      "label": "block floor",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "On_Call",
+      "column": "BlockCode",
+      "label": "block code",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "On_Call",
+      "column": "OnCallStart",
+      "label": "oncall start",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "On_Call",
+      "column": "OnCallEnd",
+      "label": "oncall end",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "Stay",
+      "column": "StayID",
+      "label": "stay id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c59",
+      "table": "Stay",
+      "column": "Patient",
+      "label": "patient",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "Stay",
+      "column": "Room",
+      "label": "room",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "Stay",
+      "column": "StayStart",
+      "label": "stay start",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "Stay",
+      "column": "StayEnd",
+      "label": "stay end",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "Undergoes",
+      "column": "Patient",
+      "label": "patient",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c64",
+      "table": "Undergoes",
+      "column": "Procedures",
+      "label": "procedures",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c65",
+      "table": "Undergoes",
+      "column": "Stay",
+      "label": "stay",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c66",
+      "table": "Undergoes",
+      "column": "DateUndergoes",
+      "label": "date undergoes",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c67",
+      "table": "Undergoes",
+      "column": "Physician",
+      "label": "physician",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c68",
+      "table": "Undergoes",
+      "column": "AssistingNurse",
+      "label": "assisting nurse",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Department.Head",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Affiliated_With.Department",
+      "to": "Department.DepartmentID"
+    },
+    {
+      "from": "Affiliated_With.Physician",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Trained_In.Treatment",
+      "to": "Procedures.Code"
+    },
+    {
+      "from": "Trained_In.Physician",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Patient.PCP",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Appointment.Physician",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Appointment.PrepNurse",
+      "to": "Nurse.EmployeeID"
+    },
+    {
+      "from": "Appointment.Patient",
+      "to": "Patient.SSN"
+    },
+    {
+      "from": "Prescribes.Appointment",
+      "to": "Appointment.AppointmentID"
+    },
+    {
+      "from": "Prescribes.Medication",
+      "to": "Medication.Code"
+    },
+    {
+      "from": "Prescribes.Patient",
+      "to": "Patient.SSN"
+    },
+    {
+      "from": "Prescribes.Physician",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Room.BlockFloor",
+      "to": "Block.BlockFloor"
+    },
+    {
+      "from": "Room.BlockCode",
+      "to": "Block.BlockCode"
+    },
+    {
+      "from": "On_Call.BlockFloor",
+      "to": "Block.BlockFloor"
+    },
+    {
+      "from": "On_Call.BlockCode",
+      "to": "Block.BlockCode"
+    },
+    {
+      "from": "On_Call.Nurse",
+      "to": "Nurse.EmployeeID"
+    },
+    {
+      "from": "Stay.Room",
+      "to": "Room.RoomNumber"
+    },
+    {
+      "from": "Stay.Patient",
+      "to": "Patient.SSN"
+    },
+    {
+      "from": "Undergoes.AssistingNurse",
+      "to": "Nurse.EmployeeID"
+    },
+    {
+      "from": "Undergoes.Physician",
+      "to": "Physician.EmployeeID"
+    },
+    {
+      "from": "Undergoes.Stay",
+      "to": "Stay.StayID"
+    },
+    {
+      "from": "Undergoes.Procedures",
+      "to": "Procedures.Code"
+    },
+    {
+      "from": "Undergoes.Patient",
+      "to": "Patient.SSN"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "version": "1.0",
+  "dataset_id": "entertainment_awards",
+  "dialect": "sqlite",
+  "domain_id": "arts_exhibitions_and_publishing",
+  "domain_label_zh": "文化出版与艺术展览",
+  "topic_label_zh": "艺术节作品提名与奖项",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "festival_detail",
+      "label": "festival detail",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "artwork",
+      "label": "artwork",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "nomination",
+      "label": "nomination",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "festival_detail",
+      "column": "Festival_ID",
+      "label": "festival id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "festival_detail",
+      "column": "Festival_Name",
+      "label": "festival name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "festival_detail",
+      "column": "Chair_Name",
+      "label": "chair name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "festival_detail",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "festival_detail",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "festival_detail",
+      "column": "Num_of_Audience",
+      "label": "num of audience",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "artwork",
+      "column": "Artwork_ID",
+      "label": "artwork id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "artwork",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "artwork",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "nomination",
+      "column": "Artwork_ID",
+      "label": "artwork id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "nomination",
+      "column": "Festival_ID",
+      "label": "festival id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "nomination",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "nomination.Festival_ID",
+      "to": "festival_detail.Festival_ID"
+    },
+    {
+      "from": "nomination.Artwork_ID",
+      "to": "artwork.Artwork_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

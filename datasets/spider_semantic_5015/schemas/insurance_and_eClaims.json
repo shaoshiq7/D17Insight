@@ -1,0 +1,687 @@
+{
+  "db_id": "insurance_and_eClaims",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Policies",
+      "label": "policies",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "Claim_Headers",
+      "label": "claim headers",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Claims_Documents",
+      "label": "claims documents",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "Claims_Processing_Stages",
+      "label": "claims processing stages",
+      "field_ids": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Claims_Processing",
+      "label": "claims processing",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "Customer_Details",
+      "label": "customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Staff",
+      "column": "Staff_ID",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Staff",
+      "column": "Staff_Details",
+      "label": "staff details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Policies",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Policies",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Policies",
+      "column": "Policy_Type_Code",
+      "label": "policy type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Policies",
+      "column": "Start_Date",
+      "label": "start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Policies",
+      "column": "End_Date",
+      "label": "end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Claim_Headers",
+      "column": "Claim_Header_ID",
+      "label": "claim header id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "Claim_Headers",
+      "column": "Claim_Status_Code",
+      "label": "claim status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Claim_Headers",
+      "column": "Claim_Type_Code",
+      "label": "claim type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Claim_Headers",
+      "column": "Policy_ID",
+      "label": "policy id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Claim_Headers",
+      "column": "Date_of_Claim",
+      "label": "date of claim",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Claim_Headers",
+      "column": "Date_of_Settlement",
+      "label": "date of settlement",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Claim_Headers",
+      "column": "Amount_Claimed",
+      "label": "amount claimed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Claim_Headers",
+      "column": "Amount_Piad",
+      "label": "amount piad",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Claims_Documents",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Claims_Documents",
+      "column": "Document_Type_Code",
+      "label": "document type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Claims_Documents",
+      "column": "Created_by_Staff_ID",
+      "label": "created by staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Claims_Documents",
+      "column": "Created_Date",
+      "label": "created date",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Stage_ID",
+      "label": "claim stage id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c23",
+      "table": "Claims_Processing_Stages",
+      "column": "Next_Claim_Stage_ID",
+      "label": "next claim stage id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Status_Name",
+      "label": "claim status name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Claims_Processing_Stages",
+      "column": "Claim_Status_Description",
+      "label": "claim status description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Claims_Processing",
+      "column": "Claim_Processing_ID",
+      "label": "claim processing id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Claims_Processing",
+      "column": "Claim_ID",
+      "label": "claim id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Claims_Processing",
+      "column": "Claim_Outcome_Code",
+      "label": "claim outcome code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Claims_Processing",
+      "column": "Claim_Stage_ID",
+      "label": "claim stage id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Claims_Processing",
+      "column": "Staff_ID",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Policies.Customer_ID",
+      "to": "Customers.Customer_ID"
+    },
+    {
+      "from": "Claim_Headers.Policy_ID",
+      "to": "Policies.Policy_ID"
+    },
+    {
+      "from": "Claims_Documents.Created_by_Staff_ID",
+      "to": "Staff.Staff_ID"
+    },
+    {
+      "from": "Claims_Documents.Claim_ID",
+      "to": "Claim_Headers.Claim_Header_ID"
+    },
+    {
+      "from": "Claims_Processing.Staff_ID",
+      "to": "Staff.Staff_ID"
+    },
+    {
+      "from": "Claims_Processing.Claim_ID",
+      "to": "Claim_Headers.Claim_Header_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "customer details"
+      ],
+      [
+        1,
+        "staff id"
+      ],
+      [
+        1,
+        "staff details"
+      ],
+      [
+        2,
+        "policy id"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "policy type code"
+      ],
+      [
+        2,
+        "start date"
+      ],
+      [
+        2,
+        "end date"
+      ],
+      [
+        3,
+        "claim header id"
+      ],
+      [
+        3,
+        "claim status code"
+      ],
+      [
+        3,
+        "claim type code"
+      ],
+      [
+        3,
+        "policy id"
+      ],
+      [
+        3,
+        "date of claim"
+      ],
+      [
+        3,
+        "date of settlement"
+      ],
+      [
+        3,
+        "amount claimed"
+      ],
+      [
+        3,
+        "amount piad"
+      ],
+      [
+        4,
+        "claim id"
+      ],
+      [
+        4,
+        "document type code"
+      ],
+      [
+        4,
+        "created by staff id"
+      ],
+      [
+        4,
+        "created date"
+      ],
+      [
+        5,
+        "claim stage id"
+      ],
+      [
+        5,
+        "next claim stage id"
+      ],
+      [
+        5,
+        "claim status name"
+      ],
+      [
+        5,
+        "claim status description"
+      ],
+      [
+        6,
+        "claim processing id"
+      ],
+      [
+        6,
+        "claim id"
+      ],
+      [
+        6,
+        "claim outcome code"
+      ],
+      [
+        6,
+        "claim stage id"
+      ],
+      [
+        6,
+        "staff id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Customer_ID"
+      ],
+      [
+        0,
+        "Customer_Details"
+      ],
+      [
+        1,
+        "Staff_ID"
+      ],
+      [
+        1,
+        "Staff_Details"
+      ],
+      [
+        2,
+        "Policy_ID"
+      ],
+      [
+        2,
+        "Customer_ID"
+      ],
+      [
+        2,
+        "Policy_Type_Code"
+      ],
+      [
+        2,
+        "Start_Date"
+      ],
+      [
+        2,
+        "End_Date"
+      ],
+      [
+        3,
+        "Claim_Header_ID"
+      ],
+      [
+        3,
+        "Claim_Status_Code"
+      ],
+      [
+        3,
+        "Claim_Type_Code"
+      ],
+      [
+        3,
+        "Policy_ID"
+      ],
+      [
+        3,
+        "Date_of_Claim"
+      ],
+      [
+        3,
+        "Date_of_Settlement"
+      ],
+      [
+        3,
+        "Amount_Claimed"
+      ],
+      [
+        3,
+        "Amount_Piad"
+      ],
+      [
+        4,
+        "Claim_ID"
+      ],
+      [
+        4,
+        "Document_Type_Code"
+      ],
+      [
+        4,
+        "Created_by_Staff_ID"
+      ],
+      [
+        4,
+        "Created_Date"
+      ],
+      [
+        5,
+        "Claim_Stage_ID"
+      ],
+      [
+        5,
+        "Next_Claim_Stage_ID"
+      ],
+      [
+        5,
+        "Claim_Status_Name"
+      ],
+      [
+        5,
+        "Claim_Status_Description"
+      ],
+      [
+        6,
+        "Claim_Processing_ID"
+      ],
+      [
+        6,
+        "Claim_ID"
+      ],
+      [
+        6,
+        "Claim_Outcome_Code"
+      ],
+      [
+        6,
+        "Claim_Stage_ID"
+      ],
+      [
+        6,
+        "Staff_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "number",
+      "text",
+      "text",
+      "number",
+      "time",
+      "time",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "insurance_and_eClaims",
+    "foreign_keys": [
+      [
+        6,
+        1
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        18,
+        10
+      ],
+      [
+        30,
+        3
+      ],
+      [
+        27,
+        10
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      10,
+      18,
+      22,
+      26
+    ],
+    "table_names": [
+      "customers",
+      "staff",
+      "policies",
+      "claim headers",
+      "claims documents",
+      "claims processing stages",
+      "claims processing"
+    ],
+    "table_names_original": [
+      "Customers",
+      "Staff",
+      "Policies",
+      "Claim_Headers",
+      "Claims_Documents",
+      "Claims_Processing_Stages",
+      "Claims_Processing"
+    ]
+  }
+}

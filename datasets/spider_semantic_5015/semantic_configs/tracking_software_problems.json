@@ -1,0 +1,363 @@
+{
+  "version": "1.0",
+  "dataset_id": "tracking_software_problems",
+  "dialect": "sqlite",
+  "domain_id": "software_and_electronics",
+  "domain_label_zh": "软件与电子产品技术",
+  "topic_label_zh": "软件产品问题分类与处理状态",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Problem_Category_Codes",
+      "label": "problem category codes",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Problem_Log",
+      "label": "problem log",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Problem_Status_Codes",
+      "label": "problem status codes",
+      "field_ids": [
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "Product",
+      "label": "product",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "Problems",
+      "label": "problems",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Problem_Category_Codes",
+      "column": "problem_category_code",
+      "label": "problem category code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Problem_Category_Codes",
+      "column": "problem_category_description",
+      "label": "problem category description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Problem_Log",
+      "column": "problem_log_id",
+      "label": "problem log id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Problem_Log",
+      "column": "assigned_to_staff_id",
+      "label": "assigned to staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Problem_Log",
+      "column": "problem_id",
+      "label": "problem id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Problem_Log",
+      "column": "problem_category_code",
+      "label": "problem category code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Problem_Log",
+      "column": "problem_status_code",
+      "label": "problem status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Problem_Log",
+      "column": "log_entry_date",
+      "label": "log entry date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Problem_Log",
+      "column": "log_entry_description",
+      "label": "log entry description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Problem_Log",
+      "column": "log_entry_fix",
+      "label": "log entry fix",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Problem_Log",
+      "column": "other_log_details",
+      "label": "other log details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Problem_Status_Codes",
+      "column": "problem_status_code",
+      "label": "problem status code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Problem_Status_Codes",
+      "column": "problem_status_description",
+      "label": "problem status description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Product",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "Product",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Product",
+      "column": "product_details",
+      "label": "product details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Staff",
+      "column": "staff_first_name",
+      "label": "staff first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Staff",
+      "column": "staff_last_name",
+      "label": "staff last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Staff",
+      "column": "other_staff_details",
+      "label": "other staff details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Problems",
+      "column": "problem_id",
+      "label": "problem id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "Problems",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Problems",
+      "column": "closure_authorised_by_staff_id",
+      "label": "closure authorised by staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Problems",
+      "column": "reported_by_staff_id",
+      "label": "reported by staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Problems",
+      "column": "date_problem_reported",
+      "label": "date problem reported",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Problems",
+      "column": "date_problem_closed",
+      "label": "date problem closed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Problems",
+      "column": "problem_description",
+      "label": "problem description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Problems",
+      "column": "other_problem_details",
+      "label": "other problem details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Problem_Log.problem_status_code",
+      "to": "Problem_Status_Codes.problem_status_code"
+    },
+    {
+      "from": "Problem_Log.problem_id",
+      "to": "Problems.problem_id"
+    },
+    {
+      "from": "Problem_Log.assigned_to_staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Problem_Log.problem_category_code",
+      "to": "Problem_Category_Codes.problem_category_code"
+    },
+    {
+      "from": "Problems.reported_by_staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Problems.product_id",
+      "to": "Product.product_id"
+    },
+    {
+      "from": "Problems.closure_authorised_by_staff_id",
+      "to": "Staff.staff_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "db_id": "small_bank_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "ACCOUNTS",
+      "label": "accounts",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "SAVINGS",
+      "label": "savings",
+      "field_ids": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "CHECKING",
+      "label": "checking",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "ACCOUNTS",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "ACCOUNTS",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "SAVINGS",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "SAVINGS",
+      "column": "balance",
+      "label": "balance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "CHECKING",
+      "column": "custid",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "CHECKING",
+      "column": "balance",
+      "label": "balance",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "SAVINGS.custid",
+      "to": "ACCOUNTS.custid"
+    },
+    {
+      "from": "CHECKING.custid",
+      "to": "ACCOUNTS.custid"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "balance"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "balance"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "custid"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        1,
+        "custid"
+      ],
+      [
+        1,
+        "balance"
+      ],
+      [
+        2,
+        "custid"
+      ],
+      [
+        2,
+        "balance"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "small_bank_1",
+    "foreign_keys": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5
+    ],
+    "table_names": [
+      "accounts",
+      "savings",
+      "checking"
+    ],
+    "table_names_original": [
+      "ACCOUNTS",
+      "SAVINGS",
+      "CHECKING"
+    ]
+  }
+}

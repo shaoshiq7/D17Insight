@@ -1,0 +1,1981 @@
+{
+  "db_id": "formula_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "circuits",
+      "label": "circuits",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "races",
+      "label": "races",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "drivers",
+      "label": "drivers",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "id": "status",
+      "label": "status",
+      "field_ids": [
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "id": "seasons",
+      "label": "seasons",
+      "field_ids": [
+        "c29",
+        "c30"
+      ]
+    },
+    {
+      "id": "constructors",
+      "label": "constructors",
+      "field_ids": [
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "constructorStandings",
+      "label": "constructor standings",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42"
+      ]
+    },
+    {
+      "id": "results",
+      "label": "results",
+      "field_ids": [
+        "c43",
+        "c44",
+        "c45",
+        "c46",
+        "c47",
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60"
+      ]
+    },
+    {
+      "id": "driverStandings",
+      "label": "driver standings",
+      "field_ids": [
+        "c61",
+        "c62",
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c67"
+      ]
+    },
+    {
+      "id": "constructorResults",
+      "label": "constructor results",
+      "field_ids": [
+        "c68",
+        "c69",
+        "c70",
+        "c71",
+        "c72"
+      ]
+    },
+    {
+      "id": "qualifying",
+      "label": "qualifying",
+      "field_ids": [
+        "c73",
+        "c74",
+        "c75",
+        "c76",
+        "c77",
+        "c78",
+        "c79",
+        "c80",
+        "c81"
+      ]
+    },
+    {
+      "id": "pitStops",
+      "label": "pit stops",
+      "field_ids": [
+        "c82",
+        "c83",
+        "c84",
+        "c85",
+        "c86",
+        "c87",
+        "c88"
+      ]
+    },
+    {
+      "id": "lapTimes",
+      "label": "lap times",
+      "field_ids": [
+        "c89",
+        "c90",
+        "c91",
+        "c92",
+        "c93",
+        "c94"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "circuits",
+      "column": "circuitId",
+      "label": "circuit id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "circuits",
+      "column": "circuitRef",
+      "label": "circuit reference",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "circuits",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "circuits",
+      "column": "location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "circuits",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "circuits",
+      "column": "lat",
+      "label": "latitude",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "circuits",
+      "column": "lng",
+      "label": "longitude",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "circuits",
+      "column": "alt",
+      "label": "altitude",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "circuits",
+      "column": "url",
+      "label": "url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "races",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "races",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "races",
+      "column": "round",
+      "label": "round",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "races",
+      "column": "circuitId",
+      "label": "circuit id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "races",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "races",
+      "column": "date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "races",
+      "column": "time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "races",
+      "column": "url",
+      "label": "url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "drivers",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "drivers",
+      "column": "driverRef",
+      "label": "driver reference",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "drivers",
+      "column": "number",
+      "label": "number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "drivers",
+      "column": "code",
+      "label": "code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "drivers",
+      "column": "forename",
+      "label": "forename",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "drivers",
+      "column": "surname",
+      "label": "surname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "drivers",
+      "column": "dob",
+      "label": "dob",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "drivers",
+      "column": "nationality",
+      "label": "nationality",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "drivers",
+      "column": "url",
+      "label": "url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "status",
+      "column": "statusId",
+      "label": "status id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "status",
+      "column": "status",
+      "label": "status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "seasons",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c30",
+      "table": "seasons",
+      "column": "url",
+      "label": "url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "constructors",
+      "column": "constructorId",
+      "label": "constructor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c32",
+      "table": "constructors",
+      "column": "constructorRef",
+      "label": "constructor reference",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "constructors",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "constructors",
+      "column": "nationality",
+      "label": "nationality",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "constructors",
+      "column": "url",
+      "label": "url",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "constructorStandings",
+      "column": "constructorStandingsId",
+      "label": "constructor standings id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c37",
+      "table": "constructorStandings",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "constructorStandings",
+      "column": "constructorId",
+      "label": "constructor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "constructorStandings",
+      "column": "points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "constructorStandings",
+      "column": "position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "constructorStandings",
+      "column": "positionText",
+      "label": "position text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "constructorStandings",
+      "column": "wins",
+      "label": "wins",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "results",
+      "column": "resultId",
+      "label": "result id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c44",
+      "table": "results",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "results",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "results",
+      "column": "constructorId",
+      "label": "constructor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "results",
+      "column": "number",
+      "label": "number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "results",
+      "column": "grid",
+      "label": "grid",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "results",
+      "column": "position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "results",
+      "column": "positionText",
+      "label": "position text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "results",
+      "column": "positionOrder",
+      "label": "position order",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "results",
+      "column": "points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "results",
+      "column": "laps",
+      "label": "laps",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "results",
+      "column": "time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "results",
+      "column": "milliseconds",
+      "label": "milliseconds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "results",
+      "column": "fastestLap",
+      "label": "fastest lap",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "results",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "results",
+      "column": "fastestLapTime",
+      "label": "fastest lap time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "results",
+      "column": "fastestLapSpeed",
+      "label": "fastest lap speed",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "results",
+      "column": "statusId",
+      "label": "status id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "driverStandings",
+      "column": "driverStandingsId",
+      "label": "driver standings id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c62",
+      "table": "driverStandings",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "driverStandings",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "driverStandings",
+      "column": "points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c65",
+      "table": "driverStandings",
+      "column": "position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c66",
+      "table": "driverStandings",
+      "column": "positionText",
+      "label": "position text",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c67",
+      "table": "driverStandings",
+      "column": "wins",
+      "label": "wins",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c68",
+      "table": "constructorResults",
+      "column": "constructorResultsId",
+      "label": "constructor results id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c69",
+      "table": "constructorResults",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c70",
+      "table": "constructorResults",
+      "column": "constructorId",
+      "label": "constructor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c71",
+      "table": "constructorResults",
+      "column": "points",
+      "label": "points",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c72",
+      "table": "constructorResults",
+      "column": "status",
+      "label": "status",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c73",
+      "table": "qualifying",
+      "column": "qualifyId",
+      "label": "qualify id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c74",
+      "table": "qualifying",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c75",
+      "table": "qualifying",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c76",
+      "table": "qualifying",
+      "column": "constructorId",
+      "label": "constructor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c77",
+      "table": "qualifying",
+      "column": "number",
+      "label": "number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c78",
+      "table": "qualifying",
+      "column": "position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c79",
+      "table": "qualifying",
+      "column": "q1",
+      "label": "q1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c80",
+      "table": "qualifying",
+      "column": "q2",
+      "label": "q2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c81",
+      "table": "qualifying",
+      "column": "q3",
+      "label": "q3",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c82",
+      "table": "pitStops",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c83",
+      "table": "pitStops",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c84",
+      "table": "pitStops",
+      "column": "stop",
+      "label": "stop",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c85",
+      "table": "pitStops",
+      "column": "lap",
+      "label": "lap",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c86",
+      "table": "pitStops",
+      "column": "time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c87",
+      "table": "pitStops",
+      "column": "duration",
+      "label": "duration",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c88",
+      "table": "pitStops",
+      "column": "milliseconds",
+      "label": "milliseconds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c89",
+      "table": "lapTimes",
+      "column": "raceId",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c90",
+      "table": "lapTimes",
+      "column": "driverId",
+      "label": "driver id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c91",
+      "table": "lapTimes",
+      "column": "lap",
+      "label": "lap",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c92",
+      "table": "lapTimes",
+      "column": "position",
+      "label": "position",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c93",
+      "table": "lapTimes",
+      "column": "time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c94",
+      "table": "lapTimes",
+      "column": "milliseconds",
+      "label": "milliseconds",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "races.circuitId",
+      "to": "circuits.circuitId"
+    },
+    {
+      "from": "constructorStandings.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "constructorStandings.constructorId",
+      "to": "constructors.constructorId"
+    },
+    {
+      "from": "results.driverId",
+      "to": "drivers.driverId"
+    },
+    {
+      "from": "results.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "results.constructorId",
+      "to": "constructors.constructorId"
+    },
+    {
+      "from": "driverStandings.driverId",
+      "to": "drivers.driverId"
+    },
+    {
+      "from": "driverStandings.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "constructorResults.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "constructorResults.constructorId",
+      "to": "constructors.constructorId"
+    },
+    {
+      "from": "qualifying.driverId",
+      "to": "drivers.driverId"
+    },
+    {
+      "from": "qualifying.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "qualifying.constructorId",
+      "to": "constructors.constructorId"
+    },
+    {
+      "from": "pitStops.driverId",
+      "to": "drivers.driverId"
+    },
+    {
+      "from": "pitStops.raceId",
+      "to": "races.raceId"
+    },
+    {
+      "from": "lapTimes.driverId",
+      "to": "drivers.driverId"
+    },
+    {
+      "from": "lapTimes.raceId",
+      "to": "races.raceId"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "circuit id"
+      ],
+      [
+        0,
+        "circuit reference"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "latitude"
+      ],
+      [
+        0,
+        "longitude"
+      ],
+      [
+        0,
+        "altitude"
+      ],
+      [
+        0,
+        "url"
+      ],
+      [
+        1,
+        "race id"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "round"
+      ],
+      [
+        1,
+        "circuit id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "date"
+      ],
+      [
+        1,
+        "time"
+      ],
+      [
+        1,
+        "url"
+      ],
+      [
+        2,
+        "driver id"
+      ],
+      [
+        2,
+        "driver reference"
+      ],
+      [
+        2,
+        "number"
+      ],
+      [
+        2,
+        "code"
+      ],
+      [
+        2,
+        "forename"
+      ],
+      [
+        2,
+        "surname"
+      ],
+      [
+        2,
+        "dob"
+      ],
+      [
+        2,
+        "nationality"
+      ],
+      [
+        2,
+        "url"
+      ],
+      [
+        3,
+        "status id"
+      ],
+      [
+        3,
+        "status"
+      ],
+      [
+        4,
+        "year"
+      ],
+      [
+        4,
+        "url"
+      ],
+      [
+        5,
+        "constructor id"
+      ],
+      [
+        5,
+        "constructor reference"
+      ],
+      [
+        5,
+        "name"
+      ],
+      [
+        5,
+        "nationality"
+      ],
+      [
+        5,
+        "url"
+      ],
+      [
+        6,
+        "constructor standings id"
+      ],
+      [
+        6,
+        "race id"
+      ],
+      [
+        6,
+        "constructor id"
+      ],
+      [
+        6,
+        "points"
+      ],
+      [
+        6,
+        "position"
+      ],
+      [
+        6,
+        "position text"
+      ],
+      [
+        6,
+        "wins"
+      ],
+      [
+        7,
+        "result id"
+      ],
+      [
+        7,
+        "race id"
+      ],
+      [
+        7,
+        "driver id"
+      ],
+      [
+        7,
+        "constructor id"
+      ],
+      [
+        7,
+        "number"
+      ],
+      [
+        7,
+        "grid"
+      ],
+      [
+        7,
+        "position"
+      ],
+      [
+        7,
+        "position text"
+      ],
+      [
+        7,
+        "position order"
+      ],
+      [
+        7,
+        "points"
+      ],
+      [
+        7,
+        "laps"
+      ],
+      [
+        7,
+        "time"
+      ],
+      [
+        7,
+        "milliseconds"
+      ],
+      [
+        7,
+        "fastest lap"
+      ],
+      [
+        7,
+        "rank"
+      ],
+      [
+        7,
+        "fastest lap time"
+      ],
+      [
+        7,
+        "fastest lap speed"
+      ],
+      [
+        7,
+        "status id"
+      ],
+      [
+        8,
+        "driver standings id"
+      ],
+      [
+        8,
+        "race id"
+      ],
+      [
+        8,
+        "driver id"
+      ],
+      [
+        8,
+        "points"
+      ],
+      [
+        8,
+        "position"
+      ],
+      [
+        8,
+        "position text"
+      ],
+      [
+        8,
+        "wins"
+      ],
+      [
+        9,
+        "constructor results id"
+      ],
+      [
+        9,
+        "race id"
+      ],
+      [
+        9,
+        "constructor id"
+      ],
+      [
+        9,
+        "points"
+      ],
+      [
+        9,
+        "status"
+      ],
+      [
+        10,
+        "qualify id"
+      ],
+      [
+        10,
+        "race id"
+      ],
+      [
+        10,
+        "driver id"
+      ],
+      [
+        10,
+        "constructor id"
+      ],
+      [
+        10,
+        "number"
+      ],
+      [
+        10,
+        "position"
+      ],
+      [
+        10,
+        "q1"
+      ],
+      [
+        10,
+        "q2"
+      ],
+      [
+        10,
+        "q3"
+      ],
+      [
+        11,
+        "race id"
+      ],
+      [
+        11,
+        "driver id"
+      ],
+      [
+        11,
+        "stop"
+      ],
+      [
+        11,
+        "lap"
+      ],
+      [
+        11,
+        "time"
+      ],
+      [
+        11,
+        "duration"
+      ],
+      [
+        11,
+        "milliseconds"
+      ],
+      [
+        12,
+        "race id"
+      ],
+      [
+        12,
+        "driver id"
+      ],
+      [
+        12,
+        "lap"
+      ],
+      [
+        12,
+        "position"
+      ],
+      [
+        12,
+        "time"
+      ],
+      [
+        12,
+        "milliseconds"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "circuitId"
+      ],
+      [
+        0,
+        "circuitRef"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "lat"
+      ],
+      [
+        0,
+        "lng"
+      ],
+      [
+        0,
+        "alt"
+      ],
+      [
+        0,
+        "url"
+      ],
+      [
+        1,
+        "raceId"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "round"
+      ],
+      [
+        1,
+        "circuitId"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "date"
+      ],
+      [
+        1,
+        "time"
+      ],
+      [
+        1,
+        "url"
+      ],
+      [
+        2,
+        "driverId"
+      ],
+      [
+        2,
+        "driverRef"
+      ],
+      [
+        2,
+        "number"
+      ],
+      [
+        2,
+        "code"
+      ],
+      [
+        2,
+        "forename"
+      ],
+      [
+        2,
+        "surname"
+      ],
+      [
+        2,
+        "dob"
+      ],
+      [
+        2,
+        "nationality"
+      ],
+      [
+        2,
+        "url"
+      ],
+      [
+        3,
+        "statusId"
+      ],
+      [
+        3,
+        "status"
+      ],
+      [
+        4,
+        "year"
+      ],
+      [
+        4,
+        "url"
+      ],
+      [
+        5,
+        "constructorId"
+      ],
+      [
+        5,
+        "constructorRef"
+      ],
+      [
+        5,
+        "name"
+      ],
+      [
+        5,
+        "nationality"
+      ],
+      [
+        5,
+        "url"
+      ],
+      [
+        6,
+        "constructorStandingsId"
+      ],
+      [
+        6,
+        "raceId"
+      ],
+      [
+        6,
+        "constructorId"
+      ],
+      [
+        6,
+        "points"
+      ],
+      [
+        6,
+        "position"
+      ],
+      [
+        6,
+        "positionText"
+      ],
+      [
+        6,
+        "wins"
+      ],
+      [
+        7,
+        "resultId"
+      ],
+      [
+        7,
+        "raceId"
+      ],
+      [
+        7,
+        "driverId"
+      ],
+      [
+        7,
+        "constructorId"
+      ],
+      [
+        7,
+        "number"
+      ],
+      [
+        7,
+        "grid"
+      ],
+      [
+        7,
+        "position"
+      ],
+      [
+        7,
+        "positionText"
+      ],
+      [
+        7,
+        "positionOrder"
+      ],
+      [
+        7,
+        "points"
+      ],
+      [
+        7,
+        "laps"
+      ],
+      [
+        7,
+        "time"
+      ],
+      [
+        7,
+        "milliseconds"
+      ],
+      [
+        7,
+        "fastestLap"
+      ],
+      [
+        7,
+        "rank"
+      ],
+      [
+        7,
+        "fastestLapTime"
+      ],
+      [
+        7,
+        "fastestLapSpeed"
+      ],
+      [
+        7,
+        "statusId"
+      ],
+      [
+        8,
+        "driverStandingsId"
+      ],
+      [
+        8,
+        "raceId"
+      ],
+      [
+        8,
+        "driverId"
+      ],
+      [
+        8,
+        "points"
+      ],
+      [
+        8,
+        "position"
+      ],
+      [
+        8,
+        "positionText"
+      ],
+      [
+        8,
+        "wins"
+      ],
+      [
+        9,
+        "constructorResultsId"
+      ],
+      [
+        9,
+        "raceId"
+      ],
+      [
+        9,
+        "constructorId"
+      ],
+      [
+        9,
+        "points"
+      ],
+      [
+        9,
+        "status"
+      ],
+      [
+        10,
+        "qualifyId"
+      ],
+      [
+        10,
+        "raceId"
+      ],
+      [
+        10,
+        "driverId"
+      ],
+      [
+        10,
+        "constructorId"
+      ],
+      [
+        10,
+        "number"
+      ],
+      [
+        10,
+        "position"
+      ],
+      [
+        10,
+        "q1"
+      ],
+      [
+        10,
+        "q2"
+      ],
+      [
+        10,
+        "q3"
+      ],
+      [
+        11,
+        "raceId"
+      ],
+      [
+        11,
+        "driverId"
+      ],
+      [
+        11,
+        "stop"
+      ],
+      [
+        11,
+        "lap"
+      ],
+      [
+        11,
+        "time"
+      ],
+      [
+        11,
+        "duration"
+      ],
+      [
+        11,
+        "milliseconds"
+      ],
+      [
+        12,
+        "raceId"
+      ],
+      [
+        12,
+        "driverId"
+      ],
+      [
+        12,
+        "lap"
+      ],
+      [
+        12,
+        "position"
+      ],
+      [
+        12,
+        "time"
+      ],
+      [
+        12,
+        "milliseconds"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "formula_1",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        37,
+        10
+      ],
+      [
+        38,
+        31
+      ],
+      [
+        45,
+        18
+      ],
+      [
+        44,
+        10
+      ],
+      [
+        46,
+        31
+      ],
+      [
+        63,
+        18
+      ],
+      [
+        62,
+        10
+      ],
+      [
+        69,
+        10
+      ],
+      [
+        70,
+        31
+      ],
+      [
+        75,
+        18
+      ],
+      [
+        74,
+        10
+      ],
+      [
+        76,
+        31
+      ],
+      [
+        83,
+        18
+      ],
+      [
+        82,
+        10
+      ],
+      [
+        90,
+        18
+      ],
+      [
+        89,
+        10
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      18,
+      27,
+      29,
+      31,
+      36,
+      43,
+      61,
+      68,
+      73,
+      82,
+      89
+    ],
+    "table_names": [
+      "circuits",
+      "races",
+      "drivers",
+      "status",
+      "seasons",
+      "constructors",
+      "constructor standings",
+      "results",
+      "driver standings",
+      "constructor results",
+      "qualifying",
+      "pit stops",
+      "lap times"
+    ],
+    "table_names_original": [
+      "circuits",
+      "races",
+      "drivers",
+      "status",
+      "seasons",
+      "constructors",
+      "constructorStandings",
+      "results",
+      "driverStandings",
+      "constructorResults",
+      "qualifying",
+      "pitStops",
+      "lapTimes"
+    ]
+  }
+}

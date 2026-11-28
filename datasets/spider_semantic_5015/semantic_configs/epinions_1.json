@@ -1,0 +1,179 @@
+{
+  "version": "1.0",
+  "dataset_id": "epinions_1",
+  "dialect": "sqlite",
+  "domain_id": "social_networks_and_reviews",
+  "domain_label_zh": "社交关系与用户评价",
+  "topic_label_zh": "商品评价用户账户与信任网络",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "item",
+      "label": "item",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "review",
+      "label": "review",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "useracct",
+      "label": "useracct",
+      "field_ids": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "trust",
+      "label": "trust",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "item",
+      "column": "i_id",
+      "label": "item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "item",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "review",
+      "column": "a_id",
+      "label": "a id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "review",
+      "column": "u_id",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "review",
+      "column": "i_id",
+      "label": "item id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "review",
+      "column": "rating",
+      "label": "rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "review",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "useracct",
+      "column": "u_id",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "useracct",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "trust",
+      "column": "source_u_id",
+      "label": "source user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "trust",
+      "column": "target_u_id",
+      "label": "target user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "trust",
+      "column": "trust",
+      "label": "trust",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "review.i_id",
+      "to": "item.i_id"
+    },
+    {
+      "from": "review.u_id",
+      "to": "useracct.u_id"
+    },
+    {
+      "from": "trust.target_u_id",
+      "to": "useracct.u_id"
+    },
+    {
+      "from": "trust.source_u_id",
+      "to": "useracct.u_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

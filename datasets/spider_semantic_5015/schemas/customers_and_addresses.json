@@ -1,0 +1,720 @@
+{
+  "db_id": "customers_and_addresses",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Customer_Addresses",
+      "label": "customer addresses",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Customer_Contact_Channels",
+      "label": "customer contact channels",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "Customer_Orders",
+      "label": "customer orders",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Addresses",
+      "column": "address_content",
+      "label": "address content",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Addresses",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Addresses",
+      "column": "zip_postcode",
+      "label": "zip postcode",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Addresses",
+      "column": "state_province_county",
+      "label": "state province county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Addresses",
+      "column": "other_address_details",
+      "label": "other address details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Products",
+      "column": "product_details",
+      "label": "product details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "payment_method",
+      "label": "payment method",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers",
+      "column": "customer_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Customers",
+      "column": "date_became_customer",
+      "label": "date became customer",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers",
+      "column": "other_customer_details",
+      "label": "other customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customer_Addresses",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customer_Addresses",
+      "column": "address_id",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customer_Addresses",
+      "column": "date_address_from",
+      "label": "date address from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customer_Addresses",
+      "column": "address_type",
+      "label": "address type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Customer_Addresses",
+      "column": "date_address_to",
+      "label": "date address to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Customer_Contact_Channels",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Customer_Contact_Channels",
+      "column": "channel_code",
+      "label": "channel code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Customer_Contact_Channels",
+      "column": "active_from_date",
+      "label": "active from date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Customer_Contact_Channels",
+      "column": "active_to_date",
+      "label": "active to date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Customer_Contact_Channels",
+      "column": "contact_number",
+      "label": "contact number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Customer_Orders",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "Customer_Orders",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Customer_Orders",
+      "column": "order_status",
+      "label": "order status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Customer_Orders",
+      "column": "order_date",
+      "label": "order date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Customer_Orders",
+      "column": "order_details",
+      "label": "order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Order_Items",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Order_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Order_Items",
+      "column": "order_quantity",
+      "label": "order quantity",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Customer_Addresses.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Customer_Addresses.address_id",
+      "to": "Addresses.address_id"
+    },
+    {
+      "from": "Customer_Contact_Channels.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Customer_Orders.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Order_Items.order_id",
+      "to": "Customer_Orders.order_id"
+    },
+    {
+      "from": "Order_Items.product_id",
+      "to": "Products.product_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address id"
+      ],
+      [
+        0,
+        "address content"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "zip postcode"
+      ],
+      [
+        0,
+        "state province county"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "other address details"
+      ],
+      [
+        1,
+        "product id"
+      ],
+      [
+        1,
+        "product details"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "payment method"
+      ],
+      [
+        2,
+        "customer name"
+      ],
+      [
+        2,
+        "date became customer"
+      ],
+      [
+        2,
+        "other customer details"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "address id"
+      ],
+      [
+        3,
+        "date address from"
+      ],
+      [
+        3,
+        "address type"
+      ],
+      [
+        3,
+        "date address to"
+      ],
+      [
+        4,
+        "customer id"
+      ],
+      [
+        4,
+        "channel code"
+      ],
+      [
+        4,
+        "active from date"
+      ],
+      [
+        4,
+        "active to date"
+      ],
+      [
+        4,
+        "contact number"
+      ],
+      [
+        5,
+        "order id"
+      ],
+      [
+        5,
+        "customer id"
+      ],
+      [
+        5,
+        "order status"
+      ],
+      [
+        5,
+        "order date"
+      ],
+      [
+        5,
+        "order details"
+      ],
+      [
+        6,
+        "order id"
+      ],
+      [
+        6,
+        "product id"
+      ],
+      [
+        6,
+        "order quantity"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "address_id"
+      ],
+      [
+        0,
+        "address_content"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "zip_postcode"
+      ],
+      [
+        0,
+        "state_province_county"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "other_address_details"
+      ],
+      [
+        1,
+        "product_id"
+      ],
+      [
+        1,
+        "product_details"
+      ],
+      [
+        2,
+        "customer_id"
+      ],
+      [
+        2,
+        "payment_method"
+      ],
+      [
+        2,
+        "customer_name"
+      ],
+      [
+        2,
+        "date_became_customer"
+      ],
+      [
+        2,
+        "other_customer_details"
+      ],
+      [
+        3,
+        "customer_id"
+      ],
+      [
+        3,
+        "address_id"
+      ],
+      [
+        3,
+        "date_address_from"
+      ],
+      [
+        3,
+        "address_type"
+      ],
+      [
+        3,
+        "date_address_to"
+      ],
+      [
+        4,
+        "customer_id"
+      ],
+      [
+        4,
+        "channel_code"
+      ],
+      [
+        4,
+        "active_from_date"
+      ],
+      [
+        4,
+        "active_to_date"
+      ],
+      [
+        4,
+        "contact_number"
+      ],
+      [
+        5,
+        "order_id"
+      ],
+      [
+        5,
+        "customer_id"
+      ],
+      [
+        5,
+        "order_status"
+      ],
+      [
+        5,
+        "order_date"
+      ],
+      [
+        5,
+        "order_details"
+      ],
+      [
+        6,
+        "order_id"
+      ],
+      [
+        6,
+        "product_id"
+      ],
+      [
+        6,
+        "order_quantity"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "time",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "time",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "customers_and_addresses",
+    "foreign_keys": [
+      [
+        15,
+        10
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        26,
+        10
+      ],
+      [
+        30,
+        25
+      ],
+      [
+        31,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      10,
+      25
+    ],
+    "table_names": [
+      "addresses",
+      "products",
+      "customers",
+      "customer addresses",
+      "customer contact channels",
+      "customer orders",
+      "order items"
+    ],
+    "table_names_original": [
+      "Addresses",
+      "Products",
+      "Customers",
+      "Customer_Addresses",
+      "Customer_Contact_Channels",
+      "Customer_Orders",
+      "Order_Items"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "scripted_integration_not_llm_benchmark",
+  "task_count": 1,
+  "answer_accuracy": 1.0,
+  "task_completion_rate": 1.0,
+  "results": [
+    {
+      "id": "sales_decline",
+      "answer_correct": true,
+      "task_completed": true,
+      "actual_values": {
+        "growth_rate": -0.2,
+        "search_contribution": 0.75
+      },
+      "run_id": "eval_b52a61e2b2ee45b1aa536f0f32eef13f",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 31,
+      "uncached_cost_estimate_usd": null,
+      "elapsed_seconds": 14.59153359999982
+    }
+  ]
+}

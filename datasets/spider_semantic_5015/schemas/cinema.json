@@ -1,0 +1,385 @@
+{
+  "db_id": "cinema",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "film",
+      "label": "film",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "cinema",
+      "label": "cinema",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "schedule",
+      "label": "schedule",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "film",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "film",
+      "column": "Rank_in_series",
+      "label": "rank in series",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "film",
+      "column": "Number_in_season",
+      "label": "number in season",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "film",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "film",
+      "column": "Directed_by",
+      "label": "directed by",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "film",
+      "column": "Original_air_date",
+      "label": "original air date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "film",
+      "column": "Production_code",
+      "label": "production code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "cinema",
+      "column": "Cinema_ID",
+      "label": "cinema id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "cinema",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "cinema",
+      "column": "Openning_year",
+      "label": "openning year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "cinema",
+      "column": "Capacity",
+      "label": "capacity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "cinema",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "schedule",
+      "column": "Cinema_ID",
+      "label": "cinema id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "schedule",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "schedule",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "schedule",
+      "column": "Show_times_per_day",
+      "label": "show times per day",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "schedule",
+      "column": "Price",
+      "label": "price",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "schedule.Cinema_ID",
+      "to": "cinema.Cinema_ID"
+    },
+    {
+      "from": "schedule.Film_ID",
+      "to": "film.Film_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "film id"
+      ],
+      [
+        0,
+        "rank in series"
+      ],
+      [
+        0,
+        "number in season"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "directed by"
+      ],
+      [
+        0,
+        "original air date"
+      ],
+      [
+        0,
+        "production code"
+      ],
+      [
+        1,
+        "cinema id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "openning year"
+      ],
+      [
+        1,
+        "capacity"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        2,
+        "cinema id"
+      ],
+      [
+        2,
+        "film id"
+      ],
+      [
+        2,
+        "date"
+      ],
+      [
+        2,
+        "show times per day"
+      ],
+      [
+        2,
+        "price"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Film_ID"
+      ],
+      [
+        0,
+        "Rank_in_series"
+      ],
+      [
+        0,
+        "Number_in_season"
+      ],
+      [
+        0,
+        "Title"
+      ],
+      [
+        0,
+        "Directed_by"
+      ],
+      [
+        0,
+        "Original_air_date"
+      ],
+      [
+        0,
+        "Production_code"
+      ],
+      [
+        1,
+        "Cinema_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Openning_year"
+      ],
+      [
+        1,
+        "Capacity"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        2,
+        "Cinema_ID"
+      ],
+      [
+        2,
+        "Film_ID"
+      ],
+      [
+        2,
+        "Date"
+      ],
+      [
+        2,
+        "Show_times_per_day"
+      ],
+      [
+        2,
+        "Price"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "cinema",
+    "foreign_keys": [
+      [
+        13,
+        8
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      13
+    ],
+    "table_names": [
+      "film",
+      "cinema",
+      "schedule"
+    ],
+    "table_names_original": [
+      "film",
+      "cinema",
+      "schedule"
+    ]
+  }
+}

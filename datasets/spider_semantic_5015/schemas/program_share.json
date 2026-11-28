@@ -1,0 +1,410 @@
+{
+  "db_id": "program_share",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "program",
+      "label": "program",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "channel",
+      "label": "channel",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "broadcast",
+      "label": "broadcast",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "broadcast_share",
+      "label": "broadcast share",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "program",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "program",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "program",
+      "column": "Origin",
+      "label": "origin",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "program",
+      "column": "Launch",
+      "label": "launch",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "program",
+      "column": "Owner",
+      "label": "owner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "channel",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "channel",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "channel",
+      "column": "Owner",
+      "label": "owner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "channel",
+      "column": "Share_in_percent",
+      "label": "share in percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "channel",
+      "column": "Rating_in_percent",
+      "label": "rating in percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "broadcast",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "broadcast",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "broadcast",
+      "column": "Time_of_day",
+      "label": "time of day",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "broadcast_share",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "broadcast_share",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "broadcast_share",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "broadcast_share",
+      "column": "Share_in_percent",
+      "label": "share in percent",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "broadcast.Program_ID",
+      "to": "program.Program_ID"
+    },
+    {
+      "from": "broadcast.Channel_ID",
+      "to": "channel.Channel_ID"
+    },
+    {
+      "from": "broadcast_share.Program_ID",
+      "to": "program.Program_ID"
+    },
+    {
+      "from": "broadcast_share.Channel_ID",
+      "to": "channel.Channel_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "program id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "origin"
+      ],
+      [
+        0,
+        "launch"
+      ],
+      [
+        0,
+        "owner"
+      ],
+      [
+        1,
+        "channel id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "owner"
+      ],
+      [
+        1,
+        "share in percent"
+      ],
+      [
+        1,
+        "rating in percent"
+      ],
+      [
+        2,
+        "channel id"
+      ],
+      [
+        2,
+        "program id"
+      ],
+      [
+        2,
+        "time of day"
+      ],
+      [
+        3,
+        "channel id"
+      ],
+      [
+        3,
+        "program id"
+      ],
+      [
+        3,
+        "date"
+      ],
+      [
+        3,
+        "share in percent"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Program_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Origin"
+      ],
+      [
+        0,
+        "Launch"
+      ],
+      [
+        0,
+        "Owner"
+      ],
+      [
+        1,
+        "Channel_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Owner"
+      ],
+      [
+        1,
+        "Share_in_percent"
+      ],
+      [
+        1,
+        "Rating_in_percent"
+      ],
+      [
+        2,
+        "Channel_ID"
+      ],
+      [
+        2,
+        "Program_ID"
+      ],
+      [
+        2,
+        "Time_of_day"
+      ],
+      [
+        3,
+        "Channel_ID"
+      ],
+      [
+        3,
+        "Program_ID"
+      ],
+      [
+        3,
+        "Date"
+      ],
+      [
+        3,
+        "Share_in_percent"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "program_share",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      11,
+      14
+    ],
+    "table_names": [
+      "program",
+      "channel",
+      "broadcast",
+      "broadcast share"
+    ],
+    "table_names_original": [
+      "program",
+      "channel",
+      "broadcast",
+      "broadcast_share"
+    ]
+  }
+}

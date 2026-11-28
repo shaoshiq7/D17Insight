@@ -1,0 +1,490 @@
+{
+  "db_id": "music_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "genre",
+      "label": "genre",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "artist",
+      "label": "artist",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "files",
+      "label": "files",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "song",
+      "label": "song",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "genre",
+      "column": "g_name",
+      "label": "genre name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "genre",
+      "column": "rating",
+      "label": "rating",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "genre",
+      "column": "most_popular_in",
+      "label": "most popular in",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "artist",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "artist",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "artist",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "artist",
+      "column": "preferred_genre",
+      "label": "preferred genre",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "files",
+      "column": "f_id",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "files",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "files",
+      "column": "file_size",
+      "label": "file size",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "files",
+      "column": "duration",
+      "label": "duration",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "files",
+      "column": "formats",
+      "label": "formats",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "song",
+      "column": "song_name",
+      "label": "song name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "song",
+      "column": "artist_name",
+      "label": "artist name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "song",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "song",
+      "column": "f_id",
+      "label": "song id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "song",
+      "column": "genre_is",
+      "label": "genre is",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "song",
+      "column": "rating",
+      "label": "rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "song",
+      "column": "languages",
+      "label": "languages",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "song",
+      "column": "releasedate",
+      "label": "releasedate",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "song",
+      "column": "resolution",
+      "label": "resolution",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "artist.preferred_genre",
+      "to": "genre.g_name"
+    },
+    {
+      "from": "files.artist_name",
+      "to": "artist.artist_name"
+    },
+    {
+      "from": "song.genre_is",
+      "to": "genre.g_name"
+    },
+    {
+      "from": "song.f_id",
+      "to": "files.f_id"
+    },
+    {
+      "from": "song.artist_name",
+      "to": "artist.artist_name"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "genre name"
+      ],
+      [
+        0,
+        "rating"
+      ],
+      [
+        0,
+        "most popular in"
+      ],
+      [
+        1,
+        "artist name"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "gender"
+      ],
+      [
+        1,
+        "preferred genre"
+      ],
+      [
+        2,
+        "song id"
+      ],
+      [
+        2,
+        "artist name"
+      ],
+      [
+        2,
+        "file size"
+      ],
+      [
+        2,
+        "duration"
+      ],
+      [
+        2,
+        "formats"
+      ],
+      [
+        3,
+        "song name"
+      ],
+      [
+        3,
+        "artist name"
+      ],
+      [
+        3,
+        "country"
+      ],
+      [
+        3,
+        "song id"
+      ],
+      [
+        3,
+        "genre is"
+      ],
+      [
+        3,
+        "rating"
+      ],
+      [
+        3,
+        "languages"
+      ],
+      [
+        3,
+        "releasedate"
+      ],
+      [
+        3,
+        "resolution"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "g_name"
+      ],
+      [
+        0,
+        "rating"
+      ],
+      [
+        0,
+        "most_popular_in"
+      ],
+      [
+        1,
+        "artist_name"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "gender"
+      ],
+      [
+        1,
+        "preferred_genre"
+      ],
+      [
+        2,
+        "f_id"
+      ],
+      [
+        2,
+        "artist_name"
+      ],
+      [
+        2,
+        "file_size"
+      ],
+      [
+        2,
+        "duration"
+      ],
+      [
+        2,
+        "formats"
+      ],
+      [
+        3,
+        "song_name"
+      ],
+      [
+        3,
+        "artist_name"
+      ],
+      [
+        3,
+        "country"
+      ],
+      [
+        3,
+        "f_id"
+      ],
+      [
+        3,
+        "genre_is"
+      ],
+      [
+        3,
+        "rating"
+      ],
+      [
+        3,
+        "languages"
+      ],
+      [
+        3,
+        "releasedate"
+      ],
+      [
+        3,
+        "resolution"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "time",
+      "number"
+    ],
+    "db_id": "music_1",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        14,
+        4
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      8,
+      13
+    ],
+    "table_names": [
+      "genre",
+      "artist",
+      "files",
+      "song"
+    ],
+    "table_names_original": [
+      "genre",
+      "artist",
+      "files",
+      "song"
+    ]
+  }
+}

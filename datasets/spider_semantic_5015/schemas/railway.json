@@ -1,0 +1,492 @@
+{
+  "db_id": "railway",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "railway",
+      "label": "railway",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "train",
+      "label": "train",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "manager",
+      "label": "manager",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "railway_manage",
+      "label": "railway manage",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "railway",
+      "column": "Railway_ID",
+      "label": "railway id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "railway",
+      "column": "Railway",
+      "label": "railway",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "railway",
+      "column": "Builder",
+      "label": "builder",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "railway",
+      "column": "Built",
+      "label": "built",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "railway",
+      "column": "Wheels",
+      "label": "wheels",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "railway",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "railway",
+      "column": "ObjectNumber",
+      "label": "objectnumber",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "train",
+      "column": "Train_ID",
+      "label": "train id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "train",
+      "column": "Train_Num",
+      "label": "train num",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "train",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "train",
+      "column": "From",
+      "label": "from",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "train",
+      "column": "Arrival",
+      "label": "arrival",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "train",
+      "column": "Railway_ID",
+      "label": "railway id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "manager",
+      "column": "Manager_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "manager",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "manager",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "manager",
+      "column": "Working_year_starts",
+      "label": "working year starts",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "manager",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "manager",
+      "column": "Level",
+      "label": "level",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "railway_manage",
+      "column": "Railway_ID",
+      "label": "railway id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "railway_manage",
+      "column": "Manager_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "railway_manage",
+      "column": "From_Year",
+      "label": "from year",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "train.Railway_ID",
+      "to": "railway.Railway_ID"
+    },
+    {
+      "from": "railway_manage.Railway_ID",
+      "to": "railway.Railway_ID"
+    },
+    {
+      "from": "railway_manage.Manager_ID",
+      "to": "manager.Manager_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "railway id"
+      ],
+      [
+        0,
+        "railway"
+      ],
+      [
+        0,
+        "builder"
+      ],
+      [
+        0,
+        "built"
+      ],
+      [
+        0,
+        "wheels"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "objectnumber"
+      ],
+      [
+        1,
+        "train id"
+      ],
+      [
+        1,
+        "train num"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "from"
+      ],
+      [
+        1,
+        "arrival"
+      ],
+      [
+        1,
+        "railway id"
+      ],
+      [
+        2,
+        "manager id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "working year starts"
+      ],
+      [
+        2,
+        "age"
+      ],
+      [
+        2,
+        "level"
+      ],
+      [
+        3,
+        "railway id"
+      ],
+      [
+        3,
+        "manager id"
+      ],
+      [
+        3,
+        "from year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Railway_ID"
+      ],
+      [
+        0,
+        "Railway"
+      ],
+      [
+        0,
+        "Builder"
+      ],
+      [
+        0,
+        "Built"
+      ],
+      [
+        0,
+        "Wheels"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "ObjectNumber"
+      ],
+      [
+        1,
+        "Train_ID"
+      ],
+      [
+        1,
+        "Train_Num"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "From"
+      ],
+      [
+        1,
+        "Arrival"
+      ],
+      [
+        1,
+        "Railway_ID"
+      ],
+      [
+        2,
+        "Manager_ID"
+      ],
+      [
+        2,
+        "Name"
+      ],
+      [
+        2,
+        "Country"
+      ],
+      [
+        2,
+        "Working_year_starts"
+      ],
+      [
+        2,
+        "Age"
+      ],
+      [
+        2,
+        "Level"
+      ],
+      [
+        3,
+        "Railway_ID"
+      ],
+      [
+        3,
+        "Manager_ID"
+      ],
+      [
+        3,
+        "From_Year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "railway",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        14
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      14,
+      20
+    ],
+    "table_names": [
+      "railway",
+      "train",
+      "manager",
+      "railway manage"
+    ],
+    "table_names_original": [
+      "railway",
+      "train",
+      "manager",
+      "railway_manage"
+    ]
+  }
+}

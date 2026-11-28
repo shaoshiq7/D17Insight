@@ -1,0 +1,281 @@
+{
+  "version": "1.0",
+  "dataset_id": "tracking_share_transactions",
+  "dialect": "sqlite",
+  "domain_id": "banking_and_investment",
+  "domain_label_zh": "银行金融与证券投资",
+  "topic_label_zh": "投资者股票批次买卖交易跟踪",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Investors",
+      "label": "investors",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Lots",
+      "label": "lots",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Ref_Transaction_Types",
+      "label": "reference transaction types",
+      "field_ids": [
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "Transactions",
+      "label": "transactions",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Sales",
+      "label": "sales",
+      "field_ids": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Purchases",
+      "label": "purchases",
+      "field_ids": [
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Transactions_Lots",
+      "label": "transactions lots",
+      "field_ids": [
+        "c19",
+        "c20"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Investors",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Investors",
+      "column": "Investor_details",
+      "label": "investor details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Lots",
+      "column": "lot_id",
+      "label": "lot id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Lots",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Lots",
+      "column": "lot_details",
+      "label": "lot details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Ref_Transaction_Types",
+      "column": "transaction_type_code",
+      "label": "transaction type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Transaction_Types",
+      "column": "transaction_type_description",
+      "label": "transaction type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Transactions",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "Transactions",
+      "column": "investor_id",
+      "label": "investor id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Transactions",
+      "column": "transaction_type_code",
+      "label": "transaction type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Transactions",
+      "column": "date_of_transaction",
+      "label": "date of transaction",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Transactions",
+      "column": "amount_of_transaction",
+      "label": "amount of transaction",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Transactions",
+      "column": "share_count",
+      "label": "share count",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Transactions",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Sales",
+      "column": "sales_transaction_id",
+      "label": "sales transaction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Sales",
+      "column": "sales_details",
+      "label": "sales details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Purchases",
+      "column": "purchase_transaction_id",
+      "label": "purchase transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Purchases",
+      "column": "purchase_details",
+      "label": "purchase details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Transactions_Lots",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Transactions_Lots",
+      "column": "lot_id",
+      "label": "lot id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Lots.investor_id",
+      "to": "Investors.investor_id"
+    },
+    {
+      "from": "Transactions.transaction_type_code",
+      "to": "Ref_Transaction_Types.transaction_type_code"
+    },
+    {
+      "from": "Transactions.investor_id",
+      "to": "Investors.investor_id"
+    },
+    {
+      "from": "Sales.sales_transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Purchases.purchase_transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Transactions_Lots.transaction_id",
+      "to": "Transactions.transaction_id"
+    },
+    {
+      "from": "Transactions_Lots.lot_id",
+      "to": "Lots.lot_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

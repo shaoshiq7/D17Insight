@@ -1,0 +1,296 @@
+{
+  "db_id": "musical",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "musical",
+      "label": "musical",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "actor",
+      "label": "actor",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "musical",
+      "column": "Musical_ID",
+      "label": "musical id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "musical",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "musical",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "musical",
+      "column": "Award",
+      "label": "award",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "musical",
+      "column": "Category",
+      "label": "category",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "musical",
+      "column": "Nominee",
+      "label": "nominee",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "musical",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "actor",
+      "column": "Actor_ID",
+      "label": "actor id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "actor",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "actor",
+      "column": "Musical_ID",
+      "label": "musical id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "actor",
+      "column": "Character",
+      "label": "character",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "actor",
+      "column": "Duration",
+      "label": "duration",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "actor",
+      "column": "age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "actor.Musical_ID",
+      "to": "actor.Actor_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "musical id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "award"
+      ],
+      [
+        0,
+        "category"
+      ],
+      [
+        0,
+        "nominee"
+      ],
+      [
+        0,
+        "result"
+      ],
+      [
+        1,
+        "actor id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "musical id"
+      ],
+      [
+        1,
+        "character"
+      ],
+      [
+        1,
+        "duration"
+      ],
+      [
+        1,
+        "age"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Musical_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Year"
+      ],
+      [
+        0,
+        "Award"
+      ],
+      [
+        0,
+        "Category"
+      ],
+      [
+        0,
+        "Nominee"
+      ],
+      [
+        0,
+        "Result"
+      ],
+      [
+        1,
+        "Actor_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Musical_ID"
+      ],
+      [
+        1,
+        "Character"
+      ],
+      [
+        1,
+        "Duration"
+      ],
+      [
+        1,
+        "age"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "musical",
+    "foreign_keys": [
+      [
+        10,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "musical",
+      "actor"
+    ],
+    "table_names_original": [
+      "musical",
+      "actor"
+    ]
+  }
+}

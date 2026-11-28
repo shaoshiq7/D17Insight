@@ -1,0 +1,564 @@
+{
+  "db_id": "school_player",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "school",
+      "label": "school",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "school_details",
+      "label": "school details",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "school_performance",
+      "label": "school performance",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "school",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "school",
+      "column": "School",
+      "label": "school",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "school",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "school",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "school",
+      "column": "Founded",
+      "label": "founded",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "school",
+      "column": "Denomination",
+      "label": "denomination",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "school",
+      "column": "Boys_or_Girls",
+      "label": "boys or girls",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "school",
+      "column": "Day_or_Boarding",
+      "label": "day or boarding",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "school",
+      "column": "Year_Entered_Competition",
+      "label": "year entered competition",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "school",
+      "column": "School_Colors",
+      "label": "school colors",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "school_details",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "school_details",
+      "column": "Nickname",
+      "label": "nickname",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "school_details",
+      "column": "Colors",
+      "label": "colors",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "school_details",
+      "column": "League",
+      "label": "league",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "school_details",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "school_details",
+      "column": "Division",
+      "label": "division",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "school_performance",
+      "column": "School_Id",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "school_performance",
+      "column": "School_Year",
+      "label": "school year",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "school_performance",
+      "column": "Class_A",
+      "label": "class a",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "school_performance",
+      "column": "Class_AA",
+      "label": "class aa",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "player",
+      "column": "Player_ID",
+      "label": "player id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "player",
+      "column": "Player",
+      "label": "player",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "player",
+      "column": "Team",
+      "label": "team",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "player",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "player",
+      "column": "Position",
+      "label": "position",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "player",
+      "column": "School_ID",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "school_details.School_ID",
+      "to": "school.School_ID"
+    },
+    {
+      "from": "school_performance.School_Id",
+      "to": "school.School_ID"
+    },
+    {
+      "from": "player.School_ID",
+      "to": "school.School_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "school id"
+      ],
+      [
+        0,
+        "school"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "enrollment"
+      ],
+      [
+        0,
+        "founded"
+      ],
+      [
+        0,
+        "denomination"
+      ],
+      [
+        0,
+        "boys or girls"
+      ],
+      [
+        0,
+        "day or boarding"
+      ],
+      [
+        0,
+        "year entered competition"
+      ],
+      [
+        0,
+        "school colors"
+      ],
+      [
+        1,
+        "school id"
+      ],
+      [
+        1,
+        "nickname"
+      ],
+      [
+        1,
+        "colors"
+      ],
+      [
+        1,
+        "league"
+      ],
+      [
+        1,
+        "class"
+      ],
+      [
+        1,
+        "division"
+      ],
+      [
+        2,
+        "school id"
+      ],
+      [
+        2,
+        "school year"
+      ],
+      [
+        2,
+        "class a"
+      ],
+      [
+        2,
+        "class aa"
+      ],
+      [
+        3,
+        "player id"
+      ],
+      [
+        3,
+        "player"
+      ],
+      [
+        3,
+        "team"
+      ],
+      [
+        3,
+        "age"
+      ],
+      [
+        3,
+        "position"
+      ],
+      [
+        3,
+        "school id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "School_ID"
+      ],
+      [
+        0,
+        "School"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "Enrollment"
+      ],
+      [
+        0,
+        "Founded"
+      ],
+      [
+        0,
+        "Denomination"
+      ],
+      [
+        0,
+        "Boys_or_Girls"
+      ],
+      [
+        0,
+        "Day_or_Boarding"
+      ],
+      [
+        0,
+        "Year_Entered_Competition"
+      ],
+      [
+        0,
+        "School_Colors"
+      ],
+      [
+        1,
+        "School_ID"
+      ],
+      [
+        1,
+        "Nickname"
+      ],
+      [
+        1,
+        "Colors"
+      ],
+      [
+        1,
+        "League"
+      ],
+      [
+        1,
+        "Class"
+      ],
+      [
+        1,
+        "Division"
+      ],
+      [
+        2,
+        "School_Id"
+      ],
+      [
+        2,
+        "School_Year"
+      ],
+      [
+        2,
+        "Class_A"
+      ],
+      [
+        2,
+        "Class_AA"
+      ],
+      [
+        3,
+        "Player_ID"
+      ],
+      [
+        3,
+        "Player"
+      ],
+      [
+        3,
+        "Team"
+      ],
+      [
+        3,
+        "Age"
+      ],
+      [
+        3,
+        "Position"
+      ],
+      [
+        3,
+        "School_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "school_player",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        26,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      11,
+      17,
+      21
+    ],
+    "table_names": [
+      "school",
+      "school details",
+      "school performance",
+      "player"
+    ],
+    "table_names_original": [
+      "school",
+      "school_details",
+      "school_performance",
+      "player"
+    ]
+  }
+}

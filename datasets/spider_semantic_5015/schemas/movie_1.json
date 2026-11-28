@@ -1,0 +1,258 @@
+{
+  "db_id": "movie_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Movie",
+      "label": "movie",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Reviewer",
+      "label": "reviewer",
+      "field_ids": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Rating",
+      "label": "rating",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Movie",
+      "column": "mID",
+      "label": "movie id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Movie",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Movie",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Movie",
+      "column": "director",
+      "label": "director",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Reviewer",
+      "column": "rID",
+      "label": "reviewer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Reviewer",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Rating",
+      "column": "rID",
+      "label": "reviewer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Rating",
+      "column": "mID",
+      "label": "movie id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Rating",
+      "column": "stars",
+      "label": "rating stars",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Rating",
+      "column": "ratingDate",
+      "label": "rating date",
+      "type": "time",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Rating.rID",
+      "to": "Reviewer.rID"
+    },
+    {
+      "from": "Rating.mID",
+      "to": "Movie.mID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "movie id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "director"
+      ],
+      [
+        1,
+        "reviewer id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        2,
+        "reviewer id"
+      ],
+      [
+        2,
+        "movie id"
+      ],
+      [
+        2,
+        "rating stars"
+      ],
+      [
+        2,
+        "rating date"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "mID"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "director"
+      ],
+      [
+        1,
+        "rID"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        2,
+        "rID"
+      ],
+      [
+        2,
+        "mID"
+      ],
+      [
+        2,
+        "stars"
+      ],
+      [
+        2,
+        "ratingDate"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "time"
+    ],
+    "db_id": "movie_1",
+    "foreign_keys": [
+      [
+        7,
+        5
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5
+    ],
+    "table_names": [
+      "movie",
+      "reviewer",
+      "rating"
+    ],
+    "table_names_original": [
+      "Movie",
+      "Reviewer",
+      "Rating"
+    ]
+  }
+}

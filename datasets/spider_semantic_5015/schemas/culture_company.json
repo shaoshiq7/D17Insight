@@ -1,0 +1,421 @@
+{
+  "db_id": "culture_company",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "book_club",
+      "label": "book club",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "movie",
+      "label": "movie",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "culture_company",
+      "label": "culture company",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "book_club",
+      "column": "book_club_id",
+      "label": "book club id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "book_club",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "book_club",
+      "column": "Author_or_Editor",
+      "label": "author or editor",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "book_club",
+      "column": "Book_Title",
+      "label": "book title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "book_club",
+      "column": "Publisher",
+      "label": "publisher",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "book_club",
+      "column": "Category",
+      "label": "category",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "book_club",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "movie",
+      "column": "movie_id",
+      "label": "movie id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "movie",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "movie",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "movie",
+      "column": "Director",
+      "label": "director",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "movie",
+      "column": "Budget_million",
+      "label": "budget million",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "movie",
+      "column": "Gross_worldwide",
+      "label": "gross worldwide",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "culture_company",
+      "column": "Company_name",
+      "label": "company name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "culture_company",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "culture_company",
+      "column": "Incorporated_in",
+      "label": "incorporated in",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "culture_company",
+      "column": "Group_Equity_Shareholding",
+      "label": "group equity shareholding",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "culture_company",
+      "column": "book_club_id",
+      "label": "book club id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "culture_company",
+      "column": "movie_id",
+      "label": "movie id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "culture_company.movie_id",
+      "to": "movie.movie_id"
+    },
+    {
+      "from": "culture_company.book_club_id",
+      "to": "book_club.book_club_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "book club id"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "author or editor"
+      ],
+      [
+        0,
+        "book title"
+      ],
+      [
+        0,
+        "publisher"
+      ],
+      [
+        0,
+        "category"
+      ],
+      [
+        0,
+        "result"
+      ],
+      [
+        1,
+        "movie id"
+      ],
+      [
+        1,
+        "title"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "director"
+      ],
+      [
+        1,
+        "budget million"
+      ],
+      [
+        1,
+        "gross worldwide"
+      ],
+      [
+        2,
+        "company name"
+      ],
+      [
+        2,
+        "type"
+      ],
+      [
+        2,
+        "incorporated in"
+      ],
+      [
+        2,
+        "group equity shareholding"
+      ],
+      [
+        2,
+        "book club id"
+      ],
+      [
+        2,
+        "movie id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "book_club_id"
+      ],
+      [
+        0,
+        "Year"
+      ],
+      [
+        0,
+        "Author_or_Editor"
+      ],
+      [
+        0,
+        "Book_Title"
+      ],
+      [
+        0,
+        "Publisher"
+      ],
+      [
+        0,
+        "Category"
+      ],
+      [
+        0,
+        "Result"
+      ],
+      [
+        1,
+        "movie_id"
+      ],
+      [
+        1,
+        "Title"
+      ],
+      [
+        1,
+        "Year"
+      ],
+      [
+        1,
+        "Director"
+      ],
+      [
+        1,
+        "Budget_million"
+      ],
+      [
+        1,
+        "Gross_worldwide"
+      ],
+      [
+        2,
+        "Company_name"
+      ],
+      [
+        2,
+        "Type"
+      ],
+      [
+        2,
+        "Incorporated_in"
+      ],
+      [
+        2,
+        "Group_Equity_Shareholding"
+      ],
+      [
+        2,
+        "book_club_id"
+      ],
+      [
+        2,
+        "movie_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "culture_company",
+    "foreign_keys": [
+      [
+        19,
+        8
+      ],
+      [
+        18,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      14
+    ],
+    "table_names": [
+      "book club",
+      "movie",
+      "culture company"
+    ],
+    "table_names_original": [
+      "book_club",
+      "movie",
+      "culture_company"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+max_nodes: 80
+max_model_calls: 120
+max_tool_calls: 100
+max_internal_steps: 8
+max_task_attempts: 3
+max_revisions: 2
+max_seconds: 900

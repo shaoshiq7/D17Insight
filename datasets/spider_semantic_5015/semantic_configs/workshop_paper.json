@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "dataset_id": "workshop_paper",
+  "dialect": "sqlite",
+  "domain_id": "scientific_research",
+  "domain_label_zh": "科研组织与学术成果",
+  "topic_label_zh": "学术研讨会论文投稿与录用",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "workshop",
+      "label": "workshop",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "submission",
+      "label": "submission",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Acceptance",
+      "label": "acceptance",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "workshop",
+      "column": "Workshop_ID",
+      "label": "workshop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "workshop",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "workshop",
+      "column": "Venue",
+      "label": "venue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "workshop",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "submission",
+      "column": "Submission_ID",
+      "label": "submission id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "submission",
+      "column": "Scores",
+      "label": "scores",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "submission",
+      "column": "Author",
+      "label": "author",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "submission",
+      "column": "College",
+      "label": "college",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Acceptance",
+      "column": "Submission_ID",
+      "label": "submission id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Acceptance",
+      "column": "Workshop_ID",
+      "label": "workshop id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Acceptance",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Acceptance.Workshop_ID",
+      "to": "workshop.Workshop_ID"
+    },
+    {
+      "from": "Acceptance.Submission_ID",
+      "to": "submission.Submission_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

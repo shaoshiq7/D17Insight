@@ -1,0 +1,653 @@
+{
+  "db_id": "customer_complaints",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Complaints",
+      "label": "complaints",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Staff",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Staff",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Staff",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Staff",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Staff",
+      "column": "phone_number",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Customers",
+      "column": "customer_type_code",
+      "label": "customer type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Customers",
+      "column": "address_line_1",
+      "label": "address line 1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "address_line_2",
+      "label": "address line 2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "town_city",
+      "label": "town city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers",
+      "column": "state",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Customers",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers",
+      "column": "phone_number",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Products",
+      "column": "parent_product_id",
+      "label": "parent product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Products",
+      "column": "product_category_code",
+      "label": "product category code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Products",
+      "column": "date_product_first_available",
+      "label": "date product first available",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Products",
+      "column": "date_product_discontinued",
+      "label": "date product discontinued",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Products",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Products",
+      "column": "product_description",
+      "label": "product description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Products",
+      "column": "product_price",
+      "label": "product price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Complaints",
+      "column": "complaint_id",
+      "label": "complaint id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Complaints",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Complaints",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Complaints",
+      "column": "complaint_outcome_code",
+      "label": "complaint outcome code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Complaints",
+      "column": "complaint_status_code",
+      "label": "complaint status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Complaints",
+      "column": "complaint_type_code",
+      "label": "complaint type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Complaints",
+      "column": "date_complaint_raised",
+      "label": "date complaint raised",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Complaints",
+      "column": "date_complaint_closed",
+      "label": "date complaint closed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Complaints",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Complaints.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Complaints.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Complaints.staff_id",
+      "to": "Staff.staff_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "staff id"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "email address"
+      ],
+      [
+        0,
+        "phone number"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "customer type code"
+      ],
+      [
+        1,
+        "address line 1"
+      ],
+      [
+        1,
+        "address line 2"
+      ],
+      [
+        1,
+        "town city"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        1,
+        "email address"
+      ],
+      [
+        1,
+        "phone number"
+      ],
+      [
+        2,
+        "product id"
+      ],
+      [
+        2,
+        "parent product id"
+      ],
+      [
+        2,
+        "product category code"
+      ],
+      [
+        2,
+        "date product first available"
+      ],
+      [
+        2,
+        "date product discontinued"
+      ],
+      [
+        2,
+        "product name"
+      ],
+      [
+        2,
+        "product description"
+      ],
+      [
+        2,
+        "product price"
+      ],
+      [
+        3,
+        "complaint id"
+      ],
+      [
+        3,
+        "product id"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "complaint outcome code"
+      ],
+      [
+        3,
+        "complaint status code"
+      ],
+      [
+        3,
+        "complaint type code"
+      ],
+      [
+        3,
+        "date complaint raised"
+      ],
+      [
+        3,
+        "date complaint closed"
+      ],
+      [
+        3,
+        "staff id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "staff_id"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "first_name"
+      ],
+      [
+        0,
+        "last_name"
+      ],
+      [
+        0,
+        "email_address"
+      ],
+      [
+        0,
+        "phone_number"
+      ],
+      [
+        1,
+        "customer_id"
+      ],
+      [
+        1,
+        "customer_type_code"
+      ],
+      [
+        1,
+        "address_line_1"
+      ],
+      [
+        1,
+        "address_line_2"
+      ],
+      [
+        1,
+        "town_city"
+      ],
+      [
+        1,
+        "state"
+      ],
+      [
+        1,
+        "email_address"
+      ],
+      [
+        1,
+        "phone_number"
+      ],
+      [
+        2,
+        "product_id"
+      ],
+      [
+        2,
+        "parent_product_id"
+      ],
+      [
+        2,
+        "product_category_code"
+      ],
+      [
+        2,
+        "date_product_first_available"
+      ],
+      [
+        2,
+        "date_product_discontinued"
+      ],
+      [
+        2,
+        "product_name"
+      ],
+      [
+        2,
+        "product_description"
+      ],
+      [
+        2,
+        "product_price"
+      ],
+      [
+        3,
+        "complaint_id"
+      ],
+      [
+        3,
+        "product_id"
+      ],
+      [
+        3,
+        "customer_id"
+      ],
+      [
+        3,
+        "complaint_outcome_code"
+      ],
+      [
+        3,
+        "complaint_status_code"
+      ],
+      [
+        3,
+        "complaint_type_code"
+      ],
+      [
+        3,
+        "date_complaint_raised"
+      ],
+      [
+        3,
+        "date_complaint_closed"
+      ],
+      [
+        3,
+        "staff_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "number"
+    ],
+    "db_id": "customer_complaints",
+    "foreign_keys": [
+      [
+        25,
+        7
+      ],
+      [
+        24,
+        15
+      ],
+      [
+        31,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      15
+    ],
+    "table_names": [
+      "staff",
+      "customers",
+      "products",
+      "complaints"
+    ],
+    "table_names_original": [
+      "Staff",
+      "Customers",
+      "Products",
+      "Complaints"
+    ]
+  }
+}

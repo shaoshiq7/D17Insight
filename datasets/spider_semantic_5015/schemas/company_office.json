@@ -1,0 +1,385 @@
+{
+  "db_id": "company_office",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "buildings",
+      "label": "buildings",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Companies",
+      "label": "companies",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Office_locations",
+      "label": "office locations",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "buildings",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "buildings",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "buildings",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "buildings",
+      "column": "Height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "buildings",
+      "column": "Stories",
+      "label": "stories",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "buildings",
+      "column": "Status",
+      "label": "status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Companies",
+      "column": "id",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Companies",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Companies",
+      "column": "Headquarters",
+      "label": "headquarters",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Companies",
+      "column": "Industry",
+      "label": "industry",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Companies",
+      "column": "Sales_billion",
+      "label": "sales billion",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Companies",
+      "column": "Profits_billion",
+      "label": "profits billion",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Companies",
+      "column": "Assets_billion",
+      "label": "assets billion",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Companies",
+      "column": "Market_Value_billion",
+      "label": "market value billion",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Office_locations",
+      "column": "building_id",
+      "label": "building id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Office_locations",
+      "column": "company_id",
+      "label": "company id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Office_locations",
+      "column": "move_in_year",
+      "label": "move in year",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Office_locations.company_id",
+      "to": "Companies.id"
+    },
+    {
+      "from": "Office_locations.building_id",
+      "to": "buildings.id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "height"
+      ],
+      [
+        0,
+        "stories"
+      ],
+      [
+        0,
+        "status"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "headquarters"
+      ],
+      [
+        1,
+        "industry"
+      ],
+      [
+        1,
+        "sales billion"
+      ],
+      [
+        1,
+        "profits billion"
+      ],
+      [
+        1,
+        "assets billion"
+      ],
+      [
+        1,
+        "market value billion"
+      ],
+      [
+        2,
+        "building id"
+      ],
+      [
+        2,
+        "company id"
+      ],
+      [
+        2,
+        "move in year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "City"
+      ],
+      [
+        0,
+        "Height"
+      ],
+      [
+        0,
+        "Stories"
+      ],
+      [
+        0,
+        "Status"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "Headquarters"
+      ],
+      [
+        1,
+        "Industry"
+      ],
+      [
+        1,
+        "Sales_billion"
+      ],
+      [
+        1,
+        "Profits_billion"
+      ],
+      [
+        1,
+        "Assets_billion"
+      ],
+      [
+        1,
+        "Market_Value_billion"
+      ],
+      [
+        2,
+        "building_id"
+      ],
+      [
+        2,
+        "company_id"
+      ],
+      [
+        2,
+        "move_in_year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "company_office",
+    "foreign_keys": [
+      [
+        16,
+        7
+      ],
+      [
+        15,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      15
+    ],
+    "table_names": [
+      "buildings",
+      "companies",
+      "office locations"
+    ],
+    "table_names_original": [
+      "buildings",
+      "Companies",
+      "Office_locations"
+    ]
+  }
+}

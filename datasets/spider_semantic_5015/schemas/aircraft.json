@@ -1,0 +1,617 @@
+{
+  "db_id": "aircraft",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "pilot",
+      "label": "pilot",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "aircraft",
+      "label": "aircraft",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "match",
+      "label": "match",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "airport",
+      "label": "airport",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "airport_aircraft",
+      "label": "airport aircraft",
+      "field_ids": [
+        "c26",
+        "c27",
+        "c28"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "pilot",
+      "column": "Pilot_Id",
+      "label": "pilot id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "pilot",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "pilot",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "aircraft",
+      "column": "Aircraft_ID",
+      "label": "aircraft id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "aircraft",
+      "column": "Aircraft",
+      "label": "aircraft",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "aircraft",
+      "column": "Description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "aircraft",
+      "column": "Max_Gross_Weight",
+      "label": "max gross weight",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "aircraft",
+      "column": "Total_disk_area",
+      "label": "total disk area",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "aircraft",
+      "column": "Max_disk_Loading",
+      "label": "max disk loading",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "match",
+      "column": "Round",
+      "label": "round",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "match",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "match",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "match",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "match",
+      "column": "Fastest_Qualifying",
+      "label": "fastest qualifying",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "match",
+      "column": "Winning_Pilot",
+      "label": "winning pilot",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "match",
+      "column": "Winning_Aircraft",
+      "label": "winning aircraft",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "airport",
+      "column": "Airport_ID",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "airport",
+      "column": "Airport_Name",
+      "label": "airport name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "airport",
+      "column": "Total_Passengers",
+      "label": "total passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "airport",
+      "column": "%_Change_2007",
+      "label": "% change 2007",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "airport",
+      "column": "International_Passengers",
+      "label": "international passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "airport",
+      "column": "Domestic_Passengers",
+      "label": "domestic passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "airport",
+      "column": "Transit_Passengers",
+      "label": "transit passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "airport",
+      "column": "Aircraft_Movements",
+      "label": "aircraft movements",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "airport",
+      "column": "Freight_Metric_Tonnes",
+      "label": "freight metric tonnes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "airport_aircraft",
+      "column": "ID",
+      "label": "id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "airport_aircraft",
+      "column": "Airport_ID",
+      "label": "airport id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "airport_aircraft",
+      "column": "Aircraft_ID",
+      "label": "aircraft id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "match.Winning_Pilot",
+      "to": "pilot.Pilot_Id"
+    },
+    {
+      "from": "match.Winning_Aircraft",
+      "to": "aircraft.Aircraft_ID"
+    },
+    {
+      "from": "airport_aircraft.Aircraft_ID",
+      "to": "aircraft.Aircraft_ID"
+    },
+    {
+      "from": "airport_aircraft.Airport_ID",
+      "to": "airport.Airport_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "pilot id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "aircraft id"
+      ],
+      [
+        1,
+        "aircraft"
+      ],
+      [
+        1,
+        "description"
+      ],
+      [
+        1,
+        "max gross weight"
+      ],
+      [
+        1,
+        "total disk area"
+      ],
+      [
+        1,
+        "max disk loading"
+      ],
+      [
+        2,
+        "round"
+      ],
+      [
+        2,
+        "location"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "date"
+      ],
+      [
+        2,
+        "fastest qualifying"
+      ],
+      [
+        2,
+        "winning pilot"
+      ],
+      [
+        2,
+        "winning aircraft"
+      ],
+      [
+        3,
+        "airport id"
+      ],
+      [
+        3,
+        "airport name"
+      ],
+      [
+        3,
+        "total passengers"
+      ],
+      [
+        3,
+        "% change 2007"
+      ],
+      [
+        3,
+        "international passengers"
+      ],
+      [
+        3,
+        "domestic passengers"
+      ],
+      [
+        3,
+        "transit passengers"
+      ],
+      [
+        3,
+        "aircraft movements"
+      ],
+      [
+        3,
+        "freight metric tonnes"
+      ],
+      [
+        4,
+        "id"
+      ],
+      [
+        4,
+        "airport id"
+      ],
+      [
+        4,
+        "aircraft id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Pilot_Id"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        1,
+        "Aircraft_ID"
+      ],
+      [
+        1,
+        "Aircraft"
+      ],
+      [
+        1,
+        "Description"
+      ],
+      [
+        1,
+        "Max_Gross_Weight"
+      ],
+      [
+        1,
+        "Total_disk_area"
+      ],
+      [
+        1,
+        "Max_disk_Loading"
+      ],
+      [
+        2,
+        "Round"
+      ],
+      [
+        2,
+        "Location"
+      ],
+      [
+        2,
+        "Country"
+      ],
+      [
+        2,
+        "Date"
+      ],
+      [
+        2,
+        "Fastest_Qualifying"
+      ],
+      [
+        2,
+        "Winning_Pilot"
+      ],
+      [
+        2,
+        "Winning_Aircraft"
+      ],
+      [
+        3,
+        "Airport_ID"
+      ],
+      [
+        3,
+        "Airport_Name"
+      ],
+      [
+        3,
+        "Total_Passengers"
+      ],
+      [
+        3,
+        "%_Change_2007"
+      ],
+      [
+        3,
+        "International_Passengers"
+      ],
+      [
+        3,
+        "Domestic_Passengers"
+      ],
+      [
+        3,
+        "Transit_Passengers"
+      ],
+      [
+        3,
+        "Aircraft_Movements"
+      ],
+      [
+        3,
+        "Freight_Metric_Tonnes"
+      ],
+      [
+        4,
+        "ID"
+      ],
+      [
+        4,
+        "Airport_ID"
+      ],
+      [
+        4,
+        "Aircraft_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "aircraft",
+    "foreign_keys": [
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        28,
+        4
+      ],
+      [
+        27,
+        17
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      10,
+      17,
+      27
+    ],
+    "table_names": [
+      "pilot",
+      "aircraft",
+      "match",
+      "airport",
+      "airport aircraft"
+    ],
+    "table_names_original": [
+      "pilot",
+      "aircraft",
+      "match",
+      "airport",
+      "airport_aircraft"
+    ]
+  }
+}

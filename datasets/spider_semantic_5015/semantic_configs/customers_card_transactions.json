@@ -1,0 +1,322 @@
+{
+  "version": "1.0",
+  "dataset_id": "customers_card_transactions",
+  "dialect": "sqlite",
+  "domain_id": "banking_and_investment",
+  "domain_label_zh": "银行金融与证券投资",
+  "topic_label_zh": "客户银行卡账户与金融交易",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Accounts",
+      "label": "accounts",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Customers_Cards",
+      "label": "customers cards",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Financial_Transactions",
+      "label": "financial transactions",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Accounts",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Accounts",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Accounts",
+      "column": "account_name",
+      "label": "account name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Accounts",
+      "column": "other_account_details",
+      "label": "other account details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Customers",
+      "column": "customer_first_name",
+      "label": "customer first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Customers",
+      "column": "customer_last_name",
+      "label": "customer last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Customers",
+      "column": "customer_address",
+      "label": "customer address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Customers",
+      "column": "customer_phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "customer_email",
+      "label": "customer email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "other_customer_details",
+      "label": "other customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers_Cards",
+      "column": "card_id",
+      "label": "card id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Customers_Cards",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers_Cards",
+      "column": "card_type_code",
+      "label": "card type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customers_Cards",
+      "column": "card_number",
+      "label": "card number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customers_Cards",
+      "column": "date_valid_from",
+      "label": "date valid from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customers_Cards",
+      "column": "date_valid_to",
+      "label": "date valid to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customers_Cards",
+      "column": "other_card_details",
+      "label": "other card details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Financial_Transactions",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Financial_Transactions",
+      "column": "previous_transaction_id",
+      "label": "previous transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Financial_Transactions",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Financial_Transactions",
+      "column": "card_id",
+      "label": "card id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Financial_Transactions",
+      "column": "transaction_type",
+      "label": "transaction type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Financial_Transactions",
+      "column": "transaction_date",
+      "label": "transaction date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Financial_Transactions",
+      "column": "transaction_amount",
+      "label": "transaction amount",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Financial_Transactions",
+      "column": "transaction_comment",
+      "label": "transaction comment",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Financial_Transactions",
+      "column": "other_transaction_details",
+      "label": "other transaction details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Financial_Transactions.account_id",
+      "to": "Accounts.account_id"
+    },
+    {
+      "from": "Financial_Transactions.card_id",
+      "to": "Customers_Cards.card_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

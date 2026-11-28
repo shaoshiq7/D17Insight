@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "validation_scope": "Source identity, count and split integrity, prompt consistency, codec round-trip, and EXPLAIN QUERY PLAN against empty SQLite schemas. No real Spider row execution, model inference, or EX accuracy measurement.",
+  "sqlglot_version": "30.30.0",
+  "sqlite_version": "3.50.4",
+  "counts": {
+    "samples": 5015,
+    "unique_sample_ids": 5015,
+    "unique_source_indices": 5015,
+    "unique_db_question": 5015,
+    "unique_raw_sql": 2831,
+    "unique_normalized_sql": 2831,
+    "unique_db_raw_sql": 2831,
+    "unique_db_normalized_sql": 2831,
+    "databases": 112,
+    "custom_topics": 26,
+    "official_dev_database_overlap": 0
+  },
+  "split_counts": {
+    "train": 4413,
+    "valid": 602,
+    "train_databases": 100,
+    "valid_databases": 12,
+    "database_overlap": 0,
+    "normalized_sql_overlap": 0,
+    "raw_sql_overlap": 0
+  },
+  "checks": {
+    "ddl_schemas_created": 112,
+    "source_rows_checked": 5015,
+    "codec_roundtrip_samples": 5015,
+    "empty_sqlite_compilation_samples": 5015,
+    "empty_sqlite_compilation_unique_db_sql": 2831,
+    "prompt_conversations_checked": 5015,
+    "complete_target_sql_strings_found_in_inputs": 0
+  },
+  "error_count": 0,
+  "errors": [],
+  "elapsed_seconds": 28.516
+}

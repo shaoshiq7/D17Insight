@@ -1,0 +1,277 @@
+{
+  "db_id": "workshop_paper",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "workshop",
+      "label": "workshop",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "submission",
+      "label": "submission",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Acceptance",
+      "label": "acceptance",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "workshop",
+      "column": "Workshop_ID",
+      "label": "workshop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "workshop",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "workshop",
+      "column": "Venue",
+      "label": "venue",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "workshop",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "submission",
+      "column": "Submission_ID",
+      "label": "submission id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "submission",
+      "column": "Scores",
+      "label": "scores",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "submission",
+      "column": "Author",
+      "label": "author",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "submission",
+      "column": "College",
+      "label": "college",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Acceptance",
+      "column": "Submission_ID",
+      "label": "submission id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Acceptance",
+      "column": "Workshop_ID",
+      "label": "workshop id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Acceptance",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Acceptance.Workshop_ID",
+      "to": "workshop.Workshop_ID"
+    },
+    {
+      "from": "Acceptance.Submission_ID",
+      "to": "submission.Submission_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "workshop id"
+      ],
+      [
+        0,
+        "date"
+      ],
+      [
+        0,
+        "venue"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        1,
+        "submission id"
+      ],
+      [
+        1,
+        "scores"
+      ],
+      [
+        1,
+        "author"
+      ],
+      [
+        1,
+        "college"
+      ],
+      [
+        2,
+        "submission id"
+      ],
+      [
+        2,
+        "workshop id"
+      ],
+      [
+        2,
+        "result"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Workshop_ID"
+      ],
+      [
+        0,
+        "Date"
+      ],
+      [
+        0,
+        "Venue"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        1,
+        "Submission_ID"
+      ],
+      [
+        1,
+        "Scores"
+      ],
+      [
+        1,
+        "Author"
+      ],
+      [
+        1,
+        "College"
+      ],
+      [
+        2,
+        "Submission_ID"
+      ],
+      [
+        2,
+        "Workshop_ID"
+      ],
+      [
+        2,
+        "Result"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "workshop_paper",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9
+    ],
+    "table_names": [
+      "workshop",
+      "submission",
+      "acceptance"
+    ],
+    "table_names_original": [
+      "workshop",
+      "submission",
+      "Acceptance"
+    ]
+  }
+}

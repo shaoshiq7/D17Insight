@@ -1,0 +1,3455 @@
+{
+  "version": "1.0",
+  "dataset_id": "baseball_1",
+  "dialect": "sqlite",
+  "domain_id": "sports_and_competitions",
+  "domain_label_zh": "体育赛事与运动员",
+  "topic_label_zh": "棒球联盟球队球员与赛季技术统计",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "all_star",
+      "label": "all star",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "appearances",
+      "label": "appearances",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "manager_award",
+      "label": "manager award",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "player_award",
+      "label": "player award",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41"
+      ]
+    },
+    {
+      "id": "manager_award_vote",
+      "label": "manager award vote",
+      "field_ids": [
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46",
+        "c47",
+        "c48"
+      ]
+    },
+    {
+      "id": "player_award_vote",
+      "label": "player award vote",
+      "field_ids": [
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55"
+      ]
+    },
+    {
+      "id": "batting",
+      "label": "batting",
+      "field_ids": [
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62",
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c67",
+        "c68",
+        "c69",
+        "c70",
+        "c71",
+        "c72",
+        "c73",
+        "c74",
+        "c75",
+        "c76",
+        "c77"
+      ]
+    },
+    {
+      "id": "batting_postseason",
+      "label": "batting postseason",
+      "field_ids": [
+        "c78",
+        "c79",
+        "c80",
+        "c81",
+        "c82",
+        "c83",
+        "c84",
+        "c85",
+        "c86",
+        "c87",
+        "c88",
+        "c89",
+        "c90",
+        "c91",
+        "c92",
+        "c93",
+        "c94",
+        "c95",
+        "c96",
+        "c97",
+        "c98",
+        "c99"
+      ]
+    },
+    {
+      "id": "player_college",
+      "label": "player college",
+      "field_ids": [
+        "c100",
+        "c101",
+        "c102"
+      ]
+    },
+    {
+      "id": "fielding",
+      "label": "fielding",
+      "field_ids": [
+        "c103",
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115",
+        "c116",
+        "c117",
+        "c118",
+        "c119",
+        "c120"
+      ]
+    },
+    {
+      "id": "fielding_outfield",
+      "label": "fielding outfield",
+      "field_ids": [
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126"
+      ]
+    },
+    {
+      "id": "fielding_postseason",
+      "label": "fielding postseason",
+      "field_ids": [
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c132",
+        "c133",
+        "c134",
+        "c135",
+        "c136",
+        "c137",
+        "c138",
+        "c139",
+        "c140",
+        "c141",
+        "c142",
+        "c143"
+      ]
+    },
+    {
+      "id": "hall_of_fame",
+      "label": "hall of fame",
+      "field_ids": [
+        "c144",
+        "c145",
+        "c146",
+        "c147",
+        "c148",
+        "c149",
+        "c150",
+        "c151",
+        "c152"
+      ]
+    },
+    {
+      "id": "home_game",
+      "label": "home game",
+      "field_ids": [
+        "c153",
+        "c154",
+        "c155",
+        "c156",
+        "c157",
+        "c158",
+        "c159",
+        "c160",
+        "c161"
+      ]
+    },
+    {
+      "id": "manager",
+      "label": "manager",
+      "field_ids": [
+        "c162",
+        "c163",
+        "c164",
+        "c165",
+        "c166",
+        "c167",
+        "c168",
+        "c169",
+        "c170",
+        "c171"
+      ]
+    },
+    {
+      "id": "manager_half",
+      "label": "manager half",
+      "field_ids": [
+        "c172",
+        "c173",
+        "c174",
+        "c175",
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c181"
+      ]
+    },
+    {
+      "id": "player",
+      "label": "player",
+      "field_ids": [
+        "c182",
+        "c183",
+        "c184",
+        "c185",
+        "c186",
+        "c187",
+        "c188",
+        "c189",
+        "c190",
+        "c191",
+        "c192",
+        "c193",
+        "c194",
+        "c195",
+        "c196",
+        "c197",
+        "c198",
+        "c199",
+        "c200",
+        "c201",
+        "c202",
+        "c203",
+        "c204",
+        "c205"
+      ]
+    },
+    {
+      "id": "park",
+      "label": "park",
+      "field_ids": [
+        "c206",
+        "c207",
+        "c208",
+        "c209",
+        "c210",
+        "c211"
+      ]
+    },
+    {
+      "id": "pitching",
+      "label": "pitching",
+      "field_ids": [
+        "c212",
+        "c213",
+        "c214",
+        "c215",
+        "c216",
+        "c217",
+        "c218",
+        "c219",
+        "c220",
+        "c221",
+        "c222",
+        "c223",
+        "c224",
+        "c225",
+        "c226",
+        "c227",
+        "c228",
+        "c229",
+        "c230",
+        "c231",
+        "c232",
+        "c233",
+        "c234",
+        "c235",
+        "c236",
+        "c237",
+        "c238",
+        "c239",
+        "c240",
+        "c241"
+      ]
+    },
+    {
+      "id": "pitching_postseason",
+      "label": "pitching postseason",
+      "field_ids": [
+        "c242",
+        "c243",
+        "c244",
+        "c245",
+        "c246",
+        "c247",
+        "c248",
+        "c249",
+        "c250",
+        "c251",
+        "c252",
+        "c253",
+        "c254",
+        "c255",
+        "c256",
+        "c257",
+        "c258",
+        "c259",
+        "c260",
+        "c261",
+        "c262",
+        "c263",
+        "c264",
+        "c265",
+        "c266",
+        "c267",
+        "c268",
+        "c269",
+        "c270",
+        "c271"
+      ]
+    },
+    {
+      "id": "salary",
+      "label": "salary",
+      "field_ids": [
+        "c272",
+        "c273",
+        "c274",
+        "c275",
+        "c276"
+      ]
+    },
+    {
+      "id": "college",
+      "label": "college",
+      "field_ids": [
+        "c277",
+        "c278",
+        "c279",
+        "c280",
+        "c281"
+      ]
+    },
+    {
+      "id": "postseason",
+      "label": "postseason",
+      "field_ids": [
+        "c282",
+        "c283",
+        "c284",
+        "c285",
+        "c286",
+        "c287",
+        "c288",
+        "c289",
+        "c290"
+      ]
+    },
+    {
+      "id": "team",
+      "label": "team",
+      "field_ids": [
+        "c291",
+        "c292",
+        "c293",
+        "c294",
+        "c295",
+        "c296",
+        "c297",
+        "c298",
+        "c299",
+        "c300",
+        "c301",
+        "c302",
+        "c303",
+        "c304",
+        "c305",
+        "c306",
+        "c307",
+        "c308",
+        "c309",
+        "c310",
+        "c311",
+        "c312",
+        "c313",
+        "c314",
+        "c315",
+        "c316",
+        "c317",
+        "c318",
+        "c319",
+        "c320",
+        "c321",
+        "c322",
+        "c323",
+        "c324",
+        "c325",
+        "c326",
+        "c327",
+        "c328",
+        "c329",
+        "c330",
+        "c331",
+        "c332",
+        "c333",
+        "c334",
+        "c335",
+        "c336",
+        "c337",
+        "c338"
+      ]
+    },
+    {
+      "id": "team_franchise",
+      "label": "team franchise",
+      "field_ids": [
+        "c339",
+        "c340",
+        "c341",
+        "c342"
+      ]
+    },
+    {
+      "id": "team_half",
+      "label": "team half",
+      "field_ids": [
+        "c343",
+        "c344",
+        "c345",
+        "c346",
+        "c347",
+        "c348",
+        "c349",
+        "c350",
+        "c351",
+        "c352"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "all_star",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c2",
+      "table": "all_star",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "all_star",
+      "column": "game_num",
+      "label": "game num",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "all_star",
+      "column": "game_id",
+      "label": "game id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "all_star",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "all_star",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "all_star",
+      "column": "gp",
+      "label": "gp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "all_star",
+      "column": "starting_pos",
+      "label": "starting pos",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "appearances",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "appearances",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "appearances",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "appearances",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "appearances",
+      "column": "g_all",
+      "label": "g all",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "appearances",
+      "column": "gs",
+      "label": "gs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "appearances",
+      "column": "g_batting",
+      "label": "g batting",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "appearances",
+      "column": "g_defense",
+      "label": "g defense",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "appearances",
+      "column": "g_p",
+      "label": "g p",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "appearances",
+      "column": "g_c",
+      "label": "g c",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "appearances",
+      "column": "g_1b",
+      "label": "g 1b",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "appearances",
+      "column": "g_2b",
+      "label": "g 2b",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "appearances",
+      "column": "g_3b",
+      "label": "g 3b",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "appearances",
+      "column": "g_ss",
+      "label": "g ss",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "appearances",
+      "column": "g_lf",
+      "label": "g lf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "appearances",
+      "column": "g_cf",
+      "label": "g cf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "appearances",
+      "column": "g_rf",
+      "label": "g rf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "appearances",
+      "column": "g_of",
+      "label": "g of",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "appearances",
+      "column": "g_dh",
+      "label": "g dh",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "appearances",
+      "column": "g_ph",
+      "label": "g ph",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "appearances",
+      "column": "g_pr",
+      "label": "g pr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "manager_award",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "manager_award",
+      "column": "award_id",
+      "label": "award id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "manager_award",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "manager_award",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "manager_award",
+      "column": "tie",
+      "label": "tie",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "manager_award",
+      "column": "notes",
+      "label": "notes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "player_award",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "player_award",
+      "column": "award_id",
+      "label": "award id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "player_award",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "player_award",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "player_award",
+      "column": "tie",
+      "label": "tie",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "player_award",
+      "column": "notes",
+      "label": "notes",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "manager_award_vote",
+      "column": "award_id",
+      "label": "award id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "manager_award_vote",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "manager_award_vote",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "manager_award_vote",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "manager_award_vote",
+      "column": "points_won",
+      "label": "points won",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "manager_award_vote",
+      "column": "points_max",
+      "label": "points max",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "manager_award_vote",
+      "column": "votes_first",
+      "label": "votes first",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "player_award_vote",
+      "column": "award_id",
+      "label": "award id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "player_award_vote",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "player_award_vote",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "player_award_vote",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "player_award_vote",
+      "column": "points_won",
+      "label": "points won",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "player_award_vote",
+      "column": "points_max",
+      "label": "points max",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "player_award_vote",
+      "column": "votes_first",
+      "label": "votes first",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "batting",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "batting",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "batting",
+      "column": "stint",
+      "label": "stint",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "batting",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "batting",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "batting",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "batting",
+      "column": "ab",
+      "label": "ab",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "batting",
+      "column": "r",
+      "label": "r",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "batting",
+      "column": "h",
+      "label": "h",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c65",
+      "table": "batting",
+      "column": "double",
+      "label": "double",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c66",
+      "table": "batting",
+      "column": "triple",
+      "label": "triple",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c67",
+      "table": "batting",
+      "column": "hr",
+      "label": "hr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c68",
+      "table": "batting",
+      "column": "rbi",
+      "label": "rbi",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c69",
+      "table": "batting",
+      "column": "sb",
+      "label": "sb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c70",
+      "table": "batting",
+      "column": "cs",
+      "label": "cs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c71",
+      "table": "batting",
+      "column": "bb",
+      "label": "bb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c72",
+      "table": "batting",
+      "column": "so",
+      "label": "so",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c73",
+      "table": "batting",
+      "column": "ibb",
+      "label": "ibb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c74",
+      "table": "batting",
+      "column": "hbp",
+      "label": "hbp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c75",
+      "table": "batting",
+      "column": "sh",
+      "label": "sh",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c76",
+      "table": "batting",
+      "column": "sf",
+      "label": "sf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c77",
+      "table": "batting",
+      "column": "g_idp",
+      "label": "g idp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c78",
+      "table": "batting_postseason",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c79",
+      "table": "batting_postseason",
+      "column": "round",
+      "label": "round",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c80",
+      "table": "batting_postseason",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c81",
+      "table": "batting_postseason",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c82",
+      "table": "batting_postseason",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c83",
+      "table": "batting_postseason",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c84",
+      "table": "batting_postseason",
+      "column": "ab",
+      "label": "ab",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c85",
+      "table": "batting_postseason",
+      "column": "r",
+      "label": "r",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c86",
+      "table": "batting_postseason",
+      "column": "h",
+      "label": "h",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c87",
+      "table": "batting_postseason",
+      "column": "double",
+      "label": "double",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c88",
+      "table": "batting_postseason",
+      "column": "triple",
+      "label": "triple",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c89",
+      "table": "batting_postseason",
+      "column": "hr",
+      "label": "hr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c90",
+      "table": "batting_postseason",
+      "column": "rbi",
+      "label": "rbi",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c91",
+      "table": "batting_postseason",
+      "column": "sb",
+      "label": "sb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c92",
+      "table": "batting_postseason",
+      "column": "cs",
+      "label": "cs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c93",
+      "table": "batting_postseason",
+      "column": "bb",
+      "label": "bb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c94",
+      "table": "batting_postseason",
+      "column": "so",
+      "label": "so",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c95",
+      "table": "batting_postseason",
+      "column": "ibb",
+      "label": "ibb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c96",
+      "table": "batting_postseason",
+      "column": "hbp",
+      "label": "hbp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c97",
+      "table": "batting_postseason",
+      "column": "sh",
+      "label": "sh",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c98",
+      "table": "batting_postseason",
+      "column": "sf",
+      "label": "sf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c99",
+      "table": "batting_postseason",
+      "column": "g_idp",
+      "label": "g idp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c100",
+      "table": "player_college",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c101",
+      "table": "player_college",
+      "column": "college_id",
+      "label": "college id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c102",
+      "table": "player_college",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c103",
+      "table": "fielding",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c104",
+      "table": "fielding",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c105",
+      "table": "fielding",
+      "column": "stint",
+      "label": "stint",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c106",
+      "table": "fielding",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c107",
+      "table": "fielding",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c108",
+      "table": "fielding",
+      "column": "pos",
+      "label": "pos",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c109",
+      "table": "fielding",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c110",
+      "table": "fielding",
+      "column": "gs",
+      "label": "gs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c111",
+      "table": "fielding",
+      "column": "inn_outs",
+      "label": "inn outs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c112",
+      "table": "fielding",
+      "column": "po",
+      "label": "po",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c113",
+      "table": "fielding",
+      "column": "a",
+      "label": "a",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c114",
+      "table": "fielding",
+      "column": "e",
+      "label": "e",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c115",
+      "table": "fielding",
+      "column": "dp",
+      "label": "dp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c116",
+      "table": "fielding",
+      "column": "pb",
+      "label": "pb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c117",
+      "table": "fielding",
+      "column": "wp",
+      "label": "wp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c118",
+      "table": "fielding",
+      "column": "sb",
+      "label": "sb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c119",
+      "table": "fielding",
+      "column": "cs",
+      "label": "cs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c120",
+      "table": "fielding",
+      "column": "zr",
+      "label": "zr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c121",
+      "table": "fielding_outfield",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c122",
+      "table": "fielding_outfield",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c123",
+      "table": "fielding_outfield",
+      "column": "stint",
+      "label": "stint",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c124",
+      "table": "fielding_outfield",
+      "column": "glf",
+      "label": "glf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c125",
+      "table": "fielding_outfield",
+      "column": "gcf",
+      "label": "gcf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c126",
+      "table": "fielding_outfield",
+      "column": "grf",
+      "label": "grf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c127",
+      "table": "fielding_postseason",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c128",
+      "table": "fielding_postseason",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c129",
+      "table": "fielding_postseason",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c130",
+      "table": "fielding_postseason",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c131",
+      "table": "fielding_postseason",
+      "column": "round",
+      "label": "round",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c132",
+      "table": "fielding_postseason",
+      "column": "pos",
+      "label": "pos",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c133",
+      "table": "fielding_postseason",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c134",
+      "table": "fielding_postseason",
+      "column": "gs",
+      "label": "gs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c135",
+      "table": "fielding_postseason",
+      "column": "inn_outs",
+      "label": "inn outs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c136",
+      "table": "fielding_postseason",
+      "column": "po",
+      "label": "po",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c137",
+      "table": "fielding_postseason",
+      "column": "a",
+      "label": "a",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c138",
+      "table": "fielding_postseason",
+      "column": "e",
+      "label": "e",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c139",
+      "table": "fielding_postseason",
+      "column": "dp",
+      "label": "dp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c140",
+      "table": "fielding_postseason",
+      "column": "tp",
+      "label": "tp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c141",
+      "table": "fielding_postseason",
+      "column": "pb",
+      "label": "pb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c142",
+      "table": "fielding_postseason",
+      "column": "sb",
+      "label": "sb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c143",
+      "table": "fielding_postseason",
+      "column": "cs",
+      "label": "cs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c144",
+      "table": "hall_of_fame",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c145",
+      "table": "hall_of_fame",
+      "column": "yearid",
+      "label": "yearid",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c146",
+      "table": "hall_of_fame",
+      "column": "votedby",
+      "label": "votedby",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c147",
+      "table": "hall_of_fame",
+      "column": "ballots",
+      "label": "ballots",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c148",
+      "table": "hall_of_fame",
+      "column": "needed",
+      "label": "needed",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c149",
+      "table": "hall_of_fame",
+      "column": "votes",
+      "label": "votes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c150",
+      "table": "hall_of_fame",
+      "column": "inducted",
+      "label": "inducted",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c151",
+      "table": "hall_of_fame",
+      "column": "category",
+      "label": "category",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c152",
+      "table": "hall_of_fame",
+      "column": "needed_note",
+      "label": "needed note",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c153",
+      "table": "home_game",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c154",
+      "table": "home_game",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c155",
+      "table": "home_game",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c156",
+      "table": "home_game",
+      "column": "park_id",
+      "label": "park id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c157",
+      "table": "home_game",
+      "column": "span_first",
+      "label": "span first",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c158",
+      "table": "home_game",
+      "column": "span_last",
+      "label": "span last",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c159",
+      "table": "home_game",
+      "column": "games",
+      "label": "games",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c160",
+      "table": "home_game",
+      "column": "openings",
+      "label": "openings",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c161",
+      "table": "home_game",
+      "column": "attendance",
+      "label": "attendance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c162",
+      "table": "manager",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c163",
+      "table": "manager",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c164",
+      "table": "manager",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c165",
+      "table": "manager",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c166",
+      "table": "manager",
+      "column": "inseason",
+      "label": "inseason",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c167",
+      "table": "manager",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c168",
+      "table": "manager",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c169",
+      "table": "manager",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c170",
+      "table": "manager",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c171",
+      "table": "manager",
+      "column": "plyr_mgr",
+      "label": "plyr mgr",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c172",
+      "table": "manager_half",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c173",
+      "table": "manager_half",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c174",
+      "table": "manager_half",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c175",
+      "table": "manager_half",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c176",
+      "table": "manager_half",
+      "column": "inseason",
+      "label": "inseason",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c177",
+      "table": "manager_half",
+      "column": "half",
+      "label": "half",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c178",
+      "table": "manager_half",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c179",
+      "table": "manager_half",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c180",
+      "table": "manager_half",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c181",
+      "table": "manager_half",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c182",
+      "table": "player",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c183",
+      "table": "player",
+      "column": "birth_year",
+      "label": "birth year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c184",
+      "table": "player",
+      "column": "birth_month",
+      "label": "birth month",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c185",
+      "table": "player",
+      "column": "birth_day",
+      "label": "birth day",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c186",
+      "table": "player",
+      "column": "birth_country",
+      "label": "birth country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c187",
+      "table": "player",
+      "column": "birth_state",
+      "label": "birth state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c188",
+      "table": "player",
+      "column": "birth_city",
+      "label": "birth city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c189",
+      "table": "player",
+      "column": "death_year",
+      "label": "death year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c190",
+      "table": "player",
+      "column": "death_month",
+      "label": "death month",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c191",
+      "table": "player",
+      "column": "death_day",
+      "label": "death day",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c192",
+      "table": "player",
+      "column": "death_country",
+      "label": "death country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c193",
+      "table": "player",
+      "column": "death_state",
+      "label": "death state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c194",
+      "table": "player",
+      "column": "death_city",
+      "label": "death city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c195",
+      "table": "player",
+      "column": "name_first",
+      "label": "name first",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c196",
+      "table": "player",
+      "column": "name_last",
+      "label": "name last",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c197",
+      "table": "player",
+      "column": "name_given",
+      "label": "name given",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c198",
+      "table": "player",
+      "column": "weight",
+      "label": "weight",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c199",
+      "table": "player",
+      "column": "height",
+      "label": "height",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c200",
+      "table": "player",
+      "column": "bats",
+      "label": "bats",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c201",
+      "table": "player",
+      "column": "throws",
+      "label": "throws",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c202",
+      "table": "player",
+      "column": "debut",
+      "label": "debut",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c203",
+      "table": "player",
+      "column": "final_game",
+      "label": "final game",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c204",
+      "table": "player",
+      "column": "retro_id",
+      "label": "retro id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c205",
+      "table": "player",
+      "column": "bbref_id",
+      "label": "bbref id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c206",
+      "table": "park",
+      "column": "park_id",
+      "label": "park id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c207",
+      "table": "park",
+      "column": "park_name",
+      "label": "park name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c208",
+      "table": "park",
+      "column": "park_alias",
+      "label": "park alias",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c209",
+      "table": "park",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c210",
+      "table": "park",
+      "column": "state",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c211",
+      "table": "park",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c212",
+      "table": "pitching",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c213",
+      "table": "pitching",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c214",
+      "table": "pitching",
+      "column": "stint",
+      "label": "stint",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c215",
+      "table": "pitching",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c216",
+      "table": "pitching",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c217",
+      "table": "pitching",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c218",
+      "table": "pitching",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c219",
+      "table": "pitching",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c220",
+      "table": "pitching",
+      "column": "gs",
+      "label": "gs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c221",
+      "table": "pitching",
+      "column": "cg",
+      "label": "cg",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c222",
+      "table": "pitching",
+      "column": "sho",
+      "label": "sho",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c223",
+      "table": "pitching",
+      "column": "sv",
+      "label": "sv",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c224",
+      "table": "pitching",
+      "column": "ipouts",
+      "label": "ipouts",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c225",
+      "table": "pitching",
+      "column": "h",
+      "label": "h",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c226",
+      "table": "pitching",
+      "column": "er",
+      "label": "er",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c227",
+      "table": "pitching",
+      "column": "hr",
+      "label": "hr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c228",
+      "table": "pitching",
+      "column": "bb",
+      "label": "bb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c229",
+      "table": "pitching",
+      "column": "so",
+      "label": "so",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c230",
+      "table": "pitching",
+      "column": "baopp",
+      "label": "baopp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c231",
+      "table": "pitching",
+      "column": "era",
+      "label": "era",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c232",
+      "table": "pitching",
+      "column": "ibb",
+      "label": "ibb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c233",
+      "table": "pitching",
+      "column": "wp",
+      "label": "wp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c234",
+      "table": "pitching",
+      "column": "hbp",
+      "label": "hbp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c235",
+      "table": "pitching",
+      "column": "bk",
+      "label": "bk",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c236",
+      "table": "pitching",
+      "column": "bfp",
+      "label": "bfp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c237",
+      "table": "pitching",
+      "column": "gf",
+      "label": "gf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c238",
+      "table": "pitching",
+      "column": "r",
+      "label": "r",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c239",
+      "table": "pitching",
+      "column": "sh",
+      "label": "sh",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c240",
+      "table": "pitching",
+      "column": "sf",
+      "label": "sf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c241",
+      "table": "pitching",
+      "column": "g_idp",
+      "label": "g idp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c242",
+      "table": "pitching_postseason",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c243",
+      "table": "pitching_postseason",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c244",
+      "table": "pitching_postseason",
+      "column": "round",
+      "label": "round",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c245",
+      "table": "pitching_postseason",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c246",
+      "table": "pitching_postseason",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c247",
+      "table": "pitching_postseason",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c248",
+      "table": "pitching_postseason",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c249",
+      "table": "pitching_postseason",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c250",
+      "table": "pitching_postseason",
+      "column": "gs",
+      "label": "gs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c251",
+      "table": "pitching_postseason",
+      "column": "cg",
+      "label": "cg",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c252",
+      "table": "pitching_postseason",
+      "column": "sho",
+      "label": "sho",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c253",
+      "table": "pitching_postseason",
+      "column": "sv",
+      "label": "sv",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c254",
+      "table": "pitching_postseason",
+      "column": "ipouts",
+      "label": "ipouts",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c255",
+      "table": "pitching_postseason",
+      "column": "h",
+      "label": "h",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c256",
+      "table": "pitching_postseason",
+      "column": "er",
+      "label": "er",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c257",
+      "table": "pitching_postseason",
+      "column": "hr",
+      "label": "hr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c258",
+      "table": "pitching_postseason",
+      "column": "bb",
+      "label": "bb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c259",
+      "table": "pitching_postseason",
+      "column": "so",
+      "label": "so",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c260",
+      "table": "pitching_postseason",
+      "column": "baopp",
+      "label": "baopp",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c261",
+      "table": "pitching_postseason",
+      "column": "era",
+      "label": "era",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c262",
+      "table": "pitching_postseason",
+      "column": "ibb",
+      "label": "ibb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c263",
+      "table": "pitching_postseason",
+      "column": "wp",
+      "label": "wp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c264",
+      "table": "pitching_postseason",
+      "column": "hbp",
+      "label": "hbp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c265",
+      "table": "pitching_postseason",
+      "column": "bk",
+      "label": "bk",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c266",
+      "table": "pitching_postseason",
+      "column": "bfp",
+      "label": "bfp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c267",
+      "table": "pitching_postseason",
+      "column": "gf",
+      "label": "gf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c268",
+      "table": "pitching_postseason",
+      "column": "r",
+      "label": "r",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c269",
+      "table": "pitching_postseason",
+      "column": "sh",
+      "label": "sh",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c270",
+      "table": "pitching_postseason",
+      "column": "sf",
+      "label": "sf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c271",
+      "table": "pitching_postseason",
+      "column": "g_idp",
+      "label": "g idp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c272",
+      "table": "salary",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c273",
+      "table": "salary",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c274",
+      "table": "salary",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c275",
+      "table": "salary",
+      "column": "player_id",
+      "label": "player id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c276",
+      "table": "salary",
+      "column": "salary",
+      "label": "salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c277",
+      "table": "college",
+      "column": "college_id",
+      "label": "college id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c278",
+      "table": "college",
+      "column": "name_full",
+      "label": "name full",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c279",
+      "table": "college",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c280",
+      "table": "college",
+      "column": "state",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c281",
+      "table": "college",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c282",
+      "table": "postseason",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c283",
+      "table": "postseason",
+      "column": "round",
+      "label": "round",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c284",
+      "table": "postseason",
+      "column": "team_id_winner",
+      "label": "team id winner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c285",
+      "table": "postseason",
+      "column": "league_id_winner",
+      "label": "league id winner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c286",
+      "table": "postseason",
+      "column": "team_id_loser",
+      "label": "team id loser",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c287",
+      "table": "postseason",
+      "column": "league_id_loser",
+      "label": "league id loser",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c288",
+      "table": "postseason",
+      "column": "wins",
+      "label": "wins",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c289",
+      "table": "postseason",
+      "column": "losses",
+      "label": "losses",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c290",
+      "table": "postseason",
+      "column": "ties",
+      "label": "ties",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c291",
+      "table": "team",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c292",
+      "table": "team",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c293",
+      "table": "team",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c294",
+      "table": "team",
+      "column": "franchise_id",
+      "label": "franchise id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c295",
+      "table": "team",
+      "column": "div_id",
+      "label": "div id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c296",
+      "table": "team",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c297",
+      "table": "team",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c298",
+      "table": "team",
+      "column": "ghome",
+      "label": "ghome",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c299",
+      "table": "team",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c300",
+      "table": "team",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c301",
+      "table": "team",
+      "column": "div_win",
+      "label": "div win",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c302",
+      "table": "team",
+      "column": "wc_win",
+      "label": "wc win",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c303",
+      "table": "team",
+      "column": "lg_win",
+      "label": "lg win",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c304",
+      "table": "team",
+      "column": "ws_win",
+      "label": "ws win",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c305",
+      "table": "team",
+      "column": "r",
+      "label": "r",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c306",
+      "table": "team",
+      "column": "ab",
+      "label": "ab",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c307",
+      "table": "team",
+      "column": "h",
+      "label": "h",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c308",
+      "table": "team",
+      "column": "double",
+      "label": "double",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c309",
+      "table": "team",
+      "column": "triple",
+      "label": "triple",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c310",
+      "table": "team",
+      "column": "hr",
+      "label": "hr",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c311",
+      "table": "team",
+      "column": "bb",
+      "label": "bb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c312",
+      "table": "team",
+      "column": "so",
+      "label": "so",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c313",
+      "table": "team",
+      "column": "sb",
+      "label": "sb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c314",
+      "table": "team",
+      "column": "cs",
+      "label": "cs",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c315",
+      "table": "team",
+      "column": "hbp",
+      "label": "hbp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c316",
+      "table": "team",
+      "column": "sf",
+      "label": "sf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c317",
+      "table": "team",
+      "column": "ra",
+      "label": "ra",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c318",
+      "table": "team",
+      "column": "er",
+      "label": "er",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c319",
+      "table": "team",
+      "column": "era",
+      "label": "era",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c320",
+      "table": "team",
+      "column": "cg",
+      "label": "cg",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c321",
+      "table": "team",
+      "column": "sho",
+      "label": "sho",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c322",
+      "table": "team",
+      "column": "sv",
+      "label": "sv",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c323",
+      "table": "team",
+      "column": "ipouts",
+      "label": "ipouts",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c324",
+      "table": "team",
+      "column": "ha",
+      "label": "ha",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c325",
+      "table": "team",
+      "column": "hra",
+      "label": "hra",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c326",
+      "table": "team",
+      "column": "bba",
+      "label": "bba",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c327",
+      "table": "team",
+      "column": "soa",
+      "label": "soa",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c328",
+      "table": "team",
+      "column": "e",
+      "label": "e",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c329",
+      "table": "team",
+      "column": "dp",
+      "label": "dp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c330",
+      "table": "team",
+      "column": "fp",
+      "label": "fp",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c331",
+      "table": "team",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c332",
+      "table": "team",
+      "column": "park",
+      "label": "park",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c333",
+      "table": "team",
+      "column": "attendance",
+      "label": "attendance",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c334",
+      "table": "team",
+      "column": "bpf",
+      "label": "bpf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c335",
+      "table": "team",
+      "column": "ppf",
+      "label": "ppf",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c336",
+      "table": "team",
+      "column": "team_id_br",
+      "label": "team id br",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c337",
+      "table": "team",
+      "column": "team_id_lahman45",
+      "label": "team id lahman45",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c338",
+      "table": "team",
+      "column": "team_id_retro",
+      "label": "team id retro",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c339",
+      "table": "team_franchise",
+      "column": "franchise_id",
+      "label": "franchise id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c340",
+      "table": "team_franchise",
+      "column": "franchise_name",
+      "label": "franchise name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c341",
+      "table": "team_franchise",
+      "column": "active",
+      "label": "active",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c342",
+      "table": "team_franchise",
+      "column": "na_assoc",
+      "label": "na assoc",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c343",
+      "table": "team_half",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c344",
+      "table": "team_half",
+      "column": "league_id",
+      "label": "league id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c345",
+      "table": "team_half",
+      "column": "team_id",
+      "label": "team id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c346",
+      "table": "team_half",
+      "column": "half",
+      "label": "half",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c347",
+      "table": "team_half",
+      "column": "div_id",
+      "label": "div id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c348",
+      "table": "team_half",
+      "column": "div_win",
+      "label": "div win",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c349",
+      "table": "team_half",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c350",
+      "table": "team_half",
+      "column": "g",
+      "label": "g",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c351",
+      "table": "team_half",
+      "column": "w",
+      "label": "w",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c352",
+      "table": "team_half",
+      "column": "l",
+      "label": "l",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "all_star.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "appearances.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "appearances.team_id",
+      "to": "team.team_id"
+    },
+    {
+      "from": "manager_award.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "player_award.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "player_award_vote.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "batting.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "batting_postseason.team_id",
+      "to": "team.team_id"
+    },
+    {
+      "from": "batting_postseason.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "player_college.college_id",
+      "to": "college.college_id"
+    },
+    {
+      "from": "player_college.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "fielding.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "fielding_outfield.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "fielding_postseason.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "hall_of_fame.player_id",
+      "to": "player.player_id"
+    },
+    {
+      "from": "home_game.park_id",
+      "to": "park.park_id"
+    },
+    {
+      "from": "home_game.team_id",
+      "to": "team.team_id"
+    },
+    {
+      "from": "manager.team_id",
+      "to": "team.team_id"
+    },
+    {
+      "from": "manager_half.team_id",
+      "to": "team.team_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

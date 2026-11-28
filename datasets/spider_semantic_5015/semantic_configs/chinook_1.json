@@ -1,0 +1,741 @@
+{
+  "version": "1.0",
+  "dataset_id": "chinook_1",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "数字音乐商店客户发票与播放列表",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Album",
+      "label": "album",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Artist",
+      "label": "artist",
+      "field_ids": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Customer",
+      "label": "customer",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Employee",
+      "label": "employee",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "id": "Genre",
+      "label": "genre",
+      "field_ids": [
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "Invoice",
+      "label": "invoice",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44"
+      ]
+    },
+    {
+      "id": "InvoiceLine",
+      "label": "invoice line",
+      "field_ids": [
+        "c45",
+        "c46",
+        "c47",
+        "c48",
+        "c49"
+      ]
+    },
+    {
+      "id": "MediaType",
+      "label": "media type",
+      "field_ids": [
+        "c50",
+        "c51"
+      ]
+    },
+    {
+      "id": "Playlist",
+      "label": "playlist",
+      "field_ids": [
+        "c52",
+        "c53"
+      ]
+    },
+    {
+      "id": "PlaylistTrack",
+      "label": "playlist track",
+      "field_ids": [
+        "c54",
+        "c55"
+      ]
+    },
+    {
+      "id": "Track",
+      "label": "track",
+      "field_ids": [
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62",
+        "c63",
+        "c64"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Album",
+      "column": "AlbumId",
+      "label": "album id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Album",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Album",
+      "column": "ArtistId",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Artist",
+      "column": "ArtistId",
+      "label": "artist id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Artist",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Customer",
+      "column": "CustomerId",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Customer",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Customer",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Customer",
+      "column": "Company",
+      "label": "company",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customer",
+      "column": "Address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customer",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customer",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Customer",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customer",
+      "column": "PostalCode",
+      "label": "postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customer",
+      "column": "Phone",
+      "label": "phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customer",
+      "column": "Fax",
+      "label": "fax",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customer",
+      "column": "Email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customer",
+      "column": "SupportRepId",
+      "label": "support representative id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Employee",
+      "column": "EmployeeId",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "Employee",
+      "column": "LastName",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Employee",
+      "column": "FirstName",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Employee",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Employee",
+      "column": "ReportsTo",
+      "label": "reports to",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Employee",
+      "column": "BirthDate",
+      "label": "birth date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Employee",
+      "column": "HireDate",
+      "label": "hire date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Employee",
+      "column": "Address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Employee",
+      "column": "City",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Employee",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Employee",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Employee",
+      "column": "PostalCode",
+      "label": "postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Employee",
+      "column": "Phone",
+      "label": "phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Employee",
+      "column": "Fax",
+      "label": "fax",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Employee",
+      "column": "Email",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Genre",
+      "column": "GenreId",
+      "label": "genre id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c35",
+      "table": "Genre",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Invoice",
+      "column": "InvoiceId",
+      "label": "invoice id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c37",
+      "table": "Invoice",
+      "column": "CustomerId",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Invoice",
+      "column": "InvoiceDate",
+      "label": "invoice date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Invoice",
+      "column": "BillingAddress",
+      "label": "billing address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Invoice",
+      "column": "BillingCity",
+      "label": "billing city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Invoice",
+      "column": "BillingState",
+      "label": "billing state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "Invoice",
+      "column": "BillingCountry",
+      "label": "billing country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Invoice",
+      "column": "BillingPostalCode",
+      "label": "billing postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Invoice",
+      "column": "Total",
+      "label": "total",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "InvoiceLine",
+      "column": "InvoiceLineId",
+      "label": "invoice line id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c46",
+      "table": "InvoiceLine",
+      "column": "InvoiceId",
+      "label": "invoice id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "InvoiceLine",
+      "column": "TrackId",
+      "label": "track id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "InvoiceLine",
+      "column": "UnitPrice",
+      "label": "unit price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "InvoiceLine",
+      "column": "Quantity",
+      "label": "quantity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "MediaType",
+      "column": "MediaTypeId",
+      "label": "media type id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c51",
+      "table": "MediaType",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Playlist",
+      "column": "PlaylistId",
+      "label": "play list id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c53",
+      "table": "Playlist",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "PlaylistTrack",
+      "column": "PlaylistId",
+      "label": "play list id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c55",
+      "table": "PlaylistTrack",
+      "column": "TrackId",
+      "label": "track id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "Track",
+      "column": "TrackId",
+      "label": "track id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c57",
+      "table": "Track",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "Track",
+      "column": "AlbumId",
+      "label": "album id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "Track",
+      "column": "MediaTypeId",
+      "label": "media type id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "Track",
+      "column": "GenreId",
+      "label": "genre id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "Track",
+      "column": "Composer",
+      "label": "composer",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "Track",
+      "column": "Milliseconds",
+      "label": "milliseconds",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "Track",
+      "column": "Bytes",
+      "label": "bytes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "Track",
+      "column": "UnitPrice",
+      "label": "unit price",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Album.ArtistId",
+      "to": "Artist.ArtistId"
+    },
+    {
+      "from": "Customer.SupportRepId",
+      "to": "Employee.EmployeeId"
+    },
+    {
+      "from": "Employee.ReportsTo",
+      "to": "Employee.EmployeeId"
+    },
+    {
+      "from": "Invoice.CustomerId",
+      "to": "Customer.CustomerId"
+    },
+    {
+      "from": "InvoiceLine.TrackId",
+      "to": "Track.TrackId"
+    },
+    {
+      "from": "InvoiceLine.InvoiceId",
+      "to": "Invoice.InvoiceId"
+    },
+    {
+      "from": "PlaylistTrack.TrackId",
+      "to": "Track.TrackId"
+    },
+    {
+      "from": "PlaylistTrack.PlaylistId",
+      "to": "Playlist.PlaylistId"
+    },
+    {
+      "from": "Track.MediaTypeId",
+      "to": "MediaType.MediaTypeId"
+    },
+    {
+      "from": "Track.GenreId",
+      "to": "Genre.GenreId"
+    },
+    {
+      "from": "Track.AlbumId",
+      "to": "Album.AlbumId"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

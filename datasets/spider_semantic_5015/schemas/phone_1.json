@@ -1,0 +1,457 @@
+{
+  "db_id": "phone_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "chip_model",
+      "label": "chip model",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "screen_mode",
+      "label": "screen mode",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "phone",
+      "label": "phone",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "chip_model",
+      "column": "Model_name",
+      "label": "model name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "chip_model",
+      "column": "Launch_year",
+      "label": "launch year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "chip_model",
+      "column": "RAM_MiB",
+      "label": "ram mib",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "chip_model",
+      "column": "ROM_MiB",
+      "label": "rom mib",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "chip_model",
+      "column": "Slots",
+      "label": "slots",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "chip_model",
+      "column": "WiFi",
+      "label": "wifi",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "chip_model",
+      "column": "Bluetooth",
+      "label": "bluetooth",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "screen_mode",
+      "column": "Graphics_mode",
+      "label": "graphics mode",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "screen_mode",
+      "column": "Char_cells",
+      "label": "char cells",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "screen_mode",
+      "column": "Pixels",
+      "label": "pixels",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "screen_mode",
+      "column": "Hardware_colours",
+      "label": "hardware colours",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "screen_mode",
+      "column": "used_kb",
+      "label": "used kb",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "screen_mode",
+      "column": "map",
+      "label": "map",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "screen_mode",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "phone",
+      "column": "Company_name",
+      "label": "company name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "phone",
+      "column": "Hardware_Model_name",
+      "label": "hardware model name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "phone",
+      "column": "Accreditation_type",
+      "label": "accreditation type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "phone",
+      "column": "Accreditation_level",
+      "label": "accreditation level",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "phone",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "phone",
+      "column": "chip_model",
+      "label": "chip model",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "phone",
+      "column": "screen_mode",
+      "label": "screen mode",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "phone.chip_model",
+      "to": "chip_model.Model_name"
+    },
+    {
+      "from": "phone.screen_mode",
+      "to": "screen_mode.Graphics_mode"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "model name"
+      ],
+      [
+        0,
+        "launch year"
+      ],
+      [
+        0,
+        "ram mib"
+      ],
+      [
+        0,
+        "rom mib"
+      ],
+      [
+        0,
+        "slots"
+      ],
+      [
+        0,
+        "wifi"
+      ],
+      [
+        0,
+        "bluetooth"
+      ],
+      [
+        1,
+        "graphics mode"
+      ],
+      [
+        1,
+        "char cells"
+      ],
+      [
+        1,
+        "pixels"
+      ],
+      [
+        1,
+        "hardware colours"
+      ],
+      [
+        1,
+        "used kb"
+      ],
+      [
+        1,
+        "map"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        2,
+        "company name"
+      ],
+      [
+        2,
+        "hardware model name"
+      ],
+      [
+        2,
+        "accreditation type"
+      ],
+      [
+        2,
+        "accreditation level"
+      ],
+      [
+        2,
+        "date"
+      ],
+      [
+        2,
+        "chip model"
+      ],
+      [
+        2,
+        "screen mode"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Model_name"
+      ],
+      [
+        0,
+        "Launch_year"
+      ],
+      [
+        0,
+        "RAM_MiB"
+      ],
+      [
+        0,
+        "ROM_MiB"
+      ],
+      [
+        0,
+        "Slots"
+      ],
+      [
+        0,
+        "WiFi"
+      ],
+      [
+        0,
+        "Bluetooth"
+      ],
+      [
+        1,
+        "Graphics_mode"
+      ],
+      [
+        1,
+        "Char_cells"
+      ],
+      [
+        1,
+        "Pixels"
+      ],
+      [
+        1,
+        "Hardware_colours"
+      ],
+      [
+        1,
+        "used_kb"
+      ],
+      [
+        1,
+        "map"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        2,
+        "Company_name"
+      ],
+      [
+        2,
+        "Hardware_Model_name"
+      ],
+      [
+        2,
+        "Accreditation_type"
+      ],
+      [
+        2,
+        "Accreditation_level"
+      ],
+      [
+        2,
+        "Date"
+      ],
+      [
+        2,
+        "chip_model"
+      ],
+      [
+        2,
+        "screen_mode"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "phone_1",
+    "foreign_keys": [
+      [
+        20,
+        1
+      ],
+      [
+        21,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      16
+    ],
+    "table_names": [
+      "chip model",
+      "screen mode",
+      "phone"
+    ],
+    "table_names_original": [
+      "chip_model",
+      "screen_mode",
+      "phone"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+mcp_servers: [data-analysis]
+tools: []
+skills: []
+rules: _shared/rules.md
+mcp_tools_allowlist: [calculate_contribution, compare_periods, execute_python_analysis, load_artifact]

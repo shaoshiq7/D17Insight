@@ -1,0 +1,785 @@
+{
+  "db_id": "hr_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "regions",
+      "label": "regions",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "countries",
+      "label": "countries",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "departments",
+      "label": "departments",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "jobs",
+      "label": "jobs",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "employees",
+      "label": "employees",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "job_history",
+      "label": "job history",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "locations",
+      "label": "locations",
+      "field_ids": [
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "regions",
+      "column": "REGION_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "regions",
+      "column": "REGION_NAME",
+      "label": "region name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "countries",
+      "column": "COUNTRY_ID",
+      "label": "country id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "countries",
+      "column": "COUNTRY_NAME",
+      "label": "country name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "countries",
+      "column": "REGION_ID",
+      "label": "region id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "departments",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "departments",
+      "column": "DEPARTMENT_NAME",
+      "label": "department name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "departments",
+      "column": "MANAGER_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "departments",
+      "column": "LOCATION_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "jobs",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "jobs",
+      "column": "JOB_TITLE",
+      "label": "job title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "jobs",
+      "column": "MIN_SALARY",
+      "label": "min salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "jobs",
+      "column": "MAX_SALARY",
+      "label": "max salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "employees",
+      "column": "EMPLOYEE_ID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "employees",
+      "column": "FIRST_NAME",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "employees",
+      "column": "LAST_NAME",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "employees",
+      "column": "EMAIL",
+      "label": "email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "employees",
+      "column": "PHONE_NUMBER",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "employees",
+      "column": "HIRE_DATE",
+      "label": "hire date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "employees",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "employees",
+      "column": "SALARY",
+      "label": "salary",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "employees",
+      "column": "COMMISSION_PCT",
+      "label": "commission pct",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "employees",
+      "column": "MANAGER_ID",
+      "label": "manager id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "employees",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "job_history",
+      "column": "EMPLOYEE_ID",
+      "label": "employee id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "job_history",
+      "column": "START_DATE",
+      "label": "start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "job_history",
+      "column": "END_DATE",
+      "label": "end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "job_history",
+      "column": "JOB_ID",
+      "label": "job id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "job_history",
+      "column": "DEPARTMENT_ID",
+      "label": "department id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "locations",
+      "column": "LOCATION_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "locations",
+      "column": "STREET_ADDRESS",
+      "label": "street address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "locations",
+      "column": "POSTAL_CODE",
+      "label": "postal code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "locations",
+      "column": "CITY",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "locations",
+      "column": "STATE_PROVINCE",
+      "label": "state province",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "locations",
+      "column": "COUNTRY_ID",
+      "label": "country id",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "countries.REGION_ID",
+      "to": "regions.REGION_ID"
+    },
+    {
+      "from": "employees.JOB_ID",
+      "to": "jobs.JOB_ID"
+    },
+    {
+      "from": "employees.DEPARTMENT_ID",
+      "to": "departments.DEPARTMENT_ID"
+    },
+    {
+      "from": "job_history.JOB_ID",
+      "to": "jobs.JOB_ID"
+    },
+    {
+      "from": "job_history.DEPARTMENT_ID",
+      "to": "departments.DEPARTMENT_ID"
+    },
+    {
+      "from": "job_history.EMPLOYEE_ID",
+      "to": "employees.EMPLOYEE_ID"
+    },
+    {
+      "from": "locations.COUNTRY_ID",
+      "to": "countries.COUNTRY_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "region id"
+      ],
+      [
+        0,
+        "region name"
+      ],
+      [
+        1,
+        "country id"
+      ],
+      [
+        1,
+        "country name"
+      ],
+      [
+        1,
+        "region id"
+      ],
+      [
+        2,
+        "department id"
+      ],
+      [
+        2,
+        "department name"
+      ],
+      [
+        2,
+        "manager id"
+      ],
+      [
+        2,
+        "location id"
+      ],
+      [
+        3,
+        "job id"
+      ],
+      [
+        3,
+        "job title"
+      ],
+      [
+        3,
+        "min salary"
+      ],
+      [
+        3,
+        "max salary"
+      ],
+      [
+        4,
+        "employee id"
+      ],
+      [
+        4,
+        "first name"
+      ],
+      [
+        4,
+        "last name"
+      ],
+      [
+        4,
+        "email"
+      ],
+      [
+        4,
+        "phone number"
+      ],
+      [
+        4,
+        "hire date"
+      ],
+      [
+        4,
+        "job id"
+      ],
+      [
+        4,
+        "salary"
+      ],
+      [
+        4,
+        "commission pct"
+      ],
+      [
+        4,
+        "manager id"
+      ],
+      [
+        4,
+        "department id"
+      ],
+      [
+        5,
+        "employee id"
+      ],
+      [
+        5,
+        "start date"
+      ],
+      [
+        5,
+        "end date"
+      ],
+      [
+        5,
+        "job id"
+      ],
+      [
+        5,
+        "department id"
+      ],
+      [
+        6,
+        "location id"
+      ],
+      [
+        6,
+        "street address"
+      ],
+      [
+        6,
+        "postal code"
+      ],
+      [
+        6,
+        "city"
+      ],
+      [
+        6,
+        "state province"
+      ],
+      [
+        6,
+        "country id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "REGION_ID"
+      ],
+      [
+        0,
+        "REGION_NAME"
+      ],
+      [
+        1,
+        "COUNTRY_ID"
+      ],
+      [
+        1,
+        "COUNTRY_NAME"
+      ],
+      [
+        1,
+        "REGION_ID"
+      ],
+      [
+        2,
+        "DEPARTMENT_ID"
+      ],
+      [
+        2,
+        "DEPARTMENT_NAME"
+      ],
+      [
+        2,
+        "MANAGER_ID"
+      ],
+      [
+        2,
+        "LOCATION_ID"
+      ],
+      [
+        3,
+        "JOB_ID"
+      ],
+      [
+        3,
+        "JOB_TITLE"
+      ],
+      [
+        3,
+        "MIN_SALARY"
+      ],
+      [
+        3,
+        "MAX_SALARY"
+      ],
+      [
+        4,
+        "EMPLOYEE_ID"
+      ],
+      [
+        4,
+        "FIRST_NAME"
+      ],
+      [
+        4,
+        "LAST_NAME"
+      ],
+      [
+        4,
+        "EMAIL"
+      ],
+      [
+        4,
+        "PHONE_NUMBER"
+      ],
+      [
+        4,
+        "HIRE_DATE"
+      ],
+      [
+        4,
+        "JOB_ID"
+      ],
+      [
+        4,
+        "SALARY"
+      ],
+      [
+        4,
+        "COMMISSION_PCT"
+      ],
+      [
+        4,
+        "MANAGER_ID"
+      ],
+      [
+        4,
+        "DEPARTMENT_ID"
+      ],
+      [
+        5,
+        "EMPLOYEE_ID"
+      ],
+      [
+        5,
+        "START_DATE"
+      ],
+      [
+        5,
+        "END_DATE"
+      ],
+      [
+        5,
+        "JOB_ID"
+      ],
+      [
+        5,
+        "DEPARTMENT_ID"
+      ],
+      [
+        6,
+        "LOCATION_ID"
+      ],
+      [
+        6,
+        "STREET_ADDRESS"
+      ],
+      [
+        6,
+        "POSTAL_CODE"
+      ],
+      [
+        6,
+        "CITY"
+      ],
+      [
+        6,
+        "STATE_PROVINCE"
+      ],
+      [
+        6,
+        "COUNTRY_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "hr_1",
+    "foreign_keys": [
+      [
+        5,
+        1
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        24,
+        6
+      ],
+      [
+        28,
+        10
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        25,
+        14
+      ],
+      [
+        35,
+        3
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      6,
+      10,
+      14,
+      25,
+      30
+    ],
+    "table_names": [
+      "regions",
+      "countries",
+      "departments",
+      "jobs",
+      "employees",
+      "job history",
+      "locations"
+    ],
+    "table_names_original": [
+      "regions",
+      "countries",
+      "departments",
+      "jobs",
+      "employees",
+      "job_history",
+      "locations"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "domain_id": "education_and_campus",
+    "label_zh": "教育教学与校园管理",
+    "databases": 14,
+    "samples": 965,
+    "unique_sql": 539
+  },
+  {
+    "domain_id": "scientific_research",
+    "label_zh": "科研组织与学术成果",
+    "databases": 5,
+    "samples": 190,
+    "unique_sql": 110
+  },
+  {
+    "domain_id": "healthcare_and_medicine",
+    "label_zh": "医疗健康与药物作用",
+    "databases": 3,
+    "samples": 207,
+    "unique_sql": 118
+  },
+  {
+    "domain_id": "banking_and_investment",
+    "label_zh": "银行金融与证券投资",
+    "databases": 4,
+    "samples": 177,
+    "unique_sql": 98
+  },
+  {
+    "domain_id": "insurance",
+    "label_zh": "保险承保与理赔",
+    "databases": 3,
+    "samples": 108,
+    "unique_sql": 62
+  },
+  {
+    "domain_id": "commerce_and_customer_operations",
+    "label_zh": "商品流通与客户经营",
+    "databases": 12,
+    "samples": 668,
+    "unique_sql": 376
+  },
+  {
+    "domain_id": "industrial_assets_and_maintenance",
+    "label_zh": "工业制造与设备维护",
+    "databases": 3,
+    "samples": 92,
+    "unique_sql": 52
+  },
+  {
+    "domain_id": "software_and_electronics",
+    "label_zh": "软件与电子产品技术",
+    "databases": 3,
+    "samples": 48,
+    "unique_sql": 27
+  },
+  {
+    "domain_id": "aviation",
+    "label_zh": "航空运输与飞行运营",
+    "databases": 4,
+    "samples": 182,
+    "unique_sql": 104
+  },
+  {
+    "domain_id": "ground_transport",
+    "label_zh": "铁路与城市地面出行",
+    "databases": 3,
+    "samples": 87,
+    "unique_sql": 50
+  },
+  {
+    "domain_id": "maritime_operations",
+    "label_zh": "船舶与海上任务",
+    "databases": 2,
+    "samples": 63,
+    "unique_sql": 37
+  },
+  {
+    "domain_id": "hospitality_and_tourism",
+    "label_zh": "住宿预订与旅游景区",
+    "databases": 3,
+    "samples": 204,
+    "unique_sql": 114
+  },
+  {
+    "domain_id": "agriculture_food_and_dining",
+    "label_zh": "农业食品与餐饮",
+    "databases": 3,
+    "samples": 104,
+    "unique_sql": 57
+  },
+  {
+    "domain_id": "energy_distribution",
+    "label_zh": "能源站点运营",
+    "databases": 1,
+    "samples": 42,
+    "unique_sql": 22
+  },
+  {
+    "domain_id": "sports_and_competitions",
+    "label_zh": "体育赛事与运动员",
+    "databases": 15,
+    "samples": 572,
+    "unique_sql": 325
+  },
+  {
+    "domain_id": "film_and_television",
+    "label_zh": "电影电视内容与播出",
+    "databases": 4,
+    "samples": 172,
+    "unique_sql": 98
+  },
+  {
+    "domain_id": "music_and_performing_arts",
+    "label_zh": "音乐与舞台演出",
+    "databases": 5,
+    "samples": 328,
+    "unique_sql": 183
+  },
+  {
+    "domain_id": "arts_exhibitions_and_publishing",
+    "label_zh": "文化出版与艺术展览",
+    "databases": 4,
+    "samples": 71,
+    "unique_sql": 40
+  },
+  {
+    "domain_id": "public_administration",
+    "label_zh": "公共行政服务",
+    "databases": 1,
+    "samples": 34,
+    "unique_sql": 19
+  },
+  {
+    "domain_id": "politics_and_elections",
+    "label_zh": "政治组织与选举投票",
+    "databases": 5,
+    "samples": 182,
+    "unique_sql": 105
+  },
+  {
+    "domain_id": "justice_and_public_safety",
+    "label_zh": "司法与公共安全",
+    "databases": 2,
+    "samples": 34,
+    "unique_sql": 21
+  },
+  {
+    "domain_id": "social_networks_and_reviews",
+    "label_zh": "社交关系与用户评价",
+    "databases": 3,
+    "samples": 75,
+    "unique_sql": 43
+  },
+  {
+    "domain_id": "personal_events_and_ceremonies",
+    "label_zh": "个人社交活动与仪式",
+    "databases": 2,
+    "samples": 26,
+    "unique_sql": 15
+  },
+  {
+    "domain_id": "enterprise_organization_and_hr",
+    "label_zh": "企业组织与人力资源",
+    "databases": 3,
+    "samples": 170,
+    "unique_sql": 94
+  },
+  {
+    "domain_id": "document_and_records_management",
+    "label_zh": "文档档案与流转管理",
+    "databases": 4,
+    "samples": 181,
+    "unique_sql": 103
+  },
+  {
+    "domain_id": "weather_and_disasters",
+    "label_zh": "气象灾害与区域影响",
+    "databases": 1,
+    "samples": 33,
+    "unique_sql": 19
+  }
+]

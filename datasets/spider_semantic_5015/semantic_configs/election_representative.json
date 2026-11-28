@@ -1,0 +1,146 @@
+{
+  "version": "1.0",
+  "dataset_id": "election_representative",
+  "dialect": "sqlite",
+  "domain_id": "politics_and_elections",
+  "domain_label_zh": "政治组织与选举投票",
+  "topic_label_zh": "选举结果与民选代表履历",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "election",
+      "label": "election",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "representative",
+      "label": "representative",
+      "field_ids": [
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "election",
+      "column": "Election_ID",
+      "label": "election id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "election",
+      "column": "Representative_ID",
+      "label": "representative id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "election",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "election",
+      "column": "Votes",
+      "label": "votes",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "election",
+      "column": "Vote_Percent",
+      "label": "vote percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "election",
+      "column": "Seats",
+      "label": "seats",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "election",
+      "column": "Place",
+      "label": "place",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "representative",
+      "column": "Representative_ID",
+      "label": "representative id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "representative",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "representative",
+      "column": "State",
+      "label": "state",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "representative",
+      "column": "Party",
+      "label": "party",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "representative",
+      "column": "Lifespan",
+      "label": "lifespan",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "election.Representative_ID",
+      "to": "representative.Representative_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {}
+}

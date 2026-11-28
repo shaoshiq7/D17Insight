@@ -1,0 +1,232 @@
+{
+  "version": "1.0",
+  "dataset_id": "program_share",
+  "dialect": "sqlite",
+  "domain_id": "film_and_television",
+  "domain_label_zh": "电影电视内容与播出",
+  "topic_label_zh": "电视节目频道播出与收视份额",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "program",
+      "label": "program",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "channel",
+      "label": "channel",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "broadcast",
+      "label": "broadcast",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13"
+      ]
+    },
+    {
+      "id": "broadcast_share",
+      "label": "broadcast share",
+      "field_ids": [
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "program",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "program",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "program",
+      "column": "Origin",
+      "label": "origin",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "program",
+      "column": "Launch",
+      "label": "launch",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "program",
+      "column": "Owner",
+      "label": "owner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "channel",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "channel",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "channel",
+      "column": "Owner",
+      "label": "owner",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "channel",
+      "column": "Share_in_percent",
+      "label": "share in percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "channel",
+      "column": "Rating_in_percent",
+      "label": "rating in percent",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "broadcast",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "broadcast",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "broadcast",
+      "column": "Time_of_day",
+      "label": "time of day",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "broadcast_share",
+      "column": "Channel_ID",
+      "label": "channel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c15",
+      "table": "broadcast_share",
+      "column": "Program_ID",
+      "label": "program id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "broadcast_share",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "broadcast_share",
+      "column": "Share_in_percent",
+      "label": "share in percent",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "broadcast.Program_ID",
+      "to": "program.Program_ID"
+    },
+    {
+      "from": "broadcast.Channel_ID",
+      "to": "channel.Channel_ID"
+    },
+    {
+      "from": "broadcast_share.Program_ID",
+      "to": "program.Program_ID"
+    },
+    {
+      "from": "broadcast_share.Channel_ID",
+      "to": "channel.Channel_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

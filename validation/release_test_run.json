@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 79.824,
+  "postgres_version": "PostgreSQL 17.10 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit",
+  "pgvector_version": "0.8.1",
+  "suite": "tests/enterprise",
+  "passed": 68,
+  "skipped": 0
+}

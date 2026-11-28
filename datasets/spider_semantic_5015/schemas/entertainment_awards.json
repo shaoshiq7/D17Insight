@@ -1,0 +1,295 @@
+{
+  "db_id": "entertainment_awards",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "festival_detail",
+      "label": "festival detail",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "artwork",
+      "label": "artwork",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "nomination",
+      "label": "nomination",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "festival_detail",
+      "column": "Festival_ID",
+      "label": "festival id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "festival_detail",
+      "column": "Festival_Name",
+      "label": "festival name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "festival_detail",
+      "column": "Chair_Name",
+      "label": "chair name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "festival_detail",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "festival_detail",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "festival_detail",
+      "column": "Num_of_Audience",
+      "label": "num of audience",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "artwork",
+      "column": "Artwork_ID",
+      "label": "artwork id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "artwork",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "artwork",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "nomination",
+      "column": "Artwork_ID",
+      "label": "artwork id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c11",
+      "table": "nomination",
+      "column": "Festival_ID",
+      "label": "festival id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "nomination",
+      "column": "Result",
+      "label": "result",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "nomination.Festival_ID",
+      "to": "festival_detail.Festival_ID"
+    },
+    {
+      "from": "nomination.Artwork_ID",
+      "to": "artwork.Artwork_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "festival id"
+      ],
+      [
+        0,
+        "festival name"
+      ],
+      [
+        0,
+        "chair name"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "num of audience"
+      ],
+      [
+        1,
+        "artwork id"
+      ],
+      [
+        1,
+        "type"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        2,
+        "artwork id"
+      ],
+      [
+        2,
+        "festival id"
+      ],
+      [
+        2,
+        "result"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Festival_ID"
+      ],
+      [
+        0,
+        "Festival_Name"
+      ],
+      [
+        0,
+        "Chair_Name"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "Year"
+      ],
+      [
+        0,
+        "Num_of_Audience"
+      ],
+      [
+        1,
+        "Artwork_ID"
+      ],
+      [
+        1,
+        "Type"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        2,
+        "Artwork_ID"
+      ],
+      [
+        2,
+        "Festival_ID"
+      ],
+      [
+        2,
+        "Result"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "entertainment_awards",
+    "foreign_keys": [
+      [
+        11,
+        1
+      ],
+      [
+        10,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      10
+    ],
+    "table_names": [
+      "festival detail",
+      "artwork",
+      "nomination"
+    ],
+    "table_names_original": [
+      "festival_detail",
+      "artwork",
+      "nomination"
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "version": "1.0",
+  "dataset_id": "tracking_orders",
+  "dialect": "sqlite",
+  "domain_id": "commerce_and_customer_operations",
+  "domain_label_zh": "商品流通与客户经营",
+  "topic_label_zh": "客户订单发票与分批发货跟踪",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Invoices",
+      "label": "invoices",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Orders",
+      "label": "orders",
+      "field_ids": [
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Shipments",
+      "label": "shipments",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Shipment_Items",
+      "label": "shipment items",
+      "field_ids": [
+        "c26",
+        "c27"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "customer_name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Customers",
+      "column": "customer_details",
+      "label": "customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Invoices",
+      "column": "invoice_number",
+      "label": "invoice number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Invoices",
+      "column": "invoice_date",
+      "label": "invoice date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Invoices",
+      "column": "invoice_details",
+      "label": "invoice details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Orders",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Orders",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Orders",
+      "column": "order_status",
+      "label": "order status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Orders",
+      "column": "date_order_placed",
+      "label": "date order placed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Orders",
+      "column": "order_details",
+      "label": "order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Products",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Products",
+      "column": "product_details",
+      "label": "product details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Order_Items",
+      "column": "order_item_id",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c16",
+      "table": "Order_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Order_Items",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Order_Items",
+      "column": "order_item_status",
+      "label": "order item status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Order_Items",
+      "column": "order_item_details",
+      "label": "order item details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Shipments",
+      "column": "shipment_id",
+      "label": "shipment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Shipments",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Shipments",
+      "column": "invoice_number",
+      "label": "invoice number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Shipments",
+      "column": "shipment_tracking_number",
+      "label": "shipment tracking number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Shipments",
+      "column": "shipment_date",
+      "label": "shipment date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Shipments",
+      "column": "other_shipment_details",
+      "label": "other shipment details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Shipment_Items",
+      "column": "shipment_id",
+      "label": "shipment id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Shipment_Items",
+      "column": "order_item_id",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Orders.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Order_Items.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Order_Items.order_id",
+      "to": "Orders.order_id"
+    },
+    {
+      "from": "Shipments.invoice_number",
+      "to": "Invoices.invoice_number"
+    },
+    {
+      "from": "Shipments.order_id",
+      "to": "Orders.order_id"
+    },
+    {
+      "from": "Shipment_Items.shipment_id",
+      "to": "Shipments.shipment_id"
+    },
+    {
+      "from": "Shipment_Items.order_item_id",
+      "to": "Order_Items.order_item_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "version": "1.0",
+  "dataset_id": "school_finance",
+  "dialect": "sqlite",
+  "domain_id": "education_and_campus",
+  "domain_label_zh": "教育教学与校园管理",
+  "topic_label_zh": "学校预算与捐赠基金",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "School",
+      "label": "school",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "budget",
+      "label": "budget",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "endowment",
+      "label": "endowment",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "School",
+      "column": "School_id",
+      "label": "school id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "School",
+      "column": "School_name",
+      "label": "school name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "School",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "School",
+      "column": "Mascot",
+      "label": "mascot",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "School",
+      "column": "Enrollment",
+      "label": "enrollment",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "School",
+      "column": "IHSAA_Class",
+      "label": "ihsaa class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "School",
+      "column": "IHSAA_Football_Class",
+      "label": "ihsaa football class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "School",
+      "column": "County",
+      "label": "county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "budget",
+      "column": "School_id",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "budget",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "budget",
+      "column": "Budgeted",
+      "label": "budgeted",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "budget",
+      "column": "total_budget_percent_budgeted",
+      "label": "total budget percent budgeted",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "budget",
+      "column": "Invested",
+      "label": "invested",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "budget",
+      "column": "total_budget_percent_invested",
+      "label": "total budget percent invested",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "budget",
+      "column": "Budget_invested_percent",
+      "label": "budget invested percent",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "endowment",
+      "column": "endowment_id",
+      "label": "endowment id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "endowment",
+      "column": "School_id",
+      "label": "school id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "endowment",
+      "column": "donator_name",
+      "label": "donator name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "endowment",
+      "column": "amount",
+      "label": "amount",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "budget.School_id",
+      "to": "School.School_id"
+    },
+    {
+      "from": "endowment.School_id",
+      "to": "School.School_id"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

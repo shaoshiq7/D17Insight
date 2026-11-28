@@ -1,0 +1,319 @@
+{
+  "db_id": "epinions_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "item",
+      "label": "item",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "review",
+      "label": "review",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "useracct",
+      "label": "useracct",
+      "field_ids": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "id": "trust",
+      "label": "trust",
+      "field_ids": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "item",
+      "column": "i_id",
+      "label": "item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "item",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "review",
+      "column": "a_id",
+      "label": "a id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "review",
+      "column": "u_id",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "review",
+      "column": "i_id",
+      "label": "item id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "review",
+      "column": "rating",
+      "label": "rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "review",
+      "column": "rank",
+      "label": "rank",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "useracct",
+      "column": "u_id",
+      "label": "user id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c9",
+      "table": "useracct",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "trust",
+      "column": "source_u_id",
+      "label": "source user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "trust",
+      "column": "target_u_id",
+      "label": "target user id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "trust",
+      "column": "trust",
+      "label": "trust",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "review.i_id",
+      "to": "item.i_id"
+    },
+    {
+      "from": "review.u_id",
+      "to": "useracct.u_id"
+    },
+    {
+      "from": "trust.target_u_id",
+      "to": "useracct.u_id"
+    },
+    {
+      "from": "trust.source_u_id",
+      "to": "useracct.u_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "item id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        1,
+        "a id"
+      ],
+      [
+        1,
+        "user id"
+      ],
+      [
+        1,
+        "item id"
+      ],
+      [
+        1,
+        "rating"
+      ],
+      [
+        1,
+        "rank"
+      ],
+      [
+        2,
+        "user id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        3,
+        "source user id"
+      ],
+      [
+        3,
+        "target user id"
+      ],
+      [
+        3,
+        "trust"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "i_id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        1,
+        "a_id"
+      ],
+      [
+        1,
+        "u_id"
+      ],
+      [
+        1,
+        "i_id"
+      ],
+      [
+        1,
+        "rating"
+      ],
+      [
+        1,
+        "rank"
+      ],
+      [
+        2,
+        "u_id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        3,
+        "source_u_id"
+      ],
+      [
+        3,
+        "target_u_id"
+      ],
+      [
+        3,
+        "trust"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "epinions_1",
+    "foreign_keys": [
+      [
+        5,
+        1
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      8
+    ],
+    "table_names": [
+      "item",
+      "review",
+      "useracct",
+      "trust"
+    ],
+    "table_names_original": [
+      "item",
+      "review",
+      "useracct",
+      "trust"
+    ]
+  }
+}

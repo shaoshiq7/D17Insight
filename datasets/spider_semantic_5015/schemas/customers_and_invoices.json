@@ -1,0 +1,1211 @@
+{
+  "db_id": "customers_and_invoices",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "Orders",
+      "label": "orders",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Invoices",
+      "label": "invoices",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19"
+      ]
+    },
+    {
+      "id": "Accounts",
+      "label": "accounts",
+      "field_ids": [
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    },
+    {
+      "id": "Product_Categories",
+      "label": "product categories",
+      "field_ids": [
+        "c25",
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34"
+      ]
+    },
+    {
+      "id": "Financial_Transactions",
+      "label": "financial transactions",
+      "field_ids": [
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40",
+        "c41",
+        "c42"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c43",
+        "c44",
+        "c45",
+        "c46",
+        "c47"
+      ]
+    },
+    {
+      "id": "Invoice_Line_Items",
+      "label": "invoice line items",
+      "field_ids": [
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Customers",
+      "column": "customer_first_name",
+      "label": "customer first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Customers",
+      "column": "customer_middle_initial",
+      "label": "customer middle initial",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Customers",
+      "column": "customer_last_name",
+      "label": "customer last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Customers",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Customers",
+      "column": "email_address",
+      "label": "email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Customers",
+      "column": "login_name",
+      "label": "login name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Customers",
+      "column": "login_password",
+      "label": "login password",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Customers",
+      "column": "phone_number",
+      "label": "phone number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "town_city",
+      "label": "town city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "state_county_province",
+      "label": "state county province",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Orders",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "Orders",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Orders",
+      "column": "date_order_placed",
+      "label": "date order placed",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Orders",
+      "column": "order_details",
+      "label": "order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Invoices",
+      "column": "invoice_number",
+      "label": "invoice number",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Invoices",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Invoices",
+      "column": "invoice_date",
+      "label": "invoice date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Accounts",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c21",
+      "table": "Accounts",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Accounts",
+      "column": "date_account_opened",
+      "label": "date account opened",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Accounts",
+      "column": "account_name",
+      "label": "account name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Accounts",
+      "column": "other_account_details",
+      "label": "other account details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Product_Categories",
+      "column": "production_type_code",
+      "label": "production type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c26",
+      "table": "Product_Categories",
+      "column": "product_type_description",
+      "label": "product type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Product_Categories",
+      "column": "vat_rating",
+      "label": "vat rating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Products",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c29",
+      "table": "Products",
+      "column": "parent_product_id",
+      "label": "parent product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Products",
+      "column": "production_type_code",
+      "label": "production type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Products",
+      "column": "unit_price",
+      "label": "unit price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Products",
+      "column": "product_name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Products",
+      "column": "product_color",
+      "label": "product color",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Products",
+      "column": "product_size",
+      "label": "product size",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Financial_Transactions",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Financial_Transactions",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Financial_Transactions",
+      "column": "invoice_number",
+      "label": "invoice number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Financial_Transactions",
+      "column": "transaction_type",
+      "label": "transaction type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Financial_Transactions",
+      "column": "transaction_date",
+      "label": "transaction date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Financial_Transactions",
+      "column": "transaction_amount",
+      "label": "transaction amount",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Financial_Transactions",
+      "column": "transaction_comment",
+      "label": "transaction comment",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c42",
+      "table": "Financial_Transactions",
+      "column": "other_transaction_details",
+      "label": "other transaction details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Order_Items",
+      "column": "order_item_id",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c44",
+      "table": "Order_Items",
+      "column": "order_id",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Order_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Order_Items",
+      "column": "product_quantity",
+      "label": "product quantity",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Order_Items",
+      "column": "other_order_item_details",
+      "label": "other order item details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c48",
+      "table": "Invoice_Line_Items",
+      "column": "order_item_id",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Invoice_Line_Items",
+      "column": "invoice_number",
+      "label": "invoice number",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Invoice_Line_Items",
+      "column": "product_id",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Invoice_Line_Items",
+      "column": "product_title",
+      "label": "product title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Invoice_Line_Items",
+      "column": "product_quantity",
+      "label": "product quantity",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "Invoice_Line_Items",
+      "column": "product_price",
+      "label": "product price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "Invoice_Line_Items",
+      "column": "derived_product_cost",
+      "label": "derived product cost",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "Invoice_Line_Items",
+      "column": "derived_vat_payable",
+      "label": "derived vat payable",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "Invoice_Line_Items",
+      "column": "derived_total_cost",
+      "label": "derived total cost",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Orders.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Invoices.order_id",
+      "to": "Orders.order_id"
+    },
+    {
+      "from": "Accounts.customer_id",
+      "to": "Customers.customer_id"
+    },
+    {
+      "from": "Products.production_type_code",
+      "to": "Product_Categories.production_type_code"
+    },
+    {
+      "from": "Financial_Transactions.account_id",
+      "to": "Accounts.account_id"
+    },
+    {
+      "from": "Financial_Transactions.invoice_number",
+      "to": "Invoices.invoice_number"
+    },
+    {
+      "from": "Order_Items.order_id",
+      "to": "Orders.order_id"
+    },
+    {
+      "from": "Order_Items.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Invoice_Line_Items.product_id",
+      "to": "Products.product_id"
+    },
+    {
+      "from": "Invoice_Line_Items.invoice_number",
+      "to": "Invoices.invoice_number"
+    },
+    {
+      "from": "Invoice_Line_Items.order_item_id",
+      "to": "Order_Items.order_item_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "customer first name"
+      ],
+      [
+        0,
+        "customer middle initial"
+      ],
+      [
+        0,
+        "customer last name"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "email address"
+      ],
+      [
+        0,
+        "login name"
+      ],
+      [
+        0,
+        "login password"
+      ],
+      [
+        0,
+        "phone number"
+      ],
+      [
+        0,
+        "town city"
+      ],
+      [
+        0,
+        "state county province"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "order id"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "date order placed"
+      ],
+      [
+        1,
+        "order details"
+      ],
+      [
+        2,
+        "invoice number"
+      ],
+      [
+        2,
+        "order id"
+      ],
+      [
+        2,
+        "invoice date"
+      ],
+      [
+        3,
+        "account id"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "date account opened"
+      ],
+      [
+        3,
+        "account name"
+      ],
+      [
+        3,
+        "other account details"
+      ],
+      [
+        4,
+        "production type code"
+      ],
+      [
+        4,
+        "product type description"
+      ],
+      [
+        4,
+        "vat rating"
+      ],
+      [
+        5,
+        "product id"
+      ],
+      [
+        5,
+        "parent product id"
+      ],
+      [
+        5,
+        "production type code"
+      ],
+      [
+        5,
+        "unit price"
+      ],
+      [
+        5,
+        "product name"
+      ],
+      [
+        5,
+        "product color"
+      ],
+      [
+        5,
+        "product size"
+      ],
+      [
+        6,
+        "transaction id"
+      ],
+      [
+        6,
+        "account id"
+      ],
+      [
+        6,
+        "invoice number"
+      ],
+      [
+        6,
+        "transaction type"
+      ],
+      [
+        6,
+        "transaction date"
+      ],
+      [
+        6,
+        "transaction amount"
+      ],
+      [
+        6,
+        "transaction comment"
+      ],
+      [
+        6,
+        "other transaction details"
+      ],
+      [
+        7,
+        "order item id"
+      ],
+      [
+        7,
+        "order id"
+      ],
+      [
+        7,
+        "product id"
+      ],
+      [
+        7,
+        "product quantity"
+      ],
+      [
+        7,
+        "other order item details"
+      ],
+      [
+        8,
+        "order item id"
+      ],
+      [
+        8,
+        "invoice number"
+      ],
+      [
+        8,
+        "product id"
+      ],
+      [
+        8,
+        "product title"
+      ],
+      [
+        8,
+        "product quantity"
+      ],
+      [
+        8,
+        "product price"
+      ],
+      [
+        8,
+        "derived product cost"
+      ],
+      [
+        8,
+        "derived vat payable"
+      ],
+      [
+        8,
+        "derived total cost"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer_id"
+      ],
+      [
+        0,
+        "customer_first_name"
+      ],
+      [
+        0,
+        "customer_middle_initial"
+      ],
+      [
+        0,
+        "customer_last_name"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "email_address"
+      ],
+      [
+        0,
+        "login_name"
+      ],
+      [
+        0,
+        "login_password"
+      ],
+      [
+        0,
+        "phone_number"
+      ],
+      [
+        0,
+        "town_city"
+      ],
+      [
+        0,
+        "state_county_province"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "order_id"
+      ],
+      [
+        1,
+        "customer_id"
+      ],
+      [
+        1,
+        "date_order_placed"
+      ],
+      [
+        1,
+        "order_details"
+      ],
+      [
+        2,
+        "invoice_number"
+      ],
+      [
+        2,
+        "order_id"
+      ],
+      [
+        2,
+        "invoice_date"
+      ],
+      [
+        3,
+        "account_id"
+      ],
+      [
+        3,
+        "customer_id"
+      ],
+      [
+        3,
+        "date_account_opened"
+      ],
+      [
+        3,
+        "account_name"
+      ],
+      [
+        3,
+        "other_account_details"
+      ],
+      [
+        4,
+        "production_type_code"
+      ],
+      [
+        4,
+        "product_type_description"
+      ],
+      [
+        4,
+        "vat_rating"
+      ],
+      [
+        5,
+        "product_id"
+      ],
+      [
+        5,
+        "parent_product_id"
+      ],
+      [
+        5,
+        "production_type_code"
+      ],
+      [
+        5,
+        "unit_price"
+      ],
+      [
+        5,
+        "product_name"
+      ],
+      [
+        5,
+        "product_color"
+      ],
+      [
+        5,
+        "product_size"
+      ],
+      [
+        6,
+        "transaction_id"
+      ],
+      [
+        6,
+        "account_id"
+      ],
+      [
+        6,
+        "invoice_number"
+      ],
+      [
+        6,
+        "transaction_type"
+      ],
+      [
+        6,
+        "transaction_date"
+      ],
+      [
+        6,
+        "transaction_amount"
+      ],
+      [
+        6,
+        "transaction_comment"
+      ],
+      [
+        6,
+        "other_transaction_details"
+      ],
+      [
+        7,
+        "order_item_id"
+      ],
+      [
+        7,
+        "order_id"
+      ],
+      [
+        7,
+        "product_id"
+      ],
+      [
+        7,
+        "product_quantity"
+      ],
+      [
+        7,
+        "other_order_item_details"
+      ],
+      [
+        8,
+        "order_item_id"
+      ],
+      [
+        8,
+        "invoice_number"
+      ],
+      [
+        8,
+        "product_id"
+      ],
+      [
+        8,
+        "product_title"
+      ],
+      [
+        8,
+        "product_quantity"
+      ],
+      [
+        8,
+        "product_price"
+      ],
+      [
+        8,
+        "derived_product_cost"
+      ],
+      [
+        8,
+        "derived_vat_payable"
+      ],
+      [
+        8,
+        "derived_total_cost"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "customers_and_invoices",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        18,
+        13
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        30,
+        25
+      ],
+      [
+        36,
+        20
+      ],
+      [
+        37,
+        17
+      ],
+      [
+        44,
+        13
+      ],
+      [
+        45,
+        28
+      ],
+      [
+        50,
+        28
+      ],
+      [
+        49,
+        17
+      ],
+      [
+        48,
+        43
+      ]
+    ],
+    "primary_keys": [
+      1,
+      13,
+      17,
+      20,
+      25,
+      28,
+      43
+    ],
+    "table_names": [
+      "customers",
+      "orders",
+      "invoices",
+      "accounts",
+      "product categories",
+      "products",
+      "financial transactions",
+      "order items",
+      "invoice line items"
+    ],
+    "table_names_original": [
+      "Customers",
+      "Orders",
+      "Invoices",
+      "Accounts",
+      "Product_Categories",
+      "Products",
+      "Financial_Transactions",
+      "Order_Items",
+      "Invoice_Line_Items"
+    ]
+  }
+}

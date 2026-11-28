@@ -1,0 +1,312 @@
+{
+  "db_id": "icfp_1",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Inst",
+      "label": "institution",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "Authors",
+      "label": "authors",
+      "field_ids": [
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Papers",
+      "label": "papers",
+      "field_ids": [
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Authorship",
+      "label": "authorship count",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Inst",
+      "column": "instID",
+      "label": "institution id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Inst",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Inst",
+      "column": "country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Authors",
+      "column": "authID",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c5",
+      "table": "Authors",
+      "column": "lname",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Authors",
+      "column": "fname",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Papers",
+      "column": "paperID",
+      "label": "paper id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Papers",
+      "column": "title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Authorship",
+      "column": "authID",
+      "label": "author id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Authorship",
+      "column": "instID",
+      "label": "institution id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Authorship",
+      "column": "paperID",
+      "label": "paper id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Authorship",
+      "column": "authOrder",
+      "label": "author count",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Authorship.paperID",
+      "to": "Papers.paperID"
+    },
+    {
+      "from": "Authorship.instID",
+      "to": "Inst.instID"
+    },
+    {
+      "from": "Authorship.authID",
+      "to": "Authors.authID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "institution id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "author id"
+      ],
+      [
+        1,
+        "last name"
+      ],
+      [
+        1,
+        "first name"
+      ],
+      [
+        2,
+        "paper id"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        3,
+        "author id"
+      ],
+      [
+        3,
+        "institution id"
+      ],
+      [
+        3,
+        "paper id"
+      ],
+      [
+        3,
+        "author count"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "instID"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        1,
+        "authID"
+      ],
+      [
+        1,
+        "lname"
+      ],
+      [
+        1,
+        "fname"
+      ],
+      [
+        2,
+        "paperID"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        3,
+        "authID"
+      ],
+      [
+        3,
+        "instID"
+      ],
+      [
+        3,
+        "paperID"
+      ],
+      [
+        3,
+        "authOrder"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "icfp_1",
+    "foreign_keys": [
+      [
+        11,
+        7
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      7,
+      9
+    ],
+    "table_names": [
+      "institution",
+      "authors",
+      "papers",
+      "authorship count"
+    ],
+    "table_names_original": [
+      "Inst",
+      "Authors",
+      "Papers",
+      "Authorship"
+    ]
+  }
+}

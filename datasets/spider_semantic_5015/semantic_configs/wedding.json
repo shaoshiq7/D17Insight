@@ -1,0 +1,178 @@
+{
+  "version": "1.0",
+  "dataset_id": "wedding",
+  "dialect": "sqlite",
+  "domain_id": "personal_events_and_ceremonies",
+  "domain_label_zh": "个人社交活动与仪式",
+  "topic_label_zh": "婚礼新人教堂与仪式安排",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "people",
+      "label": "people",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "church",
+      "label": "church",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "wedding",
+      "label": "wedding",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "people",
+      "column": "People_ID",
+      "label": "people id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "people",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "people",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "people",
+      "column": "Is_Male",
+      "label": "is male",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "people",
+      "column": "Age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "church",
+      "column": "Church_ID",
+      "label": "church id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "church",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "church",
+      "column": "Organized_by",
+      "label": "organized by",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "church",
+      "column": "Open_Date",
+      "label": "open date",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "church",
+      "column": "Continuation_of",
+      "label": "continuation of",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "wedding",
+      "column": "Church_ID",
+      "label": "church id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "wedding",
+      "column": "Male_ID",
+      "label": "male id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "wedding",
+      "column": "Female_ID",
+      "label": "female id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "wedding",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "wedding.Female_ID",
+      "to": "people.People_ID"
+    },
+    {
+      "from": "wedding.Male_ID",
+      "to": "people.People_ID"
+    },
+    {
+      "from": "wedding.Church_ID",
+      "to": "church.Church_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {}
+}

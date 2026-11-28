@@ -1,0 +1,242 @@
+{
+  "db_id": "race_track",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "race",
+      "label": "race",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "track",
+      "label": "track",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "race",
+      "column": "Race_ID",
+      "label": "race id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "race",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "race",
+      "column": "Class",
+      "label": "class",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "race",
+      "column": "Date",
+      "label": "date",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "race",
+      "column": "Track_ID",
+      "label": "track id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "track",
+      "column": "Track_ID",
+      "label": "track id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "track",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "track",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "track",
+      "column": "Seating",
+      "label": "seating",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "track",
+      "column": "Year_Opened",
+      "label": "year opened",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "race.Track_ID",
+      "to": "track.Track_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "race id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "class"
+      ],
+      [
+        0,
+        "date"
+      ],
+      [
+        0,
+        "track id"
+      ],
+      [
+        1,
+        "track id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "seating"
+      ],
+      [
+        1,
+        "year opened"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Race_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Class"
+      ],
+      [
+        0,
+        "Date"
+      ],
+      [
+        0,
+        "Track_ID"
+      ],
+      [
+        1,
+        "Track_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Seating"
+      ],
+      [
+        1,
+        "Year_Opened"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "race_track",
+    "foreign_keys": [
+      [
+        5,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6
+    ],
+    "table_names": [
+      "race",
+      "track"
+    ],
+    "table_names_original": [
+      "race",
+      "track"
+    ]
+  }
+}

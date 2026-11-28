@@ -1,0 +1,213 @@
+{
+  "db_id": "network_2",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Person",
+      "label": "person",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "PersonFriend",
+      "label": "person friend",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Person",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Person",
+      "column": "age",
+      "label": "age",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Person",
+      "column": "city",
+      "label": "city",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Person",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Person",
+      "column": "job",
+      "label": "job",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "PersonFriend",
+      "column": "name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "PersonFriend",
+      "column": "friend",
+      "label": "friend",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "PersonFriend",
+      "column": "year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "PersonFriend.friend",
+      "to": "Person.name"
+    },
+    {
+      "from": "PersonFriend.name",
+      "to": "Person.name"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "job"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "friend"
+      ],
+      [
+        1,
+        "year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        0,
+        "job"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "friend"
+      ],
+      [
+        1,
+        "year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "network_2",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1
+    ],
+    "table_names": [
+      "person",
+      "person friend"
+    ],
+    "table_names_original": [
+      "Person",
+      "PersonFriend"
+    ]
+  }
+}

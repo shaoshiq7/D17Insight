@@ -1,0 +1,1162 @@
+{
+  "version": "1.0",
+  "dataset_id": "cre_Drama_Workshop_Groups",
+  "dialect": "sqlite",
+  "domain_id": "music_and_performing_arts",
+  "domain_label_zh": "音乐与舞台演出",
+  "topic_label_zh": "戏剧工作坊表演服务预订与结算",
+  "authority": "automatically derived from Spider tables.json; not business-owner reviewed",
+  "entities": [
+    {
+      "id": "Ref_Payment_Methods",
+      "label": "reference payment methods",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Ref_Service_Types",
+      "label": "reference service types",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Addresses",
+      "label": "addresses",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Products",
+      "label": "products",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "id": "Marketing_Regions",
+      "label": "marketing regions",
+      "field_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "id": "Clients",
+      "label": "clients",
+      "field_ids": [
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26"
+      ]
+    },
+    {
+      "id": "Drama_Workshop_Groups",
+      "label": "drama workshop groups",
+      "field_ids": [
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34"
+      ]
+    },
+    {
+      "id": "Performers",
+      "label": "performers",
+      "field_ids": [
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46"
+      ]
+    },
+    {
+      "id": "Stores",
+      "label": "stores",
+      "field_ids": [
+        "c47",
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53"
+      ]
+    },
+    {
+      "id": "Bookings",
+      "label": "bookings",
+      "field_ids": [
+        "c54",
+        "c55",
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62"
+      ]
+    },
+    {
+      "id": "Performers_in_Bookings",
+      "label": "performers in bookings",
+      "field_ids": [
+        "c63",
+        "c64"
+      ]
+    },
+    {
+      "id": "Customer_Orders",
+      "label": "customer orders",
+      "field_ids": [
+        "c65",
+        "c66",
+        "c67",
+        "c68",
+        "c69",
+        "c70",
+        "c71"
+      ]
+    },
+    {
+      "id": "Order_Items",
+      "label": "order items",
+      "field_ids": [
+        "c72",
+        "c73",
+        "c74",
+        "c75",
+        "c76"
+      ]
+    },
+    {
+      "id": "Invoices",
+      "label": "invoices",
+      "field_ids": [
+        "c77",
+        "c78",
+        "c79",
+        "c80",
+        "c81",
+        "c82",
+        "c83"
+      ]
+    },
+    {
+      "id": "Services",
+      "label": "services",
+      "field_ids": [
+        "c84",
+        "c85",
+        "c86",
+        "c87",
+        "c88",
+        "c89",
+        "c90"
+      ]
+    },
+    {
+      "id": "Bookings_Services",
+      "label": "bookings services",
+      "field_ids": [
+        "c91",
+        "c92"
+      ]
+    },
+    {
+      "id": "Invoice_Items",
+      "label": "invoice items",
+      "field_ids": [
+        "c93",
+        "c94",
+        "c95",
+        "c96",
+        "c97",
+        "c98",
+        "c99"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Payment_Methods",
+      "column": "payment_method_code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Payment_Methods",
+      "column": "payment_method_description",
+      "label": "payment method description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Ref_Service_Types",
+      "column": "Service_Type_Code",
+      "label": "service type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Ref_Service_Types",
+      "column": "Parent_Service_Type_Code",
+      "label": "parent service type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Ref_Service_Types",
+      "column": "Service_Type_Description",
+      "label": "service type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Addresses",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Addresses",
+      "column": "Line_1",
+      "label": "line 1",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Addresses",
+      "column": "Line_2",
+      "label": "line 2",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Addresses",
+      "column": "City_Town",
+      "label": "city town",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Addresses",
+      "column": "State_County",
+      "label": "state county",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Addresses",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Products",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Products",
+      "column": "Product_Name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Products",
+      "column": "Product_Price",
+      "label": "product price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Products",
+      "column": "Product_Description",
+      "label": "product description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Products",
+      "column": "Other_Product_Service_Details",
+      "label": "other product service details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Marketing_Regions",
+      "column": "Marketing_Region_Code",
+      "label": "marketing region code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c18",
+      "table": "Marketing_Regions",
+      "column": "Marketing_Region_Name",
+      "label": "marketing region name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Marketing_Regions",
+      "column": "Marketing_Region_Descriptrion",
+      "label": "marketing region descriptrion",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Marketing_Regions",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Clients",
+      "column": "Client_ID",
+      "label": "client id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c22",
+      "table": "Clients",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Clients",
+      "column": "Customer_Email_Address",
+      "label": "customer email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Clients",
+      "column": "Customer_Name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Clients",
+      "column": "Customer_Phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Clients",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Drama_Workshop_Groups",
+      "column": "Workshop_Group_ID",
+      "label": "workshop group id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c28",
+      "table": "Drama_Workshop_Groups",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Drama_Workshop_Groups",
+      "column": "Currency_Code",
+      "label": "currency code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Drama_Workshop_Groups",
+      "column": "Marketing_Region_Code",
+      "label": "marketing region code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Drama_Workshop_Groups",
+      "column": "Store_Name",
+      "label": "store name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Drama_Workshop_Groups",
+      "column": "Store_Phone",
+      "label": "store phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Drama_Workshop_Groups",
+      "column": "Store_Email_Address",
+      "label": "store email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Drama_Workshop_Groups",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c35",
+      "table": "Performers",
+      "column": "Performer_ID",
+      "label": "performer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c36",
+      "table": "Performers",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Performers",
+      "column": "Customer_Name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Performers",
+      "column": "Customer_Phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Performers",
+      "column": "Customer_Email_Address",
+      "label": "customer email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Performers",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Customers",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c42",
+      "table": "Customers",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Customers",
+      "column": "Customer_Name",
+      "label": "customer name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Customers",
+      "column": "Customer_Phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Customers",
+      "column": "Customer_Email_Address",
+      "label": "customer email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Customers",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Stores",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c48",
+      "table": "Stores",
+      "column": "Address_ID",
+      "label": "address id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Stores",
+      "column": "Marketing_Region_Code",
+      "label": "marketing region code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Stores",
+      "column": "Store_Name",
+      "label": "store name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Stores",
+      "column": "Store_Phone",
+      "label": "store phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Stores",
+      "column": "Store_Email_Address",
+      "label": "store email address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "Stores",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "Bookings",
+      "column": "Booking_ID",
+      "label": "booking id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c55",
+      "table": "Bookings",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c56",
+      "table": "Bookings",
+      "column": "Workshop_Group_ID",
+      "label": "workshop group id",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "Bookings",
+      "column": "Status_Code",
+      "label": "status code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "Bookings",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "Bookings",
+      "column": "Order_Date",
+      "label": "order date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "Bookings",
+      "column": "Planned_Delivery_Date",
+      "label": "planned delivery date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "Bookings",
+      "column": "Actual_Delivery_Date",
+      "label": "actual delivery date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "Bookings",
+      "column": "Other_Order_Details",
+      "label": "other order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "Performers_in_Bookings",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c64",
+      "table": "Performers_in_Bookings",
+      "column": "Performer_ID",
+      "label": "performer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c65",
+      "table": "Customer_Orders",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c66",
+      "table": "Customer_Orders",
+      "column": "Customer_ID",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c67",
+      "table": "Customer_Orders",
+      "column": "Store_ID",
+      "label": "store id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c68",
+      "table": "Customer_Orders",
+      "column": "Order_Date",
+      "label": "order date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c69",
+      "table": "Customer_Orders",
+      "column": "Planned_Delivery_Date",
+      "label": "planned delivery date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c70",
+      "table": "Customer_Orders",
+      "column": "Actual_Delivery_Date",
+      "label": "actual delivery date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c71",
+      "table": "Customer_Orders",
+      "column": "Other_Order_Details",
+      "label": "other order details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c72",
+      "table": "Order_Items",
+      "column": "Order_Item_ID",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c73",
+      "table": "Order_Items",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c74",
+      "table": "Order_Items",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c75",
+      "table": "Order_Items",
+      "column": "Order_Quantity",
+      "label": "order quantity",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c76",
+      "table": "Order_Items",
+      "column": "Other_Item_Details",
+      "label": "other item details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c77",
+      "table": "Invoices",
+      "column": "Invoice_ID",
+      "label": "invoice id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c78",
+      "table": "Invoices",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c79",
+      "table": "Invoices",
+      "column": "payment_method_code",
+      "label": "payment method code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c80",
+      "table": "Invoices",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c81",
+      "table": "Invoices",
+      "column": "Order_Quantity",
+      "label": "order quantity",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c82",
+      "table": "Invoices",
+      "column": "Other_Item_Details",
+      "label": "other item details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c83",
+      "table": "Invoices",
+      "column": "Order_Item_ID",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c84",
+      "table": "Services",
+      "column": "Service_ID",
+      "label": "service id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c85",
+      "table": "Services",
+      "column": "Service_Type_Code",
+      "label": "service type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c86",
+      "table": "Services",
+      "column": "Workshop_Group_ID",
+      "label": "workshop group id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c87",
+      "table": "Services",
+      "column": "Product_Description",
+      "label": "product description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c88",
+      "table": "Services",
+      "column": "Product_Name",
+      "label": "product name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c89",
+      "table": "Services",
+      "column": "Product_Price",
+      "label": "product price",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c90",
+      "table": "Services",
+      "column": "Other_Product_Service_Details",
+      "label": "other product service details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c91",
+      "table": "Bookings_Services",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c92",
+      "table": "Bookings_Services",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c93",
+      "table": "Invoice_Items",
+      "column": "Invoice_Item_ID",
+      "label": "invoice item id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c94",
+      "table": "Invoice_Items",
+      "column": "Invoice_ID",
+      "label": "invoice id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c95",
+      "table": "Invoice_Items",
+      "column": "Order_ID",
+      "label": "order id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c96",
+      "table": "Invoice_Items",
+      "column": "Order_Item_ID",
+      "label": "order item id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c97",
+      "table": "Invoice_Items",
+      "column": "Product_ID",
+      "label": "product id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c98",
+      "table": "Invoice_Items",
+      "column": "Order_Quantity",
+      "label": "order quantity",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c99",
+      "table": "Invoice_Items",
+      "column": "Other_Item_Details",
+      "label": "other item details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Clients.Address_ID",
+      "to": "Addresses.Address_ID"
+    },
+    {
+      "from": "Drama_Workshop_Groups.Address_ID",
+      "to": "Addresses.Address_ID"
+    },
+    {
+      "from": "Performers.Address_ID",
+      "to": "Addresses.Address_ID"
+    },
+    {
+      "from": "Customers.Address_ID",
+      "to": "Addresses.Address_ID"
+    },
+    {
+      "from": "Stores.Marketing_Region_Code",
+      "to": "Marketing_Regions.Marketing_Region_Code"
+    },
+    {
+      "from": "Stores.Address_ID",
+      "to": "Addresses.Address_ID"
+    },
+    {
+      "from": "Bookings.Workshop_Group_ID",
+      "to": "Drama_Workshop_Groups.Workshop_Group_ID"
+    },
+    {
+      "from": "Bookings.Customer_ID",
+      "to": "Clients.Client_ID"
+    },
+    {
+      "from": "Performers_in_Bookings.Order_ID",
+      "to": "Bookings.Booking_ID"
+    },
+    {
+      "from": "Performers_in_Bookings.Performer_ID",
+      "to": "Performers.Performer_ID"
+    },
+    {
+      "from": "Customer_Orders.Store_ID",
+      "to": "Stores.Store_ID"
+    },
+    {
+      "from": "Customer_Orders.Customer_ID",
+      "to": "Customers.Customer_ID"
+    },
+    {
+      "from": "Order_Items.Product_ID",
+      "to": "Products.Product_ID"
+    },
+    {
+      "from": "Order_Items.Order_ID",
+      "to": "Customer_Orders.Order_ID"
+    },
+    {
+      "from": "Invoices.payment_method_code",
+      "to": "Ref_Payment_Methods.payment_method_code"
+    },
+    {
+      "from": "Invoices.Order_ID",
+      "to": "Bookings.Booking_ID"
+    },
+    {
+      "from": "Invoices.Order_ID",
+      "to": "Customer_Orders.Order_ID"
+    },
+    {
+      "from": "Services.Service_Type_Code",
+      "to": "Ref_Service_Types.Service_Type_Code"
+    },
+    {
+      "from": "Services.Workshop_Group_ID",
+      "to": "Drama_Workshop_Groups.Workshop_Group_ID"
+    },
+    {
+      "from": "Bookings_Services.Product_ID",
+      "to": "Services.Service_ID"
+    },
+    {
+      "from": "Bookings_Services.Order_ID",
+      "to": "Bookings.Booking_ID"
+    },
+    {
+      "from": "Invoice_Items.Order_ID",
+      "to": "Bookings_Services.Order_ID"
+    },
+    {
+      "from": "Invoice_Items.Product_ID",
+      "to": "Bookings_Services.Product_ID"
+    },
+    {
+      "from": "Invoice_Items.Invoice_ID",
+      "to": "Invoices.Invoice_ID"
+    },
+    {
+      "from": "Invoice_Items.Order_Item_ID",
+      "to": "Order_Items.Order_Item_ID"
+    }
+  ],
+  "policy": {
+    "read_only": true,
+    "implicit_filters": [],
+    "default_aggregation": null,
+    "warning": "No business status, time convention, or join cardinality is inferred."
+  },
+  "metrics": {
+    "agg_count": {
+      "id": "agg_count",
+      "kind": "parameterized_aggregate",
+      "operator": "Count",
+      "label": "Count over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_min": {
+      "id": "agg_min",
+      "kind": "parameterized_aggregate",
+      "operator": "Min",
+      "label": "Min over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_avg": {
+      "id": "agg_avg",
+      "kind": "parameterized_aggregate",
+      "operator": "Avg",
+      "label": "Avg over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_max": {
+      "id": "agg_max",
+      "kind": "parameterized_aggregate",
+      "operator": "Max",
+      "label": "Max over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    },
+    "agg_sum": {
+      "id": "agg_sum",
+      "kind": "parameterized_aggregate",
+      "operator": "Sum",
+      "label": "Sum over the specified expression",
+      "null_semantics": "SQLite native aggregate semantics",
+      "business_filters": "No implicit filters; use QuerySpec predicates explicitly."
+    }
+  }
+}

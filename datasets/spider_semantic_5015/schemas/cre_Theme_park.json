@@ -1,0 +1,1228 @@
+{
+  "db_id": "cre_Theme_park",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Ref_Hotel_Star_Ratings",
+      "label": "ref hotel star ratings",
+      "field_ids": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "Locations",
+      "label": "locations",
+      "field_ids": [
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "id": "Ref_Attraction_Types",
+      "label": "ref attraction types",
+      "field_ids": [
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "Visitors",
+      "label": "visitors",
+      "field_ids": [
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Features",
+      "label": "features",
+      "field_ids": [
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "Hotels",
+      "label": "hotels",
+      "field_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "Tourist_Attractions",
+      "label": "tourist attractions",
+      "field_ids": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ]
+    },
+    {
+      "id": "Street_Markets",
+      "label": "street markets",
+      "field_ids": [
+        "c26",
+        "c27"
+      ]
+    },
+    {
+      "id": "Shops",
+      "label": "shops",
+      "field_ids": [
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "id": "Museums",
+      "label": "museums",
+      "field_ids": [
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "Royal_Family",
+      "label": "royal family",
+      "field_ids": [
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "id": "Theme_Parks",
+      "label": "theme parks",
+      "field_ids": [
+        "c34",
+        "c35"
+      ]
+    },
+    {
+      "id": "Visits",
+      "label": "visits",
+      "field_ids": [
+        "c36",
+        "c37",
+        "c38",
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "id": "Photos",
+      "label": "photos",
+      "field_ids": [
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c47",
+        "c48",
+        "c49",
+        "c50"
+      ]
+    },
+    {
+      "id": "Tourist_Attraction_Features",
+      "label": "tourist attraction features",
+      "field_ids": [
+        "c51",
+        "c52"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Ref_Hotel_Star_Ratings",
+      "column": "star_rating_code",
+      "label": "star rating code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Ref_Hotel_Star_Ratings",
+      "column": "star_rating_description",
+      "label": "star rating description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Locations",
+      "column": "Location_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c4",
+      "table": "Locations",
+      "column": "Location_Name",
+      "label": "location name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Locations",
+      "column": "Address",
+      "label": "address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Locations",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Ref_Attraction_Types",
+      "column": "Attraction_Type_Code",
+      "label": "attraction type code",
+      "type": "text",
+      "is_primary_key": true
+    },
+    {
+      "id": "c8",
+      "table": "Ref_Attraction_Types",
+      "column": "Attraction_Type_Description",
+      "label": "attraction type description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Visitors",
+      "column": "Tourist_ID",
+      "label": "tourist id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "Visitors",
+      "column": "Tourist_Details",
+      "label": "tourist details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Features",
+      "column": "Feature_ID",
+      "label": "feature id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Features",
+      "column": "Feature_Details",
+      "label": "feature details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Hotels",
+      "column": "hotel_id",
+      "label": "hotel id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "Hotels",
+      "column": "star_rating_code",
+      "label": "star rating code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Hotels",
+      "column": "pets_allowed_yn",
+      "label": "pets allowed yn",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Hotels",
+      "column": "price_range",
+      "label": "price range",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Hotels",
+      "column": "other_hotel_details",
+      "label": "other hotel details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Tourist_Attractions",
+      "column": "Tourist_Attraction_ID",
+      "label": "tourist attraction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c19",
+      "table": "Tourist_Attractions",
+      "column": "Attraction_Type_Code",
+      "label": "attraction type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Tourist_Attractions",
+      "column": "Location_ID",
+      "label": "location id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Tourist_Attractions",
+      "column": "How_to_Get_There",
+      "label": "how to get there",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Tourist_Attractions",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Tourist_Attractions",
+      "column": "Description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Tourist_Attractions",
+      "column": "Opening_Hours",
+      "label": "opening hours",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Tourist_Attractions",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Street_Markets",
+      "column": "Market_ID",
+      "label": "market id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c27",
+      "table": "Street_Markets",
+      "column": "Market_Details",
+      "label": "market details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Shops",
+      "column": "Shop_ID",
+      "label": "shop id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c29",
+      "table": "Shops",
+      "column": "Shop_Details",
+      "label": "shop details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Museums",
+      "column": "Museum_ID",
+      "label": "museum id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c31",
+      "table": "Museums",
+      "column": "Museum_Details",
+      "label": "museum details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Royal_Family",
+      "column": "Royal_Family_ID",
+      "label": "royal family id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c33",
+      "table": "Royal_Family",
+      "column": "Royal_Family_Details",
+      "label": "royal family details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Theme_Parks",
+      "column": "Theme_Park_ID",
+      "label": "theme park id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c35",
+      "table": "Theme_Parks",
+      "column": "Theme_Park_Details",
+      "label": "theme park details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Visits",
+      "column": "Visit_ID",
+      "label": "visit id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c37",
+      "table": "Visits",
+      "column": "Tourist_Attraction_ID",
+      "label": "tourist attraction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Visits",
+      "column": "Tourist_ID",
+      "label": "tourist id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Visits",
+      "column": "Visit_Date",
+      "label": "visit date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Visits",
+      "column": "Visit_Details",
+      "label": "visit details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Photos",
+      "column": "Photo_ID",
+      "label": "photo id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c42",
+      "table": "Photos",
+      "column": "Tourist_Attraction_ID",
+      "label": "tourist attraction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Photos",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Photos",
+      "column": "Description",
+      "label": "description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Photos",
+      "column": "Filename",
+      "label": "filename",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Photos",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Staff",
+      "column": "Staff_ID",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c48",
+      "table": "Staff",
+      "column": "Tourist_Attraction_ID",
+      "label": "tourist attraction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Staff",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Staff",
+      "column": "Other_Details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Tourist_Attraction_Features",
+      "column": "Tourist_Attraction_ID",
+      "label": "tourist attraction id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c52",
+      "table": "Tourist_Attraction_Features",
+      "column": "Feature_ID",
+      "label": "feature id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Hotels.star_rating_code",
+      "to": "Ref_Hotel_Star_Ratings.star_rating_code"
+    },
+    {
+      "from": "Tourist_Attractions.Attraction_Type_Code",
+      "to": "Ref_Attraction_Types.Attraction_Type_Code"
+    },
+    {
+      "from": "Tourist_Attractions.Location_ID",
+      "to": "Locations.Location_ID"
+    },
+    {
+      "from": "Street_Markets.Market_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Shops.Shop_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Museums.Museum_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Royal_Family.Royal_Family_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Theme_Parks.Theme_Park_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Visits.Tourist_ID",
+      "to": "Visitors.Tourist_ID"
+    },
+    {
+      "from": "Visits.Tourist_Attraction_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Photos.Tourist_Attraction_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Staff.Tourist_Attraction_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    },
+    {
+      "from": "Tourist_Attraction_Features.Feature_ID",
+      "to": "Features.Feature_ID"
+    },
+    {
+      "from": "Tourist_Attraction_Features.Tourist_Attraction_ID",
+      "to": "Tourist_Attractions.Tourist_Attraction_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "star rating code"
+      ],
+      [
+        0,
+        "star rating description"
+      ],
+      [
+        1,
+        "location id"
+      ],
+      [
+        1,
+        "location name"
+      ],
+      [
+        1,
+        "address"
+      ],
+      [
+        1,
+        "other details"
+      ],
+      [
+        2,
+        "attraction type code"
+      ],
+      [
+        2,
+        "attraction type description"
+      ],
+      [
+        3,
+        "tourist id"
+      ],
+      [
+        3,
+        "tourist details"
+      ],
+      [
+        4,
+        "feature id"
+      ],
+      [
+        4,
+        "feature details"
+      ],
+      [
+        5,
+        "hotel id"
+      ],
+      [
+        5,
+        "star rating code"
+      ],
+      [
+        5,
+        "pets allowed yn"
+      ],
+      [
+        5,
+        "price range"
+      ],
+      [
+        5,
+        "other hotel details"
+      ],
+      [
+        6,
+        "tourist attraction id"
+      ],
+      [
+        6,
+        "attraction type code"
+      ],
+      [
+        6,
+        "location id"
+      ],
+      [
+        6,
+        "how to get there"
+      ],
+      [
+        6,
+        "name"
+      ],
+      [
+        6,
+        "description"
+      ],
+      [
+        6,
+        "opening hours"
+      ],
+      [
+        6,
+        "other details"
+      ],
+      [
+        7,
+        "market id"
+      ],
+      [
+        7,
+        "market details"
+      ],
+      [
+        8,
+        "shop id"
+      ],
+      [
+        8,
+        "shop details"
+      ],
+      [
+        9,
+        "museum id"
+      ],
+      [
+        9,
+        "museum details"
+      ],
+      [
+        10,
+        "royal family id"
+      ],
+      [
+        10,
+        "royal family details"
+      ],
+      [
+        11,
+        "theme park id"
+      ],
+      [
+        11,
+        "theme park details"
+      ],
+      [
+        12,
+        "visit id"
+      ],
+      [
+        12,
+        "tourist attraction id"
+      ],
+      [
+        12,
+        "tourist id"
+      ],
+      [
+        12,
+        "visit date"
+      ],
+      [
+        12,
+        "visit details"
+      ],
+      [
+        13,
+        "photo id"
+      ],
+      [
+        13,
+        "tourist attraction id"
+      ],
+      [
+        13,
+        "name"
+      ],
+      [
+        13,
+        "description"
+      ],
+      [
+        13,
+        "filename"
+      ],
+      [
+        13,
+        "other details"
+      ],
+      [
+        14,
+        "staff id"
+      ],
+      [
+        14,
+        "tourist attraction id"
+      ],
+      [
+        14,
+        "name"
+      ],
+      [
+        14,
+        "other details"
+      ],
+      [
+        15,
+        "tourist attraction id"
+      ],
+      [
+        15,
+        "feature id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "star_rating_code"
+      ],
+      [
+        0,
+        "star_rating_description"
+      ],
+      [
+        1,
+        "Location_ID"
+      ],
+      [
+        1,
+        "Location_Name"
+      ],
+      [
+        1,
+        "Address"
+      ],
+      [
+        1,
+        "Other_Details"
+      ],
+      [
+        2,
+        "Attraction_Type_Code"
+      ],
+      [
+        2,
+        "Attraction_Type_Description"
+      ],
+      [
+        3,
+        "Tourist_ID"
+      ],
+      [
+        3,
+        "Tourist_Details"
+      ],
+      [
+        4,
+        "Feature_ID"
+      ],
+      [
+        4,
+        "Feature_Details"
+      ],
+      [
+        5,
+        "hotel_id"
+      ],
+      [
+        5,
+        "star_rating_code"
+      ],
+      [
+        5,
+        "pets_allowed_yn"
+      ],
+      [
+        5,
+        "price_range"
+      ],
+      [
+        5,
+        "other_hotel_details"
+      ],
+      [
+        6,
+        "Tourist_Attraction_ID"
+      ],
+      [
+        6,
+        "Attraction_Type_Code"
+      ],
+      [
+        6,
+        "Location_ID"
+      ],
+      [
+        6,
+        "How_to_Get_There"
+      ],
+      [
+        6,
+        "Name"
+      ],
+      [
+        6,
+        "Description"
+      ],
+      [
+        6,
+        "Opening_Hours"
+      ],
+      [
+        6,
+        "Other_Details"
+      ],
+      [
+        7,
+        "Market_ID"
+      ],
+      [
+        7,
+        "Market_Details"
+      ],
+      [
+        8,
+        "Shop_ID"
+      ],
+      [
+        8,
+        "Shop_Details"
+      ],
+      [
+        9,
+        "Museum_ID"
+      ],
+      [
+        9,
+        "Museum_Details"
+      ],
+      [
+        10,
+        "Royal_Family_ID"
+      ],
+      [
+        10,
+        "Royal_Family_Details"
+      ],
+      [
+        11,
+        "Theme_Park_ID"
+      ],
+      [
+        11,
+        "Theme_Park_Details"
+      ],
+      [
+        12,
+        "Visit_ID"
+      ],
+      [
+        12,
+        "Tourist_Attraction_ID"
+      ],
+      [
+        12,
+        "Tourist_ID"
+      ],
+      [
+        12,
+        "Visit_Date"
+      ],
+      [
+        12,
+        "Visit_Details"
+      ],
+      [
+        13,
+        "Photo_ID"
+      ],
+      [
+        13,
+        "Tourist_Attraction_ID"
+      ],
+      [
+        13,
+        "Name"
+      ],
+      [
+        13,
+        "Description"
+      ],
+      [
+        13,
+        "Filename"
+      ],
+      [
+        13,
+        "Other_Details"
+      ],
+      [
+        14,
+        "Staff_ID"
+      ],
+      [
+        14,
+        "Tourist_Attraction_ID"
+      ],
+      [
+        14,
+        "Name"
+      ],
+      [
+        14,
+        "Other_Details"
+      ],
+      [
+        15,
+        "Tourist_Attraction_ID"
+      ],
+      [
+        15,
+        "Feature_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "cre_Theme_park",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        19,
+        7
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        26,
+        18
+      ],
+      [
+        28,
+        18
+      ],
+      [
+        30,
+        18
+      ],
+      [
+        32,
+        18
+      ],
+      [
+        34,
+        18
+      ],
+      [
+        38,
+        9
+      ],
+      [
+        37,
+        18
+      ],
+      [
+        42,
+        18
+      ],
+      [
+        48,
+        18
+      ],
+      [
+        52,
+        11
+      ],
+      [
+        51,
+        18
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      7,
+      9,
+      11,
+      13,
+      18,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      41,
+      47,
+      51
+    ],
+    "table_names": [
+      "ref hotel star ratings",
+      "locations",
+      "ref attraction types",
+      "visitors",
+      "features",
+      "hotels",
+      "tourist attractions",
+      "street markets",
+      "shops",
+      "museums",
+      "royal family",
+      "theme parks",
+      "visits",
+      "photos",
+      "staff",
+      "tourist attraction features"
+    ],
+    "table_names_original": [
+      "Ref_Hotel_Star_Ratings",
+      "Locations",
+      "Ref_Attraction_Types",
+      "Visitors",
+      "Features",
+      "Hotels",
+      "Tourist_Attractions",
+      "Street_Markets",
+      "Shops",
+      "Museums",
+      "Royal_Family",
+      "Theme_Parks",
+      "Visits",
+      "Photos",
+      "Staff",
+      "Tourist_Attraction_Features"
+    ]
+  }
+}

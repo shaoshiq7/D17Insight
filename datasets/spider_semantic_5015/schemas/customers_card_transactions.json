@@ -1,0 +1,573 @@
+{
+  "db_id": "customers_card_transactions",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Accounts",
+      "label": "accounts",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "Customers",
+      "label": "customers",
+      "field_ids": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "id": "Customers_Cards",
+      "label": "customers cards",
+      "field_ids": [
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Financial_Transactions",
+      "label": "financial transactions",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Accounts",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Accounts",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Accounts",
+      "column": "account_name",
+      "label": "account name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Accounts",
+      "column": "other_account_details",
+      "label": "other account details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Customers",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c6",
+      "table": "Customers",
+      "column": "customer_first_name",
+      "label": "customer first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "Customers",
+      "column": "customer_last_name",
+      "label": "customer last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Customers",
+      "column": "customer_address",
+      "label": "customer address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Customers",
+      "column": "customer_phone",
+      "label": "customer phone",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Customers",
+      "column": "customer_email",
+      "label": "customer email",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Customers",
+      "column": "other_customer_details",
+      "label": "other customer details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "Customers_Cards",
+      "column": "card_id",
+      "label": "card id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c13",
+      "table": "Customers_Cards",
+      "column": "customer_id",
+      "label": "customer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Customers_Cards",
+      "column": "card_type_code",
+      "label": "card type code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Customers_Cards",
+      "column": "card_number",
+      "label": "card number",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Customers_Cards",
+      "column": "date_valid_from",
+      "label": "date valid from",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c17",
+      "table": "Customers_Cards",
+      "column": "date_valid_to",
+      "label": "date valid to",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Customers_Cards",
+      "column": "other_card_details",
+      "label": "other card details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Financial_Transactions",
+      "column": "transaction_id",
+      "label": "transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c20",
+      "table": "Financial_Transactions",
+      "column": "previous_transaction_id",
+      "label": "previous transaction id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Financial_Transactions",
+      "column": "account_id",
+      "label": "account id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Financial_Transactions",
+      "column": "card_id",
+      "label": "card id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Financial_Transactions",
+      "column": "transaction_type",
+      "label": "transaction type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c24",
+      "table": "Financial_Transactions",
+      "column": "transaction_date",
+      "label": "transaction date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Financial_Transactions",
+      "column": "transaction_amount",
+      "label": "transaction amount",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Financial_Transactions",
+      "column": "transaction_comment",
+      "label": "transaction comment",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Financial_Transactions",
+      "column": "other_transaction_details",
+      "label": "other transaction details",
+      "type": "text",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Financial_Transactions.account_id",
+      "to": "Accounts.account_id"
+    },
+    {
+      "from": "Financial_Transactions.card_id",
+      "to": "Customers_Cards.card_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "account id"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "account name"
+      ],
+      [
+        0,
+        "other account details"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "customer first name"
+      ],
+      [
+        1,
+        "customer last name"
+      ],
+      [
+        1,
+        "customer address"
+      ],
+      [
+        1,
+        "customer phone"
+      ],
+      [
+        1,
+        "customer email"
+      ],
+      [
+        1,
+        "other customer details"
+      ],
+      [
+        2,
+        "card id"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "card type code"
+      ],
+      [
+        2,
+        "card number"
+      ],
+      [
+        2,
+        "date valid from"
+      ],
+      [
+        2,
+        "date valid to"
+      ],
+      [
+        2,
+        "other card details"
+      ],
+      [
+        3,
+        "transaction id"
+      ],
+      [
+        3,
+        "previous transaction id"
+      ],
+      [
+        3,
+        "account id"
+      ],
+      [
+        3,
+        "card id"
+      ],
+      [
+        3,
+        "transaction type"
+      ],
+      [
+        3,
+        "transaction date"
+      ],
+      [
+        3,
+        "transaction amount"
+      ],
+      [
+        3,
+        "transaction comment"
+      ],
+      [
+        3,
+        "other transaction details"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "account_id"
+      ],
+      [
+        0,
+        "customer_id"
+      ],
+      [
+        0,
+        "account_name"
+      ],
+      [
+        0,
+        "other_account_details"
+      ],
+      [
+        1,
+        "customer_id"
+      ],
+      [
+        1,
+        "customer_first_name"
+      ],
+      [
+        1,
+        "customer_last_name"
+      ],
+      [
+        1,
+        "customer_address"
+      ],
+      [
+        1,
+        "customer_phone"
+      ],
+      [
+        1,
+        "customer_email"
+      ],
+      [
+        1,
+        "other_customer_details"
+      ],
+      [
+        2,
+        "card_id"
+      ],
+      [
+        2,
+        "customer_id"
+      ],
+      [
+        2,
+        "card_type_code"
+      ],
+      [
+        2,
+        "card_number"
+      ],
+      [
+        2,
+        "date_valid_from"
+      ],
+      [
+        2,
+        "date_valid_to"
+      ],
+      [
+        2,
+        "other_card_details"
+      ],
+      [
+        3,
+        "transaction_id"
+      ],
+      [
+        3,
+        "previous_transaction_id"
+      ],
+      [
+        3,
+        "account_id"
+      ],
+      [
+        3,
+        "card_id"
+      ],
+      [
+        3,
+        "transaction_type"
+      ],
+      [
+        3,
+        "transaction_date"
+      ],
+      [
+        3,
+        "transaction_amount"
+      ],
+      [
+        3,
+        "transaction_comment"
+      ],
+      [
+        3,
+        "other_transaction_details"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "customers_card_transactions",
+    "foreign_keys": [
+      [
+        21,
+        1
+      ],
+      [
+        22,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      12
+    ],
+    "table_names": [
+      "accounts",
+      "customers",
+      "customers cards",
+      "financial transactions"
+    ],
+    "table_names_original": [
+      "Accounts",
+      "Customers",
+      "Customers_Cards",
+      "Financial_Transactions"
+    ]
+  }
+}

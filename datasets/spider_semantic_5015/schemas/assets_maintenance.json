@@ -1,0 +1,1454 @@
+{
+  "db_id": "assets_maintenance",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "Third_Party_Companies",
+      "label": "third party companies",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "Maintenance_Contracts",
+      "label": "maintenance contracts",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "Parts",
+      "label": "parts",
+      "field_ids": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "Skills",
+      "label": "skills",
+      "field_ids": [
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "id": "Staff",
+      "label": "staff",
+      "field_ids": [
+        "c19",
+        "c20",
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "id": "Assets",
+      "label": "assets",
+      "field_ids": [
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31"
+      ]
+    },
+    {
+      "id": "Asset_Parts",
+      "label": "asset parts",
+      "field_ids": [
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "id": "Maintenance_Engineers",
+      "label": "maintenance engineers",
+      "field_ids": [
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38"
+      ]
+    },
+    {
+      "id": "Engineer_Skills",
+      "label": "engineer skills",
+      "field_ids": [
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "id": "Fault_Log",
+      "label": "fault log",
+      "field_ids": [
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c46"
+      ]
+    },
+    {
+      "id": "Engineer_Visits",
+      "label": "engineer visits",
+      "field_ids": [
+        "c47",
+        "c48",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54"
+      ]
+    },
+    {
+      "id": "Part_Faults",
+      "label": "part faults",
+      "field_ids": [
+        "c55",
+        "c56",
+        "c57",
+        "c58",
+        "c59"
+      ]
+    },
+    {
+      "id": "Fault_Log_Parts",
+      "label": "fault log parts",
+      "field_ids": [
+        "c60",
+        "c61",
+        "c62"
+      ]
+    },
+    {
+      "id": "Skills_Required_To_Fix",
+      "label": "skills required to fix",
+      "field_ids": [
+        "c63",
+        "c64"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "Third_Party_Companies",
+      "column": "company_id",
+      "label": "company id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "Third_Party_Companies",
+      "column": "company_type",
+      "label": "company type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "Third_Party_Companies",
+      "column": "company_name",
+      "label": "company name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "Third_Party_Companies",
+      "column": "company_address",
+      "label": "company address",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "Third_Party_Companies",
+      "column": "other_company_details",
+      "label": "other company details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "Maintenance_Contracts",
+      "column": "maintenance_contract_id",
+      "label": "maintenance contract id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "Maintenance_Contracts",
+      "column": "maintenance_contract_company_id",
+      "label": "maintenance contract company id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "Maintenance_Contracts",
+      "column": "contract_start_date",
+      "label": "contract start date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "Maintenance_Contracts",
+      "column": "contract_end_date",
+      "label": "contract end date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c10",
+      "table": "Maintenance_Contracts",
+      "column": "other_contract_details",
+      "label": "other contract details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "Parts",
+      "column": "part_id",
+      "label": "part id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c12",
+      "table": "Parts",
+      "column": "part_name",
+      "label": "part name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "Parts",
+      "column": "chargeable_yn",
+      "label": "chargeable yn",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "Parts",
+      "column": "chargeable_amount",
+      "label": "chargeable amount",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "Parts",
+      "column": "other_part_details",
+      "label": "other part details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c16",
+      "table": "Skills",
+      "column": "skill_id",
+      "label": "skill id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c17",
+      "table": "Skills",
+      "column": "skill_code",
+      "label": "skill code",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c18",
+      "table": "Skills",
+      "column": "skill_description",
+      "label": "skill description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c19",
+      "table": "Staff",
+      "column": "staff_id",
+      "label": "staff id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c20",
+      "table": "Staff",
+      "column": "staff_name",
+      "label": "staff name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c21",
+      "table": "Staff",
+      "column": "gender",
+      "label": "gender",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c22",
+      "table": "Staff",
+      "column": "other_staff_details",
+      "label": "other staff details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c23",
+      "table": "Assets",
+      "column": "asset_id",
+      "label": "asset id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c24",
+      "table": "Assets",
+      "column": "maintenance_contract_id",
+      "label": "maintenance contract id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c25",
+      "table": "Assets",
+      "column": "supplier_company_id",
+      "label": "supplier company id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c26",
+      "table": "Assets",
+      "column": "asset_details",
+      "label": "asset details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c27",
+      "table": "Assets",
+      "column": "asset_make",
+      "label": "asset make",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c28",
+      "table": "Assets",
+      "column": "asset_model",
+      "label": "asset model",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c29",
+      "table": "Assets",
+      "column": "asset_acquired_date",
+      "label": "asset acquired date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c30",
+      "table": "Assets",
+      "column": "asset_disposed_date",
+      "label": "asset disposed date",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c31",
+      "table": "Assets",
+      "column": "other_asset_details",
+      "label": "other asset details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c32",
+      "table": "Asset_Parts",
+      "column": "asset_id",
+      "label": "asset id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c33",
+      "table": "Asset_Parts",
+      "column": "part_id",
+      "label": "part id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c34",
+      "table": "Maintenance_Engineers",
+      "column": "engineer_id",
+      "label": "engineer id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c35",
+      "table": "Maintenance_Engineers",
+      "column": "company_id",
+      "label": "company id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c36",
+      "table": "Maintenance_Engineers",
+      "column": "first_name",
+      "label": "first name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c37",
+      "table": "Maintenance_Engineers",
+      "column": "last_name",
+      "label": "last name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c38",
+      "table": "Maintenance_Engineers",
+      "column": "other_details",
+      "label": "other details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c39",
+      "table": "Engineer_Skills",
+      "column": "engineer_id",
+      "label": "engineer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c40",
+      "table": "Engineer_Skills",
+      "column": "skill_id",
+      "label": "skill id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c41",
+      "table": "Fault_Log",
+      "column": "fault_log_entry_id",
+      "label": "fault log entry id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c42",
+      "table": "Fault_Log",
+      "column": "asset_id",
+      "label": "asset id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c43",
+      "table": "Fault_Log",
+      "column": "recorded_by_staff_id",
+      "label": "recorded by staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c44",
+      "table": "Fault_Log",
+      "column": "fault_log_entry_datetime",
+      "label": "fault log entry datetime",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c45",
+      "table": "Fault_Log",
+      "column": "fault_description",
+      "label": "fault description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c46",
+      "table": "Fault_Log",
+      "column": "other_fault_details",
+      "label": "other fault details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c47",
+      "table": "Engineer_Visits",
+      "column": "engineer_visit_id",
+      "label": "engineer visit id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c48",
+      "table": "Engineer_Visits",
+      "column": "contact_staff_id",
+      "label": "contact staff id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c49",
+      "table": "Engineer_Visits",
+      "column": "engineer_id",
+      "label": "engineer id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c50",
+      "table": "Engineer_Visits",
+      "column": "fault_log_entry_id",
+      "label": "fault log entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c51",
+      "table": "Engineer_Visits",
+      "column": "fault_status",
+      "label": "fault status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c52",
+      "table": "Engineer_Visits",
+      "column": "visit_start_datetime",
+      "label": "visit start datetime",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c53",
+      "table": "Engineer_Visits",
+      "column": "visit_end_datetime",
+      "label": "visit end datetime",
+      "type": "time",
+      "is_primary_key": false
+    },
+    {
+      "id": "c54",
+      "table": "Engineer_Visits",
+      "column": "other_visit_details",
+      "label": "other visit details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c55",
+      "table": "Part_Faults",
+      "column": "part_fault_id",
+      "label": "part fault id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c56",
+      "table": "Part_Faults",
+      "column": "part_id",
+      "label": "part id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c57",
+      "table": "Part_Faults",
+      "column": "fault_short_name",
+      "label": "fault short name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c58",
+      "table": "Part_Faults",
+      "column": "fault_description",
+      "label": "fault description",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c59",
+      "table": "Part_Faults",
+      "column": "other_fault_details",
+      "label": "other fault details",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c60",
+      "table": "Fault_Log_Parts",
+      "column": "fault_log_entry_id",
+      "label": "fault log entry id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c61",
+      "table": "Fault_Log_Parts",
+      "column": "part_fault_id",
+      "label": "part fault id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c62",
+      "table": "Fault_Log_Parts",
+      "column": "fault_status",
+      "label": "fault status",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c63",
+      "table": "Skills_Required_To_Fix",
+      "column": "part_fault_id",
+      "label": "part fault id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c64",
+      "table": "Skills_Required_To_Fix",
+      "column": "skill_id",
+      "label": "skill id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "Maintenance_Contracts.maintenance_contract_company_id",
+      "to": "Third_Party_Companies.company_id"
+    },
+    {
+      "from": "Assets.supplier_company_id",
+      "to": "Third_Party_Companies.company_id"
+    },
+    {
+      "from": "Assets.maintenance_contract_id",
+      "to": "Maintenance_Contracts.maintenance_contract_id"
+    },
+    {
+      "from": "Asset_Parts.asset_id",
+      "to": "Assets.asset_id"
+    },
+    {
+      "from": "Asset_Parts.part_id",
+      "to": "Parts.part_id"
+    },
+    {
+      "from": "Maintenance_Engineers.company_id",
+      "to": "Third_Party_Companies.company_id"
+    },
+    {
+      "from": "Engineer_Skills.skill_id",
+      "to": "Skills.skill_id"
+    },
+    {
+      "from": "Engineer_Skills.engineer_id",
+      "to": "Maintenance_Engineers.engineer_id"
+    },
+    {
+      "from": "Fault_Log.recorded_by_staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Fault_Log.asset_id",
+      "to": "Assets.asset_id"
+    },
+    {
+      "from": "Engineer_Visits.contact_staff_id",
+      "to": "Staff.staff_id"
+    },
+    {
+      "from": "Engineer_Visits.engineer_id",
+      "to": "Maintenance_Engineers.engineer_id"
+    },
+    {
+      "from": "Engineer_Visits.fault_log_entry_id",
+      "to": "Fault_Log.fault_log_entry_id"
+    },
+    {
+      "from": "Part_Faults.part_id",
+      "to": "Parts.part_id"
+    },
+    {
+      "from": "Fault_Log_Parts.fault_log_entry_id",
+      "to": "Fault_Log.fault_log_entry_id"
+    },
+    {
+      "from": "Fault_Log_Parts.part_fault_id",
+      "to": "Part_Faults.part_fault_id"
+    },
+    {
+      "from": "Skills_Required_To_Fix.skill_id",
+      "to": "Skills.skill_id"
+    },
+    {
+      "from": "Skills_Required_To_Fix.part_fault_id",
+      "to": "Part_Faults.part_fault_id"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "company id"
+      ],
+      [
+        0,
+        "company type"
+      ],
+      [
+        0,
+        "company name"
+      ],
+      [
+        0,
+        "company address"
+      ],
+      [
+        0,
+        "other company details"
+      ],
+      [
+        1,
+        "maintenance contract id"
+      ],
+      [
+        1,
+        "maintenance contract company id"
+      ],
+      [
+        1,
+        "contract start date"
+      ],
+      [
+        1,
+        "contract end date"
+      ],
+      [
+        1,
+        "other contract details"
+      ],
+      [
+        2,
+        "part id"
+      ],
+      [
+        2,
+        "part name"
+      ],
+      [
+        2,
+        "chargeable yn"
+      ],
+      [
+        2,
+        "chargeable amount"
+      ],
+      [
+        2,
+        "other part details"
+      ],
+      [
+        3,
+        "skill id"
+      ],
+      [
+        3,
+        "skill code"
+      ],
+      [
+        3,
+        "skill description"
+      ],
+      [
+        4,
+        "staff id"
+      ],
+      [
+        4,
+        "staff name"
+      ],
+      [
+        4,
+        "gender"
+      ],
+      [
+        4,
+        "other staff details"
+      ],
+      [
+        5,
+        "asset id"
+      ],
+      [
+        5,
+        "maintenance contract id"
+      ],
+      [
+        5,
+        "supplier company id"
+      ],
+      [
+        5,
+        "asset details"
+      ],
+      [
+        5,
+        "asset make"
+      ],
+      [
+        5,
+        "asset model"
+      ],
+      [
+        5,
+        "asset acquired date"
+      ],
+      [
+        5,
+        "asset disposed date"
+      ],
+      [
+        5,
+        "other asset details"
+      ],
+      [
+        6,
+        "asset id"
+      ],
+      [
+        6,
+        "part id"
+      ],
+      [
+        7,
+        "engineer id"
+      ],
+      [
+        7,
+        "company id"
+      ],
+      [
+        7,
+        "first name"
+      ],
+      [
+        7,
+        "last name"
+      ],
+      [
+        7,
+        "other details"
+      ],
+      [
+        8,
+        "engineer id"
+      ],
+      [
+        8,
+        "skill id"
+      ],
+      [
+        9,
+        "fault log entry id"
+      ],
+      [
+        9,
+        "asset id"
+      ],
+      [
+        9,
+        "recorded by staff id"
+      ],
+      [
+        9,
+        "fault log entry datetime"
+      ],
+      [
+        9,
+        "fault description"
+      ],
+      [
+        9,
+        "other fault details"
+      ],
+      [
+        10,
+        "engineer visit id"
+      ],
+      [
+        10,
+        "contact staff id"
+      ],
+      [
+        10,
+        "engineer id"
+      ],
+      [
+        10,
+        "fault log entry id"
+      ],
+      [
+        10,
+        "fault status"
+      ],
+      [
+        10,
+        "visit start datetime"
+      ],
+      [
+        10,
+        "visit end datetime"
+      ],
+      [
+        10,
+        "other visit details"
+      ],
+      [
+        11,
+        "part fault id"
+      ],
+      [
+        11,
+        "part id"
+      ],
+      [
+        11,
+        "fault short name"
+      ],
+      [
+        11,
+        "fault description"
+      ],
+      [
+        11,
+        "other fault details"
+      ],
+      [
+        12,
+        "fault log entry id"
+      ],
+      [
+        12,
+        "part fault id"
+      ],
+      [
+        12,
+        "fault status"
+      ],
+      [
+        13,
+        "part fault id"
+      ],
+      [
+        13,
+        "skill id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "company_id"
+      ],
+      [
+        0,
+        "company_type"
+      ],
+      [
+        0,
+        "company_name"
+      ],
+      [
+        0,
+        "company_address"
+      ],
+      [
+        0,
+        "other_company_details"
+      ],
+      [
+        1,
+        "maintenance_contract_id"
+      ],
+      [
+        1,
+        "maintenance_contract_company_id"
+      ],
+      [
+        1,
+        "contract_start_date"
+      ],
+      [
+        1,
+        "contract_end_date"
+      ],
+      [
+        1,
+        "other_contract_details"
+      ],
+      [
+        2,
+        "part_id"
+      ],
+      [
+        2,
+        "part_name"
+      ],
+      [
+        2,
+        "chargeable_yn"
+      ],
+      [
+        2,
+        "chargeable_amount"
+      ],
+      [
+        2,
+        "other_part_details"
+      ],
+      [
+        3,
+        "skill_id"
+      ],
+      [
+        3,
+        "skill_code"
+      ],
+      [
+        3,
+        "skill_description"
+      ],
+      [
+        4,
+        "staff_id"
+      ],
+      [
+        4,
+        "staff_name"
+      ],
+      [
+        4,
+        "gender"
+      ],
+      [
+        4,
+        "other_staff_details"
+      ],
+      [
+        5,
+        "asset_id"
+      ],
+      [
+        5,
+        "maintenance_contract_id"
+      ],
+      [
+        5,
+        "supplier_company_id"
+      ],
+      [
+        5,
+        "asset_details"
+      ],
+      [
+        5,
+        "asset_make"
+      ],
+      [
+        5,
+        "asset_model"
+      ],
+      [
+        5,
+        "asset_acquired_date"
+      ],
+      [
+        5,
+        "asset_disposed_date"
+      ],
+      [
+        5,
+        "other_asset_details"
+      ],
+      [
+        6,
+        "asset_id"
+      ],
+      [
+        6,
+        "part_id"
+      ],
+      [
+        7,
+        "engineer_id"
+      ],
+      [
+        7,
+        "company_id"
+      ],
+      [
+        7,
+        "first_name"
+      ],
+      [
+        7,
+        "last_name"
+      ],
+      [
+        7,
+        "other_details"
+      ],
+      [
+        8,
+        "engineer_id"
+      ],
+      [
+        8,
+        "skill_id"
+      ],
+      [
+        9,
+        "fault_log_entry_id"
+      ],
+      [
+        9,
+        "asset_id"
+      ],
+      [
+        9,
+        "recorded_by_staff_id"
+      ],
+      [
+        9,
+        "fault_log_entry_datetime"
+      ],
+      [
+        9,
+        "fault_description"
+      ],
+      [
+        9,
+        "other_fault_details"
+      ],
+      [
+        10,
+        "engineer_visit_id"
+      ],
+      [
+        10,
+        "contact_staff_id"
+      ],
+      [
+        10,
+        "engineer_id"
+      ],
+      [
+        10,
+        "fault_log_entry_id"
+      ],
+      [
+        10,
+        "fault_status"
+      ],
+      [
+        10,
+        "visit_start_datetime"
+      ],
+      [
+        10,
+        "visit_end_datetime"
+      ],
+      [
+        10,
+        "other_visit_details"
+      ],
+      [
+        11,
+        "part_fault_id"
+      ],
+      [
+        11,
+        "part_id"
+      ],
+      [
+        11,
+        "fault_short_name"
+      ],
+      [
+        11,
+        "fault_description"
+      ],
+      [
+        11,
+        "other_fault_details"
+      ],
+      [
+        12,
+        "fault_log_entry_id"
+      ],
+      [
+        12,
+        "part_fault_id"
+      ],
+      [
+        12,
+        "fault_status"
+      ],
+      [
+        13,
+        "part_fault_id"
+      ],
+      [
+        13,
+        "skill_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "time",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "assets_maintenance",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        24,
+        6
+      ],
+      [
+        32,
+        23
+      ],
+      [
+        33,
+        11
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        40,
+        16
+      ],
+      [
+        39,
+        34
+      ],
+      [
+        43,
+        19
+      ],
+      [
+        42,
+        23
+      ],
+      [
+        48,
+        19
+      ],
+      [
+        49,
+        34
+      ],
+      [
+        50,
+        41
+      ],
+      [
+        56,
+        11
+      ],
+      [
+        60,
+        41
+      ],
+      [
+        61,
+        55
+      ],
+      [
+        64,
+        16
+      ],
+      [
+        63,
+        55
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      11,
+      16,
+      19,
+      23,
+      34,
+      41,
+      47,
+      55
+    ],
+    "table_names": [
+      "third party companies",
+      "maintenance contracts",
+      "parts",
+      "skills",
+      "staff",
+      "assets",
+      "asset parts",
+      "maintenance engineers",
+      "engineer skills",
+      "fault log",
+      "engineer visits",
+      "part faults",
+      "fault log parts",
+      "skills required to fix"
+    ],
+    "table_names_original": [
+      "Third_Party_Companies",
+      "Maintenance_Contracts",
+      "Parts",
+      "Skills",
+      "Staff",
+      "Assets",
+      "Asset_Parts",
+      "Maintenance_Engineers",
+      "Engineer_Skills",
+      "Fault_Log",
+      "Engineer_Visits",
+      "Part_Faults",
+      "Fault_Log_Parts",
+      "Skills_Required_To_Fix"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "Bundled tokenizer.json; exact two-turn/no-tools Qwen chat rendering; includes assistant SQL and end tokens",
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "by_split": {
+    "train": {
+      "samples": 4413,
+      "min": 244,
+      "median": 472,
+      "p95": 1010,
+      "max": 2301,
+      "fit_4096": 4413,
+      "fit_8192": 4413,
+      "fit_16384": 4413,
+      "assistant_prefix_mismatches": 0
+    },
+    "valid": {
+      "samples": 602,
+      "min": 251,
+      "median": 471.5,
+      "p95": 1135,
+      "max": 1654,
+      "fit_4096": 602,
+      "fit_8192": 602,
+      "fit_16384": 602,
+      "assistant_prefix_mismatches": 0
+    }
+  },
+  "all_samples": 5015,
+  "max_tokens": 2301,
+  "recommended_max_length": 4096,
+  "training_performed": false
+}

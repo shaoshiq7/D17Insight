@@ -1,0 +1,139 @@
+Spider 1.0 语义配置增强数据集（自动转换原型）
+
+实际规模
+========
+样本：5015 条。
+不同原始问句文本：5011 条；不同“数据库+问句”：5015 条。
+去重 SQL：2831 条。原始文本、SQLite 规范化文本、数据库+SQL 三种口径均为 2831。
+数据库：112 个。
+业务领域：26 个，按数据库 Schema 主题自定义归类。
+这里的领域不是 Spider 官方 138 domains 的子集统计，112 仅是数据库数量。
+完整映射见 domain_taxonomy.json / domain_mapping.json。
+
+来源与选样
+==========
+仅使用 Spider 1.0 的 train_spider.json（7000 条）筛选，未使用 train_others。
+源 train/dev 数据库隔离；本数据集与官方 dev 的数据库交集为 0。
+通过固定 seed=42、数据库及 SQL 配额筛选形成目标规模；这不是随机代表性样本。
+不改写原始问题或 SQL，不复制原始样本补数；samples.jsonl 逐条保留原始训练索引。
+同一个 SQL 对应多个原始问句是 Spider 自带的改写问句，统计为多个问题样本。
+多个原始问句可能被转换成相同 QuerySpec；去重后的结构化输入输出对为 2831 条。5015 不是独立去重训练对数。
+raw/ 包含下载的完整 train/dev/tables 文件；source_manifest.json 记录固定镜像 revision、URL 与 SHA256。
+镜像：Chinastark/spider_datasets，revision 56fce005ebaf3947dcd6418b7cbd7544da1f1530。
+原始项目：https://yale-lily.github.io/spider
+
+数据格式与边界
+==============
+输入：QuerySpec + SemanticConfig + SQLite Schema。
+输出：原始 gold SQL。
+原问题仅作为 samples.jsonl 中的溯源元数据，不放进模型训练输入。
+QuerySpec 是从 gold SQL 自动反推的扩展逻辑请求，包含字段、聚合、条件、连接、排序、子查询等信息。
+它是信息充分、可以确定性还原的结构化表达，学习任务更接近“逻辑请求到 SQL 的翻译”。
+这不是对真实用户问题的在线理解结果；不能用其评测冒充自然语言 Text-to-SQL 端到端成绩。
+这版 QuerySpec 也不是现有 DATAGEN 中只支持销售指标的窄 QuerySpec，接入原后端还需适配。
+
+语义配置自动来自 tables.json：实体、字段、类型、主外键、参数化聚合及只读策略。
+没有虚构业务金额口径、支付状态、时间口径或关联基数；未经过业务负责人逐条审核。
+训练输入取固定数据库配置的紧凑投影，仅包含 gold SQL 引用的表和聚合定义。
+这属于 gold schema selection，不能宣称验证了线上 Schema 检索效果。
+完整数据库 Schema 与语义配置分别位于 schemas/、semantic_configs/。
+DDL 使用 SQLite 的粗粒度 TEXT/REAL 类型，键关系保留在 JSON 元数据中；不是原数据库的完整原生建表脚本。
+
+训练/验证划分
+=============
+train.json：4413 条，100 个数据库。
+valid.json：602 条，12 个数据库。
+训练和验证数据库、SQL 组均不交叉；验证来自本次 Spider train 子集，不是官方 Spider dev。
+5015 是 train+valid 总量，不是训练集单独的条数。
+格式为 JSON 数组，每条有 conversations=[user, assistant]，兼容之前的 train_lora.py。
+请直接指定这两个文件；不要运行旧 prepare_data.py 覆盖成“问题+DDL”格式。
+训练脚本使用 assistant-only loss；本次未训练 LoRA、未推理真实模型。
+
+长度检查
+========
+使用 Qwen2.5-1.5B-Instruct tokenizer 和两轮 chat 格式计算完整序列，包括 assistant SQL。
+训练序列最大 2301 token，验证序列最大 1654 token。
+max_length=4096 时训练可容纳 4413/4413 条，验证可容纳 602/602 条。
+建议显式设置 --max-length 4096，本次 tokenizer 检查该长度能覆盖全部 5015 条。
+统计见 token_lengths.json；这只是分词检查，不代表显存测试或实际训练。
+
+本次验收做了什么
+================
+检查真实源索引、原始问题/SQL一致性、去重计数、领域覆盖、训练/验证隔离和输入输出格式。
+5015 条 QuerySpec 编解码后与 gold 的规范化 SQL 一致。
+在根据 Schema 重建的空 SQLite 中，对原 SQL 和还原 SQL 做 EXPLAIN QUERY PLAN 编译检查。
+未下载原始数据库行数据，未比较查询结果，未测 Spider EX 或 test-suite accuracy。
+validation_report.json 是数据构建校验，不是模型评测报告。
+选样时被排除的记录见 selection.json；部分排除由空库重建限制引起，不表示原始 Spider 标注必然错误。
+
+主要文件
+========
+samples.jsonl              5015 条结构化样本及源信息
+unique_sql.jsonl           2831 条唯一 SQL 及其样本 ID
+train.json / valid.json    两轮对话训练文件
+examples_10.json           10 个完整转换样例
+schemas/                   112 套 Schema JSON / 粗粒度 SQLite DDL
+semantic_configs/          112 套固定数据库技术语义配置
+domain_taxonomy.json       业务领域定义与数据库归属
+queryspec_contract.json    扩展 QuerySpec 编码约定
+statistics.json            规模及划分统计
+validation_report.json     独立数据校验结果
+token_lengths.json         Qwen 分词长度统计
+raw/                       原始 train/dev/tables 和来源哈希
+scripts/                   构建、验收及分词检查脚本
+manifest.sha256.json       交付文件校验值
+
+复现命令（在解压目录执行，Python 3.10+）
+========================================
+python -m pip install -r requirements-build.txt
+python scripts/select_samples.py --raw raw --output selection_rebuilt.json
+python scripts/build_dataset.py --raw raw --selection selection_rebuilt.json --output rebuilt
+python scripts/validate_dataset.py --dataset rebuilt --raw raw
+python scripts/count_tokens.py --dataset rebuilt --tokenizer-dir tokenizer
+
+基于此前训练工程运行时，可给 train_lora.py 传入：
+--train 本目录/train.json --valid 本目录/valid.json --max-length 4096
+仍需其原有训练依赖与 GPU；transformers 不应低于 4.37.0。
+
+领域分布
+========
+- 教育教学与校园管理：14 个数据库
+- 科研组织与学术成果：5 个数据库
+- 医疗健康与药物作用：3 个数据库
+- 银行金融与证券投资：4 个数据库
+- 保险承保与理赔：3 个数据库
+- 商品流通与客户经营：12 个数据库
+- 工业制造与设备维护：3 个数据库
+- 软件与电子产品技术：3 个数据库
+- 航空运输与飞行运营：4 个数据库
+- 铁路与城市地面出行：3 个数据库
+- 船舶与海上任务：2 个数据库
+- 住宿预订与旅游景区：3 个数据库
+- 农业食品与餐饮：3 个数据库
+- 能源站点运营：1 个数据库
+- 体育赛事与运动员：15 个数据库
+- 电影电视内容与播出：4 个数据库
+- 音乐与舞台演出：5 个数据库
+- 文化出版与艺术展览：4 个数据库
+- 公共行政服务：1 个数据库
+- 政治组织与选举投票：5 个数据库
+- 司法与公共安全：2 个数据库
+- 社交关系与用户评价：3 个数据库
+- 个人社交活动与仪式：2 个数据库
+- 企业组织与人力资源：3 个数据库
+- 文档档案与流转管理：4 个数据库
+- 气象灾害与区域影响：1 个数据库
+
+可以使用的项目描述
+==================
+基于 Spider 1.0 构建 5015 条结构化语义样本、2831 条去重 SQL，覆盖 112 个数据库及 26 个自定义业务领域，完成 QuerySpec、技术语义配置与 Schema 的自动转换和数据一致性校验。
+不应写成已完成模型微调、已达到某个执行准确率，或“覆盖 Spider 官方 26 个领域”。
+
+许可与引用
+==========
+Spider 及本派生数据按 CC BY-SA 4.0 署名及相同方式共享：
+https://creativecommons.org/licenses/by-sa/4.0/
+Tao Yu et al. 2018. Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task. EMNLP 2018.
+https://aclanthology.org/D18-1425/
+本派生版本的改动：配额筛选、gold-derived QuerySpec、技术语义配置、自定义领域分类、数据库隔离划分。
+Qwen tokenizer 来源：Qwen/Qwen2.5-1.5B-Instruct（Apache-2.0）。未包含模型权重。

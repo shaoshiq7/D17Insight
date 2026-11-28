@@ -1,0 +1,331 @@
+{
+  "db_id": "train_station",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "station",
+      "label": "station",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "train",
+      "label": "train",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12"
+      ]
+    },
+    {
+      "id": "train_station",
+      "label": "train station",
+      "field_ids": [
+        "c13",
+        "c14"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "station",
+      "column": "Station_ID",
+      "label": "station id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "station",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "station",
+      "column": "Annual_entry_exit",
+      "label": "annual entry exit",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "station",
+      "column": "Annual_interchanges",
+      "label": "annual interchanges",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "station",
+      "column": "Total_Passengers",
+      "label": "total passengers",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "station",
+      "column": "Location",
+      "label": "location",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c7",
+      "table": "station",
+      "column": "Main_Services",
+      "label": "main services",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "station",
+      "column": "Number_of_Platforms",
+      "label": "number of platforms",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "train",
+      "column": "Train_ID",
+      "label": "train id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "train",
+      "column": "Name",
+      "label": "name",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "train",
+      "column": "Time",
+      "label": "time",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "train",
+      "column": "Service",
+      "label": "service",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "train_station",
+      "column": "Train_ID",
+      "label": "train id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c14",
+      "table": "train_station",
+      "column": "Station_ID",
+      "label": "station id",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "train_station.Station_ID",
+      "to": "station.Station_ID"
+    },
+    {
+      "from": "train_station.Train_ID",
+      "to": "train.Train_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "station id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "annual entry exit"
+      ],
+      [
+        0,
+        "annual interchanges"
+      ],
+      [
+        0,
+        "total passengers"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "main services"
+      ],
+      [
+        0,
+        "number of platforms"
+      ],
+      [
+        1,
+        "train id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "time"
+      ],
+      [
+        1,
+        "service"
+      ],
+      [
+        2,
+        "train id"
+      ],
+      [
+        2,
+        "station id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Station_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Annual_entry_exit"
+      ],
+      [
+        0,
+        "Annual_interchanges"
+      ],
+      [
+        0,
+        "Total_Passengers"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "Main_Services"
+      ],
+      [
+        0,
+        "Number_of_Platforms"
+      ],
+      [
+        1,
+        "Train_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Time"
+      ],
+      [
+        1,
+        "Service"
+      ],
+      [
+        2,
+        "Train_ID"
+      ],
+      [
+        2,
+        "Station_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "train_station",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      9,
+      13
+    ],
+    "table_names": [
+      "station",
+      "train",
+      "train station"
+    ],
+    "table_names_original": [
+      "station",
+      "train",
+      "train_station"
+    ]
+  }
+}

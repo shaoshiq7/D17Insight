@@ -1,0 +1,349 @@
+{
+  "db_id": "film_rank",
+  "dialect": "sqlite",
+  "entities": [
+    {
+      "id": "film",
+      "label": "film",
+      "field_ids": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "market",
+      "label": "market",
+      "field_ids": [
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "id": "film_market_estimation",
+      "label": "film market estimation",
+      "field_ids": [
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "c1",
+      "table": "film",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c2",
+      "table": "film",
+      "column": "Title",
+      "label": "title",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c3",
+      "table": "film",
+      "column": "Studio",
+      "label": "studio",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c4",
+      "table": "film",
+      "column": "Director",
+      "label": "director",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c5",
+      "table": "film",
+      "column": "Gross_in_dollar",
+      "label": "gross in dollar",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c6",
+      "table": "market",
+      "column": "Market_ID",
+      "label": "market id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c7",
+      "table": "market",
+      "column": "Country",
+      "label": "country",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c8",
+      "table": "market",
+      "column": "Number_cities",
+      "label": "number cities",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c9",
+      "table": "film_market_estimation",
+      "column": "Estimation_ID",
+      "label": "estimation id",
+      "type": "number",
+      "is_primary_key": true
+    },
+    {
+      "id": "c10",
+      "table": "film_market_estimation",
+      "column": "Low_Estimate",
+      "label": "low estimate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c11",
+      "table": "film_market_estimation",
+      "column": "High_Estimate",
+      "label": "high estimate",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c12",
+      "table": "film_market_estimation",
+      "column": "Film_ID",
+      "label": "film id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c13",
+      "table": "film_market_estimation",
+      "column": "Type",
+      "label": "type",
+      "type": "text",
+      "is_primary_key": false
+    },
+    {
+      "id": "c14",
+      "table": "film_market_estimation",
+      "column": "Market_ID",
+      "label": "market id",
+      "type": "number",
+      "is_primary_key": false
+    },
+    {
+      "id": "c15",
+      "table": "film_market_estimation",
+      "column": "Year",
+      "label": "year",
+      "type": "number",
+      "is_primary_key": false
+    }
+  ],
+  "relationships": [
+    {
+      "from": "film_market_estimation.Market_ID",
+      "to": "market.Market_ID"
+    },
+    {
+      "from": "film_market_estimation.Film_ID",
+      "to": "film.Film_ID"
+    }
+  ],
+  "original_spider_schema": {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "film id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "studio"
+      ],
+      [
+        0,
+        "director"
+      ],
+      [
+        0,
+        "gross in dollar"
+      ],
+      [
+        1,
+        "market id"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "number cities"
+      ],
+      [
+        2,
+        "estimation id"
+      ],
+      [
+        2,
+        "low estimate"
+      ],
+      [
+        2,
+        "high estimate"
+      ],
+      [
+        2,
+        "film id"
+      ],
+      [
+        2,
+        "type"
+      ],
+      [
+        2,
+        "market id"
+      ],
+      [
+        2,
+        "year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Film_ID"
+      ],
+      [
+        0,
+        "Title"
+      ],
+      [
+        0,
+        "Studio"
+      ],
+      [
+        0,
+        "Director"
+      ],
+      [
+        0,
+        "Gross_in_dollar"
+      ],
+      [
+        1,
+        "Market_ID"
+      ],
+      [
+        1,
+        "Country"
+      ],
+      [
+        1,
+        "Number_cities"
+      ],
+      [
+        2,
+        "Estimation_ID"
+      ],
+      [
+        2,
+        "Low_Estimate"
+      ],
+      [
+        2,
+        "High_Estimate"
+      ],
+      [
+        2,
+        "Film_ID"
+      ],
+      [
+        2,
+        "Type"
+      ],
+      [
+        2,
+        "Market_ID"
+      ],
+      [
+        2,
+        "Year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "film_rank",
+    "foreign_keys": [
+      [
+        14,
+        6
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9
+    ],
+    "table_names": [
+      "film",
+      "market",
+      "film market estimation"
+    ],
+    "table_names_original": [
+      "film",
+      "market",
+      "film_market_estimation"
+    ]
+  }
+}
